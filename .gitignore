@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Conda environments
+.env/
+.venv/
+.envs/
+venv/
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

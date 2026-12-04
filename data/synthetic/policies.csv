@@ -1,0 +1,1232 @@
+policy_id,customer_id,product_id,product_name,product_category,payment_frequency,annual_premium,premium_income_ratio,customer_region,history_due_payments,paid_payments,missed_payments,payment_compliance_rate,policy_status,risk_score,risk_band
+POL0000001,CUST000001,PRD001,Life Protection,Life,Monthly,886.97,0.0591,Central,6,2,4,0.3333,Lapsed,63,High
+POL0000002,CUST000002,PRD004,Personal Accident,Accident,Quarterly,412.65,0.0118,Western,2,1,1,0.5,Active,13,Low
+POL0000003,CUST000003,PRD001,Life Protection,Life,Monthly,614.55,0.041,Eastern,6,6,0,1.0,Lapsed,48,Medium
+POL0000004,CUST000004,PRD002,Family Protection,Life,Monthly,1187.94,0.0339,Central,6,6,0,1.0,At Risk,15,Low
+POL0000005,CUST000005,PRD001,Life Protection,Life,Monthly,719.67,0.048,Western,6,6,0,1.0,At Risk,16,Low
+POL0000006,CUST000006,PRD002,Family Protection,Life,Quarterly,1043.63,0.0696,Western,2,2,0,1.0,Active,16,Low
+POL0000007,CUST000007,PRD003,Medical Cover,Medical,Monthly,1248.99,0.0833,Northern,6,3,3,0.5,Lapsed,100,Critical
+POL0000008,CUST000008,PRD001,Life Protection,Life,Monthly,604.83,0.0081,Northern,6,6,0,1.0,Active,17,Low
+POL0000009,CUST000009,PRD005,Savings Protection,Savings,Monthly,1088.84,0.0311,Central,6,6,0,1.0,At Risk,25,Low
+POL0000010,CUST000010,PRD005,Savings Protection,Savings,Monthly,1110.57,0.0317,Western,6,6,0,1.0,Active,27,Low
+POL0000011,CUST000011,PRD001,Life Protection,Life,Monthly,880.53,0.0587,Central,6,5,1,0.8333,Watch,27,Low
+POL0000012,CUST000012,PRD003,Medical Cover,Medical,Monthly,1688.99,0.1126,Eastern,6,4,2,0.6667,Lapsed,82,Critical
+POL0000013,CUST000013,PRD002,Family Protection,Life,Monthly,1095.83,0.0731,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000014,CUST000013,PRD004,Personal Accident,Accident,Monthly,436.94,0.0291,Northern,6,5,1,0.8333,Watch,31,Medium
+POL0000015,CUST000014,PRD002,Family Protection,Life,Monthly,983.54,0.0281,Western,6,4,2,0.6667,Lapsed,53,Medium
+POL0000016,CUST000015,PRD002,Family Protection,Life,Monthly,1292.33,0.0369,Western,6,5,1,0.8333,At Risk,29,Low
+POL0000017,CUST000016,PRD004,Personal Accident,Accident,Monthly,487.91,0.0325,Western,6,6,0,1.0,At Risk,16,Low
+POL0000018,CUST000017,PRD005,Savings Protection,Savings,Monthly,1352.18,0.018,Central,6,5,1,0.8333,Active,27,Low
+POL0000019,CUST000017,PRD002,Family Protection,Life,Monthly,1177.28,0.0157,Central,6,6,0,1.0,Watch,15,Low
+POL0000020,CUST000017,PRD002,Family Protection,Life,Monthly,1241.83,0.0166,Central,6,6,0,1.0,Active,15,Low
+POL0000021,CUST000018,PRD002,Family Protection,Life,Monthly,930.4,0.0124,Western,6,3,3,0.5,At Risk,56,Medium
+POL0000022,CUST000018,PRD001,Life Protection,Life,Quarterly,794.96,0.0106,Western,2,1,1,0.5,Active,13,Low
+POL0000023,CUST000019,PRD001,Life Protection,Life,Quarterly,672.64,0.0448,Western,2,0,2,0.0,Lapsed,37,Medium
+POL0000024,CUST000020,PRD002,Family Protection,Life,Quarterly,978.59,0.0652,Eastern,2,2,0,1.0,Active,0,Low
+POL0000025,CUST000020,PRD005,Savings Protection,Savings,Monthly,1109.9,0.074,Eastern,6,6,0,1.0,Active,18,Low
+POL0000026,CUST000021,PRD004,Personal Accident,Accident,Monthly,449.7,0.03,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000027,CUST000022,PRD003,Medical Cover,Medical,Monthly,1820.42,0.052,Western,6,5,1,0.8333,Lapsed,46,Medium
+POL0000028,CUST000023,PRD003,Medical Cover,Medical,Monthly,1320.19,0.011,Eastern,6,4,2,0.6667,Watch,46,Medium
+POL0000029,CUST000024,PRD002,Family Protection,Life,Monthly,1088.52,0.0145,Central,6,6,0,1.0,Active,15,Low
+POL0000030,CUST000025,PRD001,Life Protection,Life,Quarterly,629.85,0.042,Northern,2,1,1,0.5,Active,31,Medium
+POL0000031,CUST000026,PRD001,Life Protection,Life,Monthly,974.49,0.0278,Central,6,6,0,1.0,Watch,30,Low
+POL0000032,CUST000027,PRD001,Life Protection,Life,Monthly,804.61,0.023,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000033,CUST000027,PRD001,Life Protection,Life,Monthly,908.77,0.026,Central,6,6,0,1.0,At Risk,15,Low
+POL0000034,CUST000028,PRD003,Medical Cover,Medical,Annually,1566.79,0.1045,Western,1,0,1,0.0,Lapsed,62,High
+POL0000035,CUST000029,PRD003,Medical Cover,Medical,Annually,1357.41,0.0905,Northern,1,1,0,1.0,Active,46,Medium
+POL0000036,CUST000030,PRD001,Life Protection,Life,Monthly,675.22,0.045,Northern,6,6,0,1.0,Active,28,Low
+POL0000037,CUST000031,PRD003,Medical Cover,Medical,Monthly,1714.41,0.1143,Central,6,5,1,0.8333,Lapsed,72,High
+POL0000038,CUST000032,PRD001,Life Protection,Life,Annually,1042.85,0.0298,Western,1,1,0,1.0,Active,0,Low
+POL0000039,CUST000033,PRD003,Medical Cover,Medical,Annually,1692.19,0.0483,Eastern,1,1,0,1.0,Active,0,Low
+POL0000040,CUST000033,PRD004,Personal Accident,Accident,Monthly,485.24,0.0139,Eastern,6,6,0,1.0,Active,18,Low
+POL0000041,CUST000034,PRD003,Medical Cover,Medical,Monthly,1438.97,0.0411,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0000042,CUST000035,PRD005,Savings Protection,Savings,Monthly,923.42,0.0616,Eastern,6,5,1,0.8333,At Risk,32,Medium
+POL0000043,CUST000036,PRD001,Life Protection,Life,Quarterly,825.07,0.055,Central,2,2,0,1.0,Active,15,Low
+POL0000044,CUST000037,PRD002,Family Protection,Life,Monthly,861.79,0.0115,Central,6,4,2,0.6667,Active,49,Medium
+POL0000045,CUST000038,PRD003,Medical Cover,Medical,Annually,1362.14,0.0389,Central,1,0,1,0.0,Lapsed,12,Low
+POL0000046,CUST000039,PRD002,Family Protection,Life,Monthly,1018.87,0.0291,Western,6,6,0,1.0,Active,16,Low
+POL0000047,CUST000039,PRD001,Life Protection,Life,Monthly,723.61,0.0207,Western,6,4,2,0.6667,Watch,42,Medium
+POL0000048,CUST000040,PRD005,Savings Protection,Savings,Monthly,993.17,0.0284,Western,6,4,2,0.6667,Lapsed,70,High
+POL0000049,CUST000041,PRD001,Life Protection,Life,Quarterly,693.22,0.0092,Eastern,2,2,0,1.0,Active,0,Low
+POL0000050,CUST000041,PRD001,Life Protection,Life,Quarterly,814.88,0.0109,Eastern,2,2,0,1.0,Active,0,Low
+POL0000051,CUST000042,PRD004,Personal Accident,Accident,Monthly,368.22,0.0105,Central,6,6,0,1.0,At Risk,15,Low
+POL0000052,CUST000043,PRD003,Medical Cover,Medical,Quarterly,1230.45,0.0352,Western,2,1,1,0.5,Lapsed,29,Low
+POL0000053,CUST000044,PRD002,Family Protection,Life,Monthly,894.51,0.0256,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000054,CUST000045,PRD005,Savings Protection,Savings,Quarterly,1145.46,0.0764,Eastern,2,2,0,1.0,Lapsed,12,Low
+POL0000055,CUST000046,PRD005,Savings Protection,Savings,Monthly,975.82,0.0651,Central,6,6,0,1.0,Active,25,Low
+POL0000056,CUST000046,PRD003,Medical Cover,Medical,Monthly,1144.75,0.0763,Central,6,1,5,0.1667,Lapsed,85,Critical
+POL0000057,CUST000047,PRD003,Medical Cover,Medical,Monthly,1805.8,0.1204,Western,6,3,3,0.5,Lapsed,100,Critical
+POL0000058,CUST000048,PRD001,Life Protection,Life,Monthly,591.67,0.0079,Central,6,6,0,1.0,At Risk,30,Low
+POL0000059,CUST000049,PRD004,Personal Accident,Accident,Monthly,420.53,0.0035,Northern,6,4,2,0.6667,Lapsed,62,High
+POL0000060,CUST000050,PRD003,Medical Cover,Medical,Monthly,1368.11,0.0912,Western,6,5,1,0.8333,Lapsed,79,High
+POL0000061,CUST000051,PRD002,Family Protection,Life,Monthly,953.61,0.0636,Central,6,4,2,0.6667,Lapsed,64,High
+POL0000062,CUST000052,PRD004,Personal Accident,Accident,Monthly,459.61,0.0131,Western,6,4,2,0.6667,Lapsed,42,Medium
+POL0000063,CUST000053,PRD004,Personal Accident,Accident,Monthly,401.97,0.0054,Central,6,5,1,0.8333,Active,27,Low
+POL0000064,CUST000054,PRD005,Savings Protection,Savings,Monthly,1227.48,0.0351,Central,6,6,0,1.0,Active,15,Low
+POL0000065,CUST000054,PRD003,Medical Cover,Medical,Monthly,1439.46,0.0411,Central,6,4,2,0.6667,Watch,39,Medium
+POL0000066,CUST000055,PRD001,Life Protection,Life,Monthly,824.04,0.0235,Eastern,6,6,0,1.0,Watch,18,Low
+POL0000067,CUST000056,PRD004,Personal Accident,Accident,Monthly,396.65,0.0113,Northern,6,5,1,0.8333,Watch,31,Medium
+POL0000068,CUST000056,PRD005,Savings Protection,Savings,Monthly,1326.03,0.0379,Northern,6,6,0,1.0,Active,17,Low
+POL0000069,CUST000057,PRD002,Family Protection,Life,Annually,1026.27,0.0293,Northern,1,1,0,1.0,Active,11,Low
+POL0000070,CUST000058,PRD001,Life Protection,Life,Monthly,834.9,0.0239,Eastern,6,6,0,1.0,Active,18,Low
+POL0000071,CUST000059,PRD003,Medical Cover,Medical,Monthly,1567.07,0.0131,Central,6,6,0,1.0,Active,15,Low
+POL0000072,CUST000060,PRD003,Medical Cover,Medical,Annually,1458.99,0.0973,Central,1,0,1,0.0,Lapsed,57,Medium
+POL0000073,CUST000061,PRD003,Medical Cover,Medical,Quarterly,1201.23,0.0801,Central,2,1,1,0.5,Active,57,Medium
+POL0000074,CUST000062,PRD004,Personal Accident,Accident,Monthly,555.26,0.0046,Northern,6,6,0,1.0,At Risk,34,Medium
+POL0000075,CUST000062,PRD002,Family Protection,Life,Quarterly,1419.47,0.0118,Northern,2,2,0,1.0,Active,17,Low
+POL0000076,CUST000063,PRD004,Personal Accident,Accident,Monthly,387.32,0.0052,Northern,6,5,1,0.8333,Lapsed,42,Medium
+POL0000077,CUST000064,PRD002,Family Protection,Life,Monthly,1390.84,0.0927,Northern,6,6,0,1.0,Watch,51,Medium
+POL0000078,CUST000064,PRD001,Life Protection,Life,Monthly,922.14,0.0615,Northern,6,4,2,0.6667,At Risk,44,Medium
+POL0000079,CUST000065,PRD004,Personal Accident,Accident,Quarterly,452.35,0.0302,Northern,2,1,1,0.5,Lapsed,13,Low
+POL0000080,CUST000066,PRD002,Family Protection,Life,Monthly,1059.43,0.0303,Western,6,6,0,1.0,Active,16,Low
+POL0000081,CUST000067,PRD002,Family Protection,Life,Monthly,1208.98,0.0806,Central,6,4,2,0.6667,Lapsed,69,High
+POL0000082,CUST000068,PRD004,Personal Accident,Accident,Monthly,477.69,0.004,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000083,CUST000069,PRD005,Savings Protection,Savings,Monthly,1198.91,0.0799,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000084,CUST000070,PRD004,Personal Accident,Accident,Annually,480.07,0.0064,Central,1,1,0,1.0,Active,0,Low
+POL0000085,CUST000071,PRD005,Savings Protection,Savings,Monthly,1313.14,0.0375,Central,6,6,0,1.0,Active,15,Low
+POL0000086,CUST000072,PRD001,Life Protection,Life,Monthly,678.35,0.0452,Western,6,5,1,0.8333,Lapsed,29,Low
+POL0000087,CUST000073,PRD005,Savings Protection,Savings,Quarterly,1338.5,0.0892,Northern,2,1,1,0.5,Active,48,Medium
+POL0000088,CUST000074,PRD002,Family Protection,Life,Monthly,1397.55,0.0186,Northern,6,6,0,1.0,Active,17,Low
+POL0000089,CUST000075,PRD002,Family Protection,Life,Monthly,1279.78,0.0366,Western,6,6,0,1.0,Active,16,Low
+POL0000090,CUST000075,PRD004,Personal Accident,Accident,Annually,527.02,0.0151,Western,1,1,0,1.0,Active,0,Low
+POL0000091,CUST000076,PRD003,Medical Cover,Medical,Monthly,1216.36,0.0348,Eastern,6,2,4,0.3333,Lapsed,87,Critical
+POL0000092,CUST000077,PRD005,Savings Protection,Savings,Monthly,1261.96,0.0361,Eastern,6,5,1,0.8333,Active,50,Medium
+POL0000093,CUST000078,PRD001,Life Protection,Life,Monthly,917.85,0.0262,Northern,6,6,0,1.0,Active,17,Low
+POL0000094,CUST000079,PRD002,Family Protection,Life,Monthly,868.49,0.0579,Central,6,3,3,0.5,Lapsed,66,High
+POL0000095,CUST000080,PRD003,Medical Cover,Medical,Monthly,1702.13,0.0486,Northern,6,6,0,1.0,Watch,17,Low
+POL0000096,CUST000081,PRD004,Personal Accident,Accident,Monthly,439.32,0.0293,Western,6,6,0,1.0,Watch,33,Medium
+POL0000097,CUST000082,PRD001,Life Protection,Life,Monthly,971.47,0.0278,Northern,6,5,1,0.8333,At Risk,31,Medium
+POL0000098,CUST000082,PRD003,Medical Cover,Medical,Monthly,1981.7,0.0566,Northern,6,4,2,0.6667,Active,44,Medium
+POL0000099,CUST000083,PRD004,Personal Accident,Accident,Monthly,528.95,0.0071,Eastern,6,6,0,1.0,Active,18,Low
+POL0000100,CUST000084,PRD004,Personal Accident,Accident,Monthly,521.98,0.0043,Central,6,5,1,0.8333,Active,27,Low
+POL0000101,CUST000085,PRD002,Family Protection,Life,Quarterly,973.38,0.0278,Northern,2,1,1,0.5,Active,42,Medium
+POL0000102,CUST000086,PRD003,Medical Cover,Medical,Monthly,1398.07,0.0117,Northern,6,3,3,0.5,Watch,58,Medium
+POL0000103,CUST000087,PRD004,Personal Accident,Accident,Monthly,338.51,0.0226,Eastern,6,6,0,1.0,Active,36,Medium
+POL0000104,CUST000088,PRD001,Life Protection,Life,Annually,760.72,0.0507,Central,1,1,0,1.0,Active,0,Low
+POL0000105,CUST000089,PRD005,Savings Protection,Savings,Monthly,1397.42,0.0932,Northern,6,6,0,1.0,Watch,51,Medium
+POL0000106,CUST000090,PRD005,Savings Protection,Savings,Monthly,1018.16,0.0679,Northern,6,6,0,1.0,Active,17,Low
+POL0000107,CUST000091,PRD003,Medical Cover,Medical,Annually,1320.25,0.0377,Western,1,1,0,1.0,Active,16,Low
+POL0000108,CUST000092,PRD005,Savings Protection,Savings,Monthly,1052.45,0.0301,Western,6,6,0,1.0,At Risk,16,Low
+POL0000109,CUST000093,PRD001,Life Protection,Life,Quarterly,721.84,0.0481,Northern,2,2,0,1.0,Active,0,Low
+POL0000110,CUST000094,PRD003,Medical Cover,Medical,Monthly,1314.49,0.0376,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000111,CUST000095,PRD002,Family Protection,Life,Monthly,922.66,0.0264,Western,6,6,0,1.0,At Risk,33,Medium
+POL0000112,CUST000096,PRD002,Family Protection,Life,Monthly,1268.47,0.0846,Central,6,5,1,0.8333,Lapsed,72,High
+POL0000113,CUST000097,PRD004,Personal Accident,Accident,Monthly,386.91,0.0258,Western,6,6,0,1.0,Active,27,Low
+POL0000114,CUST000097,PRD003,Medical Cover,Medical,Monthly,1244.61,0.083,Western,6,5,1,0.8333,Lapsed,73,High
+POL0000115,CUST000097,PRD001,Life Protection,Life,Monthly,605.92,0.0404,Western,6,6,0,1.0,Active,27,Low
+POL0000116,CUST000098,PRD005,Savings Protection,Savings,Monthly,1168.42,0.0156,Central,6,6,0,1.0,Active,15,Low
+POL0000117,CUST000099,PRD004,Personal Accident,Accident,Quarterly,416.39,0.0278,Eastern,2,1,1,0.5,Lapsed,32,Medium
+POL0000118,CUST000100,PRD001,Life Protection,Life,Quarterly,660.16,0.044,Central,2,1,1,0.5,Active,12,Low
+POL0000119,CUST000101,PRD002,Family Protection,Life,Quarterly,1410.0,0.0188,Central,2,2,0,1.0,Active,0,Low
+POL0000120,CUST000102,PRD003,Medical Cover,Medical,Monthly,1498.94,0.0428,Western,6,5,1,0.8333,Watch,29,Low
+POL0000121,CUST000103,PRD005,Savings Protection,Savings,Monthly,1498.74,0.0428,Eastern,6,5,1,0.8333,Lapsed,32,Medium
+POL0000122,CUST000104,PRD003,Medical Cover,Medical,Monthly,1588.85,0.0212,Eastern,6,5,1,0.8333,Watch,32,Medium
+POL0000123,CUST000105,PRD001,Life Protection,Life,Quarterly,925.29,0.0264,Northern,2,2,0,1.0,Active,0,Low
+POL0000124,CUST000106,PRD004,Personal Accident,Accident,Monthly,384.91,0.0257,Western,6,6,0,1.0,Active,16,Low
+POL0000125,CUST000107,PRD005,Savings Protection,Savings,Monthly,1178.76,0.0786,Western,6,5,1,0.8333,At Risk,29,Low
+POL0000126,CUST000108,PRD001,Life Protection,Life,Monthly,631.33,0.0421,Western,6,4,2,0.6667,Lapsed,59,Medium
+POL0000127,CUST000109,PRD001,Life Protection,Life,Annually,761.1,0.0507,Western,1,1,0,1.0,Active,0,Low
+POL0000128,CUST000109,PRD001,Life Protection,Life,Annually,638.59,0.0426,Western,1,0,1,0.0,Lapsed,13,Low
+POL0000129,CUST000110,PRD005,Savings Protection,Savings,Monthly,1039.19,0.0139,Eastern,6,6,0,1.0,Active,18,Low
+POL0000130,CUST000111,PRD005,Savings Protection,Savings,Monthly,1108.44,0.0739,Central,6,6,0,1.0,Active,15,Low
+POL0000131,CUST000112,PRD002,Family Protection,Life,Monthly,1297.92,0.0173,Northern,6,6,0,1.0,Lapsed,34,Medium
+POL0000132,CUST000113,PRD002,Family Protection,Life,Monthly,943.62,0.0629,Western,6,6,0,1.0,Watch,16,Low
+POL0000133,CUST000114,PRD001,Life Protection,Life,Quarterly,642.49,0.0184,Central,2,2,0,1.0,Active,0,Low
+POL0000134,CUST000115,PRD002,Family Protection,Life,Monthly,1331.07,0.0887,Western,6,6,0,1.0,At Risk,49,Medium
+POL0000135,CUST000116,PRD004,Personal Accident,Accident,Monthly,475.33,0.0136,Eastern,6,6,0,1.0,Active,18,Low
+POL0000136,CUST000117,PRD004,Personal Accident,Accident,Quarterly,546.57,0.0156,Eastern,2,2,0,1.0,Active,0,Low
+POL0000137,CUST000118,PRD002,Family Protection,Life,Quarterly,1008.23,0.0672,Northern,2,1,1,0.5,Lapsed,13,Low
+POL0000138,CUST000119,PRD002,Family Protection,Life,Annually,952.6,0.0272,Northern,1,1,0,1.0,Active,0,Low
+POL0000139,CUST000119,PRD003,Medical Cover,Medical,Monthly,1284.89,0.0367,Northern,6,6,0,1.0,Active,17,Low
+POL0000140,CUST000120,PRD005,Savings Protection,Savings,Monthly,1228.2,0.0819,Northern,6,6,0,1.0,At Risk,51,Medium
+POL0000141,CUST000121,PRD005,Savings Protection,Savings,Annually,1284.5,0.0856,Northern,1,1,0,1.0,Active,34,Medium
+POL0000142,CUST000122,PRD005,Savings Protection,Savings,Monthly,1056.93,0.0141,Central,6,6,0,1.0,Active,15,Low
+POL0000143,CUST000123,PRD003,Medical Cover,Medical,Annually,1414.7,0.0404,Western,1,1,0,1.0,Active,0,Low
+POL0000144,CUST000124,PRD002,Family Protection,Life,Monthly,842.2,0.0241,Eastern,6,5,1,0.8333,Lapsed,50,Medium
+POL0000145,CUST000125,PRD004,Personal Accident,Accident,Monthly,466.57,0.0311,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000146,CUST000126,PRD002,Family Protection,Life,Monthly,1173.65,0.0156,Northern,6,6,0,1.0,Active,17,Low
+POL0000147,CUST000127,PRD004,Personal Accident,Accident,Monthly,367.36,0.0245,Eastern,6,4,2,0.6667,Watch,46,Medium
+POL0000148,CUST000128,PRD004,Personal Accident,Accident,Monthly,540.45,0.0154,Central,6,6,0,1.0,At Risk,30,Low
+POL0000149,CUST000129,PRD001,Life Protection,Life,Monthly,857.82,0.0572,Central,6,6,0,1.0,Watch,15,Low
+POL0000150,CUST000130,PRD005,Savings Protection,Savings,Annually,925.55,0.0123,Central,1,1,0,1.0,Active,10,Low
+POL0000151,CUST000131,PRD001,Life Protection,Life,Monthly,1022.87,0.0682,Central,6,6,0,1.0,Watch,15,Low
+POL0000152,CUST000132,PRD004,Personal Accident,Accident,Annually,388.54,0.0111,Western,1,1,0,1.0,Active,11,Low
+POL0000153,CUST000133,PRD004,Personal Accident,Accident,Quarterly,364.43,0.0049,Eastern,2,2,0,1.0,Active,0,Low
+POL0000154,CUST000134,PRD002,Family Protection,Life,Quarterly,1217.67,0.0162,Northern,2,2,0,1.0,Active,0,Low
+POL0000155,CUST000135,PRD003,Medical Cover,Medical,Monthly,1459.71,0.0417,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000156,CUST000136,PRD004,Personal Accident,Accident,Monthly,432.67,0.0058,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000157,CUST000136,PRD002,Family Protection,Life,Monthly,987.07,0.0132,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000158,CUST000137,PRD002,Family Protection,Life,Monthly,1034.89,0.0296,Eastern,6,2,4,0.3333,Lapsed,93,Critical
+POL0000159,CUST000138,PRD005,Savings Protection,Savings,Monthly,1452.73,0.0194,Northern,6,6,0,1.0,Active,17,Low
+POL0000160,CUST000139,PRD005,Savings Protection,Savings,Monthly,1025.55,0.0293,Western,6,6,0,1.0,At Risk,33,Medium
+POL0000161,CUST000140,PRD001,Life Protection,Life,Monthly,766.74,0.0219,Western,6,3,3,0.5,Lapsed,56,Medium
+POL0000162,CUST000141,PRD005,Savings Protection,Savings,Monthly,1089.3,0.0726,Central,6,6,0,1.0,At Risk,30,Low
+POL0000163,CUST000142,PRD005,Savings Protection,Savings,Monthly,1309.61,0.0873,Northern,6,5,1,0.8333,Watch,65,High
+POL0000164,CUST000143,PRD001,Life Protection,Life,Monthly,862.38,0.0575,Eastern,6,5,1,0.8333,Watch,32,Medium
+POL0000165,CUST000144,PRD003,Medical Cover,Medical,Monthly,1277.68,0.0852,Northern,6,5,1,0.8333,Lapsed,65,High
+POL0000166,CUST000144,PRD002,Family Protection,Life,Monthly,923.74,0.0616,Northern,6,1,5,0.1667,Lapsed,86,Critical
+POL0000167,CUST000145,PRD002,Family Protection,Life,Quarterly,1215.84,0.0347,Northern,2,2,0,1.0,Active,0,Low
+POL0000168,CUST000146,PRD005,Savings Protection,Savings,Monthly,1236.62,0.0353,Western,6,6,0,1.0,Active,33,Medium
+POL0000169,CUST000146,PRD004,Personal Accident,Accident,Quarterly,493.21,0.0141,Western,2,2,0,1.0,Active,16,Low
+POL0000170,CUST000147,PRD005,Savings Protection,Savings,Annually,1086.75,0.0724,Central,1,1,0,1.0,Active,0,Low
+POL0000171,CUST000148,PRD001,Life Protection,Life,Monthly,824.32,0.0236,Northern,6,6,0,1.0,Active,17,Low
+POL0000172,CUST000149,PRD003,Medical Cover,Medical,Monthly,1428.79,0.0953,Central,6,2,4,0.3333,Lapsed,93,Critical
+POL0000173,CUST000149,PRD001,Life Protection,Life,Annually,717.17,0.0478,Central,1,1,0,1.0,Active,0,Low
+POL0000174,CUST000150,PRD004,Personal Accident,Accident,Monthly,467.14,0.0311,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000175,CUST000151,PRD003,Medical Cover,Medical,Monthly,1339.23,0.0893,Eastern,6,3,3,0.5,Lapsed,97,Critical
+POL0000176,CUST000152,PRD005,Savings Protection,Savings,Monthly,1105.65,0.0147,Northern,6,6,0,1.0,Active,46,Medium
+POL0000177,CUST000152,PRD003,Medical Cover,Medical,Monthly,1100.15,0.0147,Northern,6,6,0,1.0,Lapsed,46,Medium
+POL0000178,CUST000153,PRD005,Savings Protection,Savings,Monthly,1112.66,0.0318,Eastern,6,6,0,1.0,Watch,18,Low
+POL0000179,CUST000154,PRD001,Life Protection,Life,Monthly,921.76,0.0263,Western,6,6,0,1.0,Lapsed,33,Medium
+POL0000180,CUST000155,PRD003,Medical Cover,Medical,Monthly,1311.27,0.0375,Central,6,6,0,1.0,Lapsed,25,Low
+POL0000181,CUST000156,PRD002,Family Protection,Life,Monthly,1049.74,0.014,Western,6,6,0,1.0,Active,33,Medium
+POL0000182,CUST000157,PRD002,Family Protection,Life,Monthly,1043.45,0.0298,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000183,CUST000158,PRD003,Medical Cover,Medical,Monthly,1089.35,0.0311,Western,6,4,2,0.6667,Lapsed,59,Medium
+POL0000184,CUST000159,PRD005,Savings Protection,Savings,Monthly,1238.07,0.0825,Western,6,5,1,0.8333,Watch,62,High
+POL0000185,CUST000160,PRD003,Medical Cover,Medical,Monthly,1649.04,0.0471,Eastern,6,1,5,0.1667,Lapsed,90,Critical
+POL0000186,CUST000161,PRD005,Savings Protection,Savings,Quarterly,1115.82,0.0319,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000187,CUST000162,PRD005,Savings Protection,Savings,Annually,1310.51,0.0874,Central,1,1,0,1.0,Active,45,Medium
+POL0000188,CUST000163,PRD005,Savings Protection,Savings,Monthly,1107.15,0.0738,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000189,CUST000164,PRD002,Family Protection,Life,Quarterly,965.76,0.0644,Northern,2,2,0,1.0,Lapsed,11,Low
+POL0000190,CUST000164,PRD003,Medical Cover,Medical,Annually,1146.36,0.0764,Northern,1,1,0,1.0,Active,11,Low
+POL0000191,CUST000165,PRD005,Savings Protection,Savings,Monthly,945.14,0.027,Northern,6,5,1,0.8333,Watch,42,Medium
+POL0000192,CUST000165,PRD004,Personal Accident,Accident,Monthly,376.02,0.0107,Northern,6,5,1,0.8333,Active,42,Medium
+POL0000193,CUST000166,PRD005,Savings Protection,Savings,Annually,1171.34,0.0335,Eastern,1,1,0,1.0,Active,0,Low
+POL0000194,CUST000166,PRD001,Life Protection,Life,Quarterly,793.2,0.0227,Eastern,2,2,0,1.0,Lapsed,0,Low
+POL0000195,CUST000167,PRD003,Medical Cover,Medical,Monthly,1870.24,0.1247,Central,6,0,6,0.0,Lapsed,100,Critical
+POL0000196,CUST000168,PRD001,Life Protection,Life,Quarterly,672.67,0.0448,Northern,2,0,2,0.0,Lapsed,39,Medium
+POL0000197,CUST000169,PRD003,Medical Cover,Medical,Monthly,1343.0,0.0384,Northern,6,6,0,1.0,Lapsed,28,Low
+POL0000198,CUST000170,PRD004,Personal Accident,Accident,Monthly,410.72,0.0274,Eastern,6,4,2,0.6667,At Risk,46,Medium
+POL0000199,CUST000171,PRD001,Life Protection,Life,Monthly,730.08,0.0097,Western,6,5,1,0.8333,Active,29,Low
+POL0000200,CUST000171,PRD003,Medical Cover,Medical,Annually,1650.79,0.022,Western,1,0,1,0.0,Lapsed,13,Low
+POL0000201,CUST000172,PRD005,Savings Protection,Savings,Monthly,1181.99,0.0788,Eastern,6,6,0,1.0,Active,36,Medium
+POL0000202,CUST000173,PRD001,Life Protection,Life,Monthly,742.0,0.0212,Western,6,5,1,0.8333,At Risk,29,Low
+POL0000203,CUST000174,PRD002,Family Protection,Life,Monthly,962.92,0.0275,Eastern,6,5,1,0.8333,Active,44,Medium
+POL0000204,CUST000174,PRD005,Savings Protection,Savings,Monthly,922.35,0.0264,Eastern,6,3,3,0.5,Watch,73,High
+POL0000205,CUST000175,PRD005,Savings Protection,Savings,Annually,941.76,0.0078,Northern,1,1,0,1.0,Active,11,Low
+POL0000206,CUST000175,PRD002,Family Protection,Life,Quarterly,861.88,0.0072,Northern,2,2,0,1.0,Active,11,Low
+POL0000207,CUST000176,PRD005,Savings Protection,Savings,Annually,991.01,0.0661,Central,1,1,0,1.0,Active,0,Low
+POL0000208,CUST000177,PRD003,Medical Cover,Medical,Monthly,1270.84,0.0363,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0000209,CUST000177,PRD005,Savings Protection,Savings,Monthly,1071.21,0.0306,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0000210,CUST000178,PRD005,Savings Protection,Savings,Monthly,1015.85,0.0135,Northern,6,6,0,1.0,Active,28,Low
+POL0000211,CUST000179,PRD003,Medical Cover,Medical,Annually,1107.45,0.0092,Eastern,1,1,0,1.0,Active,12,Low
+POL0000212,CUST000180,PRD002,Family Protection,Life,Annually,1209.53,0.0806,Western,1,1,0,1.0,Active,33,Medium
+POL0000213,CUST000181,PRD002,Family Protection,Life,Monthly,1187.71,0.0158,Central,6,6,0,1.0,Lapsed,15,Low
+POL0000214,CUST000181,PRD004,Personal Accident,Accident,Monthly,438.04,0.0058,Central,6,6,0,1.0,Watch,15,Low
+POL0000215,CUST000182,PRD003,Medical Cover,Medical,Monthly,1400.54,0.0187,Central,6,4,2,0.6667,Lapsed,39,Medium
+POL0000216,CUST000183,PRD001,Life Protection,Life,Monthly,920.63,0.0263,Northern,6,5,1,0.8333,At Risk,31,Medium
+POL0000217,CUST000184,PRD002,Family Protection,Life,Quarterly,1186.07,0.0791,Western,2,2,0,1.0,Lapsed,0,Low
+POL0000218,CUST000184,PRD002,Family Protection,Life,Monthly,1136.38,0.0758,Western,6,2,4,0.3333,Lapsed,69,High
+POL0000219,CUST000185,PRD004,Personal Accident,Accident,Annually,355.73,0.0102,Western,1,1,0,1.0,Active,0,Low
+POL0000220,CUST000186,PRD005,Savings Protection,Savings,Quarterly,940.19,0.0125,Northern,2,2,0,1.0,Active,17,Low
+POL0000221,CUST000187,PRD001,Life Protection,Life,Monthly,757.97,0.0063,Northern,6,6,0,1.0,Active,17,Low
+POL0000222,CUST000187,PRD003,Medical Cover,Medical,Monthly,1389.53,0.0116,Northern,6,6,0,1.0,Watch,17,Low
+POL0000223,CUST000188,PRD005,Savings Protection,Savings,Monthly,1275.6,0.0364,Western,6,6,0,1.0,Active,16,Low
+POL0000224,CUST000189,PRD001,Life Protection,Life,Quarterly,1004.62,0.067,Eastern,2,2,0,1.0,Active,0,Low
+POL0000225,CUST000189,PRD001,Life Protection,Life,Quarterly,900.15,0.06,Eastern,2,2,0,1.0,Active,0,Low
+POL0000226,CUST000190,PRD003,Medical Cover,Medical,Monthly,1266.27,0.0169,Western,6,6,0,1.0,Watch,16,Low
+POL0000227,CUST000191,PRD002,Family Protection,Life,Monthly,1226.86,0.0351,Central,6,6,0,1.0,Watch,15,Low
+POL0000228,CUST000191,PRD004,Personal Accident,Accident,Quarterly,451.8,0.0129,Central,2,1,1,0.5,Active,12,Low
+POL0000229,CUST000192,PRD001,Life Protection,Life,Monthly,993.55,0.0132,Eastern,6,6,0,1.0,Active,18,Low
+POL0000230,CUST000193,PRD004,Personal Accident,Accident,Quarterly,388.5,0.0111,Eastern,2,2,0,1.0,Active,12,Low
+POL0000231,CUST000194,PRD002,Family Protection,Life,Monthly,1026.73,0.0293,Central,6,5,1,0.8333,At Risk,37,Medium
+POL0000232,CUST000195,PRD004,Personal Accident,Accident,Annually,369.5,0.0049,Central,1,1,0,1.0,Active,0,Low
+POL0000233,CUST000196,PRD001,Life Protection,Life,Monthly,824.11,0.0069,Central,6,6,0,1.0,Active,15,Low
+POL0000234,CUST000197,PRD001,Life Protection,Life,Annually,661.9,0.0088,Eastern,1,1,0,1.0,Active,12,Low
+POL0000235,CUST000198,PRD003,Medical Cover,Medical,Quarterly,1678.43,0.0224,Northern,2,2,0,1.0,Active,0,Low
+POL0000236,CUST000199,PRD005,Savings Protection,Savings,Monthly,1130.21,0.0323,Central,6,6,0,1.0,Active,15,Low
+POL0000237,CUST000200,PRD003,Medical Cover,Medical,Quarterly,1229.31,0.0102,Western,2,1,1,0.5,Active,29,Low
+POL0000238,CUST000201,PRD005,Savings Protection,Savings,Monthly,1327.78,0.0885,Eastern,6,1,5,0.1667,Lapsed,100,Critical
+POL0000239,CUST000202,PRD002,Family Protection,Life,Monthly,1080.78,0.0721,Central,6,5,1,0.8333,Active,27,Low
+POL0000240,CUST000203,PRD002,Family Protection,Life,Annually,1024.35,0.0683,Northern,1,1,0,1.0,Active,11,Low
+POL0000241,CUST000204,PRD002,Family Protection,Life,Monthly,833.13,0.0555,Western,6,1,5,0.1667,Lapsed,93,Critical
+POL0000242,CUST000205,PRD003,Medical Cover,Medical,Annually,1850.97,0.0529,Western,1,1,0,1.0,Active,0,Low
+POL0000243,CUST000206,PRD002,Family Protection,Life,Quarterly,828.56,0.0237,Eastern,2,2,0,1.0,Active,0,Low
+POL0000244,CUST000207,PRD001,Life Protection,Life,Quarterly,878.27,0.0251,Eastern,2,2,0,1.0,Active,0,Low
+POL0000245,CUST000208,PRD002,Family Protection,Life,Monthly,1162.75,0.0775,Eastern,6,4,2,0.6667,At Risk,46,Medium
+POL0000246,CUST000209,PRD005,Savings Protection,Savings,Monthly,1507.59,0.1005,Northern,6,5,1,0.8333,Watch,65,High
+POL0000247,CUST000209,PRD002,Family Protection,Life,Monthly,1385.53,0.0924,Northern,6,3,3,0.5,Lapsed,93,Critical
+POL0000248,CUST000210,PRD005,Savings Protection,Savings,Quarterly,1031.6,0.0688,Eastern,2,2,0,1.0,Active,18,Low
+POL0000249,CUST000210,PRD001,Life Protection,Life,Monthly,625.15,0.0417,Eastern,6,6,0,1.0,Active,36,Medium
+POL0000250,CUST000211,PRD001,Life Protection,Life,Monthly,646.14,0.0431,Northern,6,3,3,0.5,Lapsed,75,High
+POL0000251,CUST000211,PRD001,Life Protection,Life,Quarterly,682.0,0.0455,Northern,2,2,0,1.0,Active,17,Low
+POL0000252,CUST000212,PRD005,Savings Protection,Savings,Quarterly,1130.36,0.0151,Northern,2,2,0,1.0,Active,0,Low
+POL0000253,CUST000213,PRD004,Personal Accident,Accident,Monthly,526.77,0.0151,Eastern,6,2,4,0.3333,Lapsed,75,High
+POL0000254,CUST000214,PRD001,Life Protection,Life,Monthly,813.79,0.0543,Western,6,4,2,0.6667,Lapsed,59,Medium
+POL0000255,CUST000214,PRD005,Savings Protection,Savings,Monthly,1106.97,0.0738,Western,6,3,3,0.5,Lapsed,72,High
+POL0000256,CUST000215,PRD003,Medical Cover,Medical,Monthly,1186.31,0.0339,Central,6,5,1,0.8333,At Risk,42,Medium
+POL0000257,CUST000216,PRD005,Savings Protection,Savings,Quarterly,1057.89,0.0705,Northern,2,1,1,0.5,Active,25,Low
+POL0000258,CUST000216,PRD005,Savings Protection,Savings,Monthly,1058.14,0.0705,Northern,6,6,0,1.0,Lapsed,28,Low
+POL0000259,CUST000217,PRD003,Medical Cover,Medical,Monthly,1320.15,0.088,Northern,6,4,2,0.6667,Lapsed,79,High
+POL0000260,CUST000218,PRD003,Medical Cover,Medical,Monthly,1298.42,0.0173,Northern,6,6,0,1.0,Active,17,Low
+POL0000261,CUST000219,PRD005,Savings Protection,Savings,Quarterly,1413.07,0.0188,Northern,2,2,0,1.0,Active,0,Low
+POL0000262,CUST000219,PRD002,Family Protection,Life,Annually,1242.43,0.0166,Northern,1,1,0,1.0,Active,0,Low
+POL0000263,CUST000220,PRD004,Personal Accident,Accident,Monthly,558.04,0.0372,Central,6,6,0,1.0,Watch,30,Low
+POL0000264,CUST000221,PRD002,Family Protection,Life,Monthly,898.44,0.0599,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000265,CUST000222,PRD004,Personal Accident,Accident,Quarterly,417.14,0.0278,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000266,CUST000223,PRD001,Life Protection,Life,Monthly,661.74,0.0088,Northern,6,6,0,1.0,Lapsed,17,Low
+POL0000267,CUST000223,PRD003,Medical Cover,Medical,Annually,1326.11,0.0177,Northern,1,1,0,1.0,Active,0,Low
+POL0000268,CUST000224,PRD004,Personal Accident,Accident,Monthly,364.71,0.0243,Central,6,5,1,0.8333,Watch,27,Low
+POL0000269,CUST000225,PRD003,Medical Cover,Medical,Monthly,1684.53,0.0225,Western,6,2,4,0.3333,Lapsed,85,Critical
+POL0000270,CUST000226,PRD005,Savings Protection,Savings,Monthly,1013.68,0.0676,Eastern,6,3,3,0.5,Lapsed,73,High
+POL0000271,CUST000226,PRD001,Life Protection,Life,Monthly,605.43,0.0404,Eastern,6,3,3,0.5,At Risk,73,High
+POL0000272,CUST000227,PRD001,Life Protection,Life,Monthly,742.61,0.0495,Northern,6,6,0,1.0,Active,28,Low
+POL0000273,CUST000228,PRD004,Personal Accident,Accident,Quarterly,398.14,0.0114,Eastern,2,2,0,1.0,Active,18,Low
+POL0000274,CUST000229,PRD001,Life Protection,Life,Annually,849.9,0.0567,Western,1,1,0,1.0,Active,16,Low
+POL0000275,CUST000229,PRD005,Savings Protection,Savings,Annually,1362.61,0.0908,Western,1,1,0,1.0,Active,49,Medium
+POL0000276,CUST000230,PRD002,Family Protection,Life,Quarterly,833.98,0.0238,Eastern,2,2,0,1.0,Active,12,Low
+POL0000277,CUST000231,PRD002,Family Protection,Life,Quarterly,1438.46,0.0959,Eastern,2,2,0,1.0,Active,36,Medium
+POL0000278,CUST000231,PRD002,Family Protection,Life,Monthly,1440.96,0.0961,Eastern,6,5,1,0.8333,Lapsed,68,High
+POL0000279,CUST000231,PRD001,Life Protection,Life,Annually,1046.01,0.0697,Eastern,1,1,0,1.0,Active,0,Low
+POL0000280,CUST000232,PRD004,Personal Accident,Accident,Monthly,398.94,0.0053,Central,6,5,1,0.8333,At Risk,42,Medium
+POL0000281,CUST000233,PRD003,Medical Cover,Medical,Monthly,1249.03,0.0833,Central,6,5,1,0.8333,Lapsed,57,Medium
+POL0000282,CUST000234,PRD002,Family Protection,Life,Monthly,1076.42,0.0718,Eastern,6,0,6,0.0,Lapsed,100,Critical
+POL0000283,CUST000235,PRD003,Medical Cover,Medical,Annually,1193.94,0.0099,Central,1,1,0,1.0,Active,0,Low
+POL0000284,CUST000236,PRD003,Medical Cover,Medical,Monthly,1335.21,0.089,Central,6,6,0,1.0,At Risk,45,Medium
+POL0000285,CUST000237,PRD002,Family Protection,Life,Quarterly,1306.19,0.0174,Northern,2,2,0,1.0,Active,0,Low
+POL0000286,CUST000238,PRD002,Family Protection,Life,Monthly,854.05,0.0244,Northern,6,6,0,1.0,Active,28,Low
+POL0000287,CUST000239,PRD005,Savings Protection,Savings,Monthly,1131.76,0.0755,Central,6,5,1,0.8333,At Risk,37,Medium
+POL0000288,CUST000240,PRD005,Savings Protection,Savings,Monthly,1054.34,0.0703,Northern,6,6,0,1.0,Lapsed,28,Low
+POL0000289,CUST000240,PRD004,Personal Accident,Accident,Monthly,362.18,0.0241,Northern,6,5,1,0.8333,Lapsed,42,Medium
+POL0000290,CUST000241,PRD004,Personal Accident,Accident,Monthly,351.19,0.01,Eastern,6,6,0,1.0,At Risk,30,Low
+POL0000291,CUST000242,PRD005,Savings Protection,Savings,Monthly,1088.07,0.0311,Eastern,6,6,0,1.0,Active,18,Low
+POL0000292,CUST000243,PRD003,Medical Cover,Medical,Monthly,1708.89,0.0488,Western,6,6,0,1.0,Active,16,Low
+POL0000293,CUST000244,PRD004,Personal Accident,Accident,Annually,556.82,0.0371,Eastern,1,1,0,1.0,Active,0,Low
+POL0000294,CUST000245,PRD005,Savings Protection,Savings,Quarterly,1263.47,0.0842,Eastern,2,0,2,0.0,Lapsed,64,High
+POL0000295,CUST000246,PRD004,Personal Accident,Accident,Quarterly,351.67,0.01,Central,2,1,1,0.5,Active,27,Low
+POL0000296,CUST000246,PRD001,Life Protection,Life,Quarterly,738.05,0.0211,Central,2,2,0,1.0,Active,15,Low
+POL0000297,CUST000247,PRD005,Savings Protection,Savings,Annually,1322.75,0.0378,Western,1,1,0,1.0,Active,0,Low
+POL0000298,CUST000248,PRD004,Personal Accident,Accident,Monthly,388.77,0.0259,Eastern,6,5,1,0.8333,Watch,32,Medium
+POL0000299,CUST000249,PRD004,Personal Accident,Accident,Monthly,438.56,0.0125,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000300,CUST000250,PRD001,Life Protection,Life,Quarterly,909.87,0.0607,Eastern,2,0,2,0.0,Lapsed,28,Low
+POL0000301,CUST000251,PRD001,Life Protection,Life,Monthly,765.95,0.0219,Eastern,6,6,0,1.0,Active,18,Low
+POL0000302,CUST000252,PRD002,Family Protection,Life,Monthly,1180.05,0.0787,Eastern,6,5,1,0.8333,Lapsed,50,Medium
+POL0000303,CUST000253,PRD002,Family Protection,Life,Quarterly,997.17,0.0133,Eastern,2,2,0,1.0,Active,12,Low
+POL0000304,CUST000254,PRD001,Life Protection,Life,Monthly,898.0,0.0257,Eastern,6,5,1,0.8333,Active,32,Medium
+POL0000305,CUST000255,PRD001,Life Protection,Life,Quarterly,933.18,0.0622,Central,2,2,0,1.0,Active,0,Low
+POL0000306,CUST000256,PRD001,Life Protection,Life,Monthly,594.77,0.005,Eastern,6,5,1,0.8333,Lapsed,62,High
+POL0000307,CUST000257,PRD002,Family Protection,Life,Monthly,1017.7,0.0291,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0000308,CUST000257,PRD004,Personal Accident,Accident,Quarterly,444.08,0.0127,Northern,2,2,0,1.0,Active,0,Low
+POL0000309,CUST000258,PRD001,Life Protection,Life,Quarterly,805.91,0.0537,Eastern,2,2,0,1.0,Active,0,Low
+POL0000310,CUST000258,PRD003,Medical Cover,Medical,Monthly,1693.71,0.1129,Eastern,6,3,3,0.5,Lapsed,97,Critical
+POL0000311,CUST000259,PRD004,Personal Accident,Accident,Monthly,448.65,0.0299,Central,6,5,1,0.8333,Active,27,Low
+POL0000312,CUST000260,PRD003,Medical Cover,Medical,Annually,1106.29,0.0738,Central,1,1,0,1.0,Active,25,Low
+POL0000313,CUST000261,PRD004,Personal Accident,Accident,Annually,397.46,0.0265,Northern,1,1,0,1.0,Active,11,Low
+POL0000314,CUST000262,PRD001,Life Protection,Life,Monthly,723.36,0.0207,Eastern,6,6,0,1.0,At Risk,30,Low
+POL0000315,CUST000263,PRD003,Medical Cover,Medical,Annually,1277.78,0.0852,Central,1,1,0,1.0,Active,30,Low
+POL0000316,CUST000263,PRD001,Life Protection,Life,Monthly,768.31,0.0512,Central,6,1,5,0.1667,Lapsed,75,High
+POL0000317,CUST000264,PRD001,Life Protection,Life,Monthly,755.38,0.0216,Western,6,6,0,1.0,Active,16,Low
+POL0000318,CUST000265,PRD003,Medical Cover,Medical,Monthly,1174.12,0.0335,Central,6,4,2,0.6667,Lapsed,64,High
+POL0000319,CUST000265,PRD005,Savings Protection,Savings,Monthly,943.71,0.027,Central,6,6,0,1.0,Active,40,Medium
+POL0000320,CUST000266,PRD003,Medical Cover,Medical,Monthly,1221.5,0.0349,Central,6,6,0,1.0,Active,15,Low
+POL0000321,CUST000267,PRD002,Family Protection,Life,Monthly,923.88,0.0616,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0000322,CUST000268,PRD001,Life Protection,Life,Monthly,690.66,0.046,Northern,6,5,1,0.8333,Lapsed,42,Medium
+POL0000323,CUST000269,PRD005,Savings Protection,Savings,Annually,914.54,0.061,Northern,1,1,0,1.0,Active,0,Low
+POL0000324,CUST000270,PRD002,Family Protection,Life,Monthly,858.85,0.0115,Central,6,6,0,1.0,Active,15,Low
+POL0000325,CUST000271,PRD004,Personal Accident,Accident,Monthly,381.52,0.0254,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000326,CUST000272,PRD003,Medical Cover,Medical,Quarterly,1276.72,0.0851,Eastern,2,1,1,0.5,Lapsed,62,High
+POL0000327,CUST000273,PRD001,Life Protection,Life,Monthly,746.59,0.01,Northern,6,4,2,0.6667,Lapsed,62,High
+POL0000328,CUST000274,PRD003,Medical Cover,Medical,Monthly,1213.31,0.0162,Eastern,6,4,2,0.6667,Lapsed,64,High
+POL0000329,CUST000275,PRD001,Life Protection,Life,Monthly,665.09,0.019,Eastern,6,6,0,1.0,Watch,36,Medium
+POL0000330,CUST000276,PRD004,Personal Accident,Accident,Monthly,358.99,0.0239,Northern,6,2,4,0.3333,Lapsed,89,Critical
+POL0000331,CUST000277,PRD004,Personal Accident,Accident,Monthly,505.28,0.0144,Western,6,5,1,0.8333,Active,29,Low
+POL0000332,CUST000278,PRD001,Life Protection,Life,Monthly,993.95,0.0663,Central,6,2,4,0.3333,Lapsed,63,High
+POL0000333,CUST000279,PRD005,Savings Protection,Savings,Monthly,1114.89,0.0743,Eastern,6,1,5,0.1667,Lapsed,100,Critical
+POL0000334,CUST000280,PRD003,Medical Cover,Medical,Quarterly,1221.61,0.0349,Northern,2,2,0,1.0,Lapsed,0,Low
+POL0000335,CUST000280,PRD002,Family Protection,Life,Monthly,1039.16,0.0297,Northern,6,6,0,1.0,Lapsed,17,Low
+POL0000336,CUST000281,PRD002,Family Protection,Life,Annually,1341.7,0.0383,Central,1,1,0,1.0,Active,15,Low
+POL0000337,CUST000281,PRD004,Personal Accident,Accident,Annually,496.2,0.0142,Central,1,1,0,1.0,Active,15,Low
+POL0000338,CUST000282,PRD002,Family Protection,Life,Monthly,820.76,0.0547,Western,6,2,4,0.3333,Lapsed,96,Critical
+POL0000339,CUST000283,PRD004,Personal Accident,Accident,Monthly,424.73,0.0121,Western,6,6,0,1.0,At Risk,33,Medium
+POL0000340,CUST000284,PRD001,Life Protection,Life,Quarterly,718.85,0.0205,Western,2,1,1,0.5,Lapsed,13,Low
+POL0000341,CUST000285,PRD001,Life Protection,Life,Quarterly,619.02,0.0413,Northern,2,2,0,1.0,Lapsed,0,Low
+POL0000342,CUST000286,PRD001,Life Protection,Life,Annually,822.42,0.0548,Eastern,1,1,0,1.0,Active,0,Low
+POL0000343,CUST000287,PRD003,Medical Cover,Medical,Monthly,1312.96,0.0875,Central,6,4,2,0.6667,Lapsed,69,High
+POL0000344,CUST000288,PRD003,Medical Cover,Medical,Annually,1223.48,0.0816,Eastern,1,1,0,1.0,Active,48,Medium
+POL0000345,CUST000289,PRD001,Life Protection,Life,Monthly,736.29,0.021,Central,6,6,0,1.0,At Risk,30,Low
+POL0000346,CUST000290,PRD001,Life Protection,Life,Annually,755.16,0.0063,Eastern,1,1,0,1.0,Active,0,Low
+POL0000347,CUST000290,PRD004,Personal Accident,Accident,Monthly,417.07,0.0035,Eastern,6,6,0,1.0,Watch,18,Low
+POL0000348,CUST000291,PRD005,Savings Protection,Savings,Annually,1119.94,0.0747,Eastern,1,1,0,1.0,Active,18,Low
+POL0000349,CUST000291,PRD003,Medical Cover,Medical,Monthly,1666.29,0.1111,Eastern,6,5,1,0.8333,Lapsed,86,Critical
+POL0000350,CUST000292,PRD003,Medical Cover,Medical,Quarterly,1524.61,0.1016,Western,2,0,2,0.0,Active,59,Medium
+POL0000351,CUST000293,PRD001,Life Protection,Life,Annually,673.57,0.0449,Central,1,1,0,1.0,Active,10,Low
+POL0000352,CUST000294,PRD004,Personal Accident,Accident,Quarterly,378.77,0.0108,Eastern,2,2,0,1.0,Active,0,Low
+POL0000353,CUST000294,PRD004,Personal Accident,Accident,Quarterly,416.74,0.0119,Eastern,2,1,1,0.5,Lapsed,14,Low
+POL0000354,CUST000295,PRD002,Family Protection,Life,Monthly,989.09,0.0659,Northern,6,6,0,1.0,Active,17,Low
+POL0000355,CUST000296,PRD001,Life Protection,Life,Quarterly,688.4,0.0459,Central,2,2,0,1.0,Active,25,Low
+POL0000356,CUST000297,PRD003,Medical Cover,Medical,Annually,1674.34,0.0223,Northern,1,1,0,1.0,Active,17,Low
+POL0000357,CUST000298,PRD004,Personal Accident,Accident,Quarterly,436.28,0.0125,Northern,2,2,0,1.0,Active,0,Low
+POL0000358,CUST000299,PRD005,Savings Protection,Savings,Monthly,1391.85,0.0398,Northern,6,6,0,1.0,Active,17,Low
+POL0000359,CUST000300,PRD001,Life Protection,Life,Monthly,833.29,0.0556,Central,6,5,1,0.8333,Active,27,Low
+POL0000360,CUST000301,PRD005,Savings Protection,Savings,Monthly,1162.16,0.0332,Western,6,6,0,1.0,At Risk,16,Low
+POL0000361,CUST000301,PRD004,Personal Accident,Accident,Monthly,432.41,0.0124,Western,6,6,0,1.0,Active,16,Low
+POL0000362,CUST000302,PRD005,Savings Protection,Savings,Quarterly,1023.22,0.0682,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000363,CUST000303,PRD002,Family Protection,Life,Monthly,830.92,0.0554,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0000364,CUST000304,PRD005,Savings Protection,Savings,Quarterly,965.92,0.0129,Western,2,2,0,1.0,Active,0,Low
+POL0000365,CUST000305,PRD003,Medical Cover,Medical,Quarterly,1613.72,0.0461,Central,2,2,0,1.0,Active,0,Low
+POL0000366,CUST000306,PRD005,Savings Protection,Savings,Quarterly,1096.22,0.0731,Eastern,2,2,0,1.0,Active,12,Low
+POL0000367,CUST000307,PRD005,Savings Protection,Savings,Quarterly,1014.35,0.0676,Eastern,2,2,0,1.0,Lapsed,18,Low
+POL0000368,CUST000308,PRD005,Savings Protection,Savings,Annually,1094.75,0.0313,Eastern,1,1,0,1.0,Active,0,Low
+POL0000369,CUST000309,PRD003,Medical Cover,Medical,Quarterly,1296.27,0.0108,Western,2,2,0,1.0,Lapsed,0,Low
+POL0000370,CUST000309,PRD004,Personal Accident,Accident,Monthly,396.25,0.0033,Western,6,4,2,0.6667,Lapsed,42,Medium
+POL0000371,CUST000310,PRD003,Medical Cover,Medical,Monthly,1487.25,0.0198,Western,6,6,0,1.0,Active,16,Low
+POL0000372,CUST000311,PRD004,Personal Accident,Accident,Annually,450.3,0.03,Eastern,1,1,0,1.0,Active,18,Low
+POL0000373,CUST000312,PRD005,Savings Protection,Savings,Monthly,1360.68,0.0389,Western,6,6,0,1.0,Active,16,Low
+POL0000374,CUST000313,PRD001,Life Protection,Life,Quarterly,825.37,0.055,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000375,CUST000314,PRD003,Medical Cover,Medical,Monthly,1309.65,0.0374,Central,6,4,2,0.6667,Lapsed,49,Medium
+POL0000376,CUST000315,PRD005,Savings Protection,Savings,Annually,1064.24,0.0142,Eastern,1,1,0,1.0,Active,12,Low
+POL0000377,CUST000316,PRD001,Life Protection,Life,Monthly,872.26,0.0582,Western,6,6,0,1.0,Lapsed,16,Low
+POL0000378,CUST000317,PRD003,Medical Cover,Medical,Quarterly,1312.12,0.0375,Eastern,2,1,1,0.5,Lapsed,14,Low
+POL0000379,CUST000317,PRD003,Medical Cover,Medical,Monthly,1177.29,0.0336,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000380,CUST000318,PRD003,Medical Cover,Medical,Monthly,1390.25,0.0927,Eastern,6,2,4,0.3333,Lapsed,100,Critical
+POL0000381,CUST000318,PRD001,Life Protection,Life,Annually,642.15,0.0428,Eastern,1,1,0,1.0,Active,0,Low
+POL0000382,CUST000319,PRD003,Medical Cover,Medical,Annually,1633.7,0.1089,Central,1,0,1,0.0,Lapsed,42,Medium
+POL0000383,CUST000320,PRD005,Savings Protection,Savings,Annually,1241.01,0.0165,Northern,1,1,0,1.0,Active,0,Low
+POL0000384,CUST000321,PRD003,Medical Cover,Medical,Monthly,1296.0,0.0173,Eastern,6,5,1,0.8333,Active,44,Medium
+POL0000385,CUST000321,PRD004,Personal Accident,Accident,Annually,362.7,0.0048,Eastern,1,1,0,1.0,Active,12,Low
+POL0000386,CUST000322,PRD005,Savings Protection,Savings,Monthly,1493.18,0.0995,Northern,6,4,2,0.6667,Lapsed,79,High
+POL0000387,CUST000323,PRD003,Medical Cover,Medical,Quarterly,1122.29,0.0748,Central,2,1,1,0.5,Active,27,Low
+POL0000388,CUST000324,PRD004,Personal Accident,Accident,Monthly,468.09,0.0134,Western,6,5,1,0.8333,Watch,29,Low
+POL0000389,CUST000325,PRD005,Savings Protection,Savings,Quarterly,1241.67,0.0166,Central,2,2,0,1.0,Active,0,Low
+POL0000390,CUST000326,PRD003,Medical Cover,Medical,Quarterly,1320.6,0.088,Western,2,1,1,0.5,Lapsed,46,Medium
+POL0000391,CUST000327,PRD001,Life Protection,Life,Monthly,726.47,0.0208,Western,6,5,1,0.8333,Watch,40,Medium
+POL0000392,CUST000328,PRD003,Medical Cover,Medical,Monthly,1566.94,0.0448,Northern,6,6,0,1.0,Active,34,Medium
+POL0000393,CUST000329,PRD005,Savings Protection,Savings,Monthly,1099.59,0.0314,Eastern,6,6,0,1.0,Active,30,Low
+POL0000394,CUST000330,PRD004,Personal Accident,Accident,Monthly,353.59,0.0236,Northern,6,6,0,1.0,Active,28,Low
+POL0000395,CUST000331,PRD003,Medical Cover,Medical,Monthly,1500.18,0.0429,Northern,6,2,4,0.3333,Lapsed,72,High
+POL0000396,CUST000332,PRD001,Life Protection,Life,Monthly,611.98,0.0408,Northern,6,6,0,1.0,Active,28,Low
+POL0000397,CUST000333,PRD001,Life Protection,Life,Monthly,967.72,0.0276,Western,6,5,1,0.8333,Lapsed,29,Low
+POL0000398,CUST000334,PRD002,Family Protection,Life,Monthly,1163.61,0.0332,Western,6,6,0,1.0,Active,16,Low
+POL0000399,CUST000335,PRD005,Savings Protection,Savings,Annually,979.92,0.0653,Central,1,1,0,1.0,Active,0,Low
+POL0000400,CUST000336,PRD003,Medical Cover,Medical,Annually,1671.2,0.1114,Central,1,1,0,1.0,Active,30,Low
+POL0000401,CUST000337,PRD002,Family Protection,Life,Monthly,935.95,0.0267,Eastern,6,5,1,0.8333,Lapsed,44,Medium
+POL0000402,CUST000337,PRD005,Savings Protection,Savings,Quarterly,919.85,0.0263,Eastern,2,2,0,1.0,Active,12,Low
+POL0000403,CUST000337,PRD002,Family Protection,Life,Monthly,994.29,0.0284,Eastern,6,5,1,0.8333,At Risk,44,Medium
+POL0000404,CUST000338,PRD005,Savings Protection,Savings,Monthly,1525.46,0.0436,Northern,6,6,0,1.0,Active,17,Low
+POL0000405,CUST000339,PRD001,Life Protection,Life,Monthly,856.89,0.0571,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000406,CUST000340,PRD004,Personal Accident,Accident,Annually,365.83,0.003,Eastern,1,1,0,1.0,Active,0,Low
+POL0000407,CUST000341,PRD004,Personal Accident,Accident,Monthly,501.41,0.0143,Eastern,6,5,1,0.8333,Watch,50,Medium
+POL0000408,CUST000342,PRD005,Savings Protection,Savings,Monthly,963.49,0.0642,Central,6,4,2,0.6667,Watch,64,High
+POL0000409,CUST000343,PRD001,Life Protection,Life,Quarterly,585.62,0.039,Northern,2,2,0,1.0,Active,28,Low
+POL0000410,CUST000344,PRD003,Medical Cover,Medical,Monthly,1333.18,0.0381,Northern,6,4,2,0.6667,Watch,44,Medium
+POL0000411,CUST000345,PRD004,Personal Accident,Accident,Monthly,384.65,0.0256,Eastern,6,4,2,0.6667,Watch,64,High
+POL0000412,CUST000346,PRD001,Life Protection,Life,Quarterly,893.68,0.0074,Eastern,2,2,0,1.0,Active,0,Low
+POL0000413,CUST000347,PRD004,Personal Accident,Accident,Quarterly,418.04,0.0119,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000414,CUST000348,PRD001,Life Protection,Life,Monthly,851.93,0.0243,Central,6,6,0,1.0,At Risk,15,Low
+POL0000415,CUST000349,PRD001,Life Protection,Life,Monthly,662.85,0.0442,Central,6,2,4,0.3333,Lapsed,88,Critical
+POL0000416,CUST000350,PRD001,Life Protection,Life,Monthly,1036.01,0.0296,Northern,6,6,0,1.0,Active,17,Low
+POL0000417,CUST000351,PRD004,Personal Accident,Accident,Annually,335.57,0.0224,Eastern,1,1,0,1.0,Active,0,Low
+POL0000418,CUST000351,PRD002,Family Protection,Life,Annually,925.74,0.0617,Eastern,1,1,0,1.0,Active,0,Low
+POL0000419,CUST000352,PRD003,Medical Cover,Medical,Monthly,1181.34,0.0788,Western,6,4,2,0.6667,At Risk,42,Medium
+POL0000420,CUST000353,PRD002,Family Protection,Life,Quarterly,877.48,0.0251,Western,2,1,1,0.5,Lapsed,24,Low
+POL0000421,CUST000354,PRD003,Medical Cover,Medical,Monthly,1179.12,0.0786,Eastern,6,2,4,0.3333,Lapsed,87,Critical
+POL0000422,CUST000355,PRD003,Medical Cover,Medical,Monthly,1330.29,0.0887,Eastern,6,2,4,0.3333,Watch,100,Critical
+POL0000423,CUST000355,PRD005,Savings Protection,Savings,Quarterly,1117.41,0.0745,Eastern,2,2,0,1.0,Active,18,Low
+POL0000424,CUST000355,PRD002,Family Protection,Life,Annually,1013.96,0.0676,Eastern,1,1,0,1.0,Active,18,Low
+POL0000425,CUST000356,PRD003,Medical Cover,Medical,Monthly,1235.23,0.0165,Western,6,6,0,1.0,At Risk,27,Low
+POL0000426,CUST000357,PRD005,Savings Protection,Savings,Annually,1050.48,0.014,Western,1,1,0,1.0,Active,11,Low
+POL0000427,CUST000358,PRD001,Life Protection,Life,Monthly,713.18,0.0204,Northern,6,4,2,0.6667,Active,56,Medium
+POL0000428,CUST000359,PRD001,Life Protection,Life,Quarterly,850.23,0.0243,Northern,2,2,0,1.0,Active,0,Low
+POL0000429,CUST000360,PRD005,Savings Protection,Savings,Monthly,1026.57,0.0684,Northern,6,2,4,0.3333,Lapsed,72,High
+POL0000430,CUST000360,PRD004,Personal Accident,Accident,Monthly,356.34,0.0238,Northern,6,6,0,1.0,Active,17,Low
+POL0000431,CUST000361,PRD005,Savings Protection,Savings,Monthly,1307.17,0.0373,Western,6,6,0,1.0,Active,16,Low
+POL0000432,CUST000362,PRD005,Savings Protection,Savings,Monthly,1275.34,0.0106,Northern,6,6,0,1.0,Active,17,Low
+POL0000433,CUST000363,PRD005,Savings Protection,Savings,Monthly,945.55,0.063,Central,6,4,2,0.6667,Lapsed,39,Medium
+POL0000434,CUST000364,PRD005,Savings Protection,Savings,Annually,1314.05,0.0375,Eastern,1,1,0,1.0,Active,18,Low
+POL0000435,CUST000364,PRD002,Family Protection,Life,Monthly,1280.93,0.0366,Eastern,6,5,1,0.8333,At Risk,50,Medium
+POL0000436,CUST000365,PRD004,Personal Accident,Accident,Annually,376.45,0.0251,Northern,1,1,0,1.0,Active,11,Low
+POL0000437,CUST000366,PRD004,Personal Accident,Accident,Quarterly,517.7,0.0043,Western,2,2,0,1.0,Active,16,Low
+POL0000438,CUST000367,PRD002,Family Protection,Life,Annually,1127.11,0.0751,Central,1,1,0,1.0,Active,0,Low
+POL0000439,CUST000368,PRD004,Personal Accident,Accident,Quarterly,536.46,0.0153,Western,2,1,1,0.5,Lapsed,13,Low
+POL0000440,CUST000369,PRD001,Life Protection,Life,Quarterly,693.11,0.0462,Northern,2,2,0,1.0,Active,0,Low
+POL0000441,CUST000370,PRD001,Life Protection,Life,Annually,822.65,0.0235,Western,1,1,0,1.0,Active,0,Low
+POL0000442,CUST000371,PRD002,Family Protection,Life,Monthly,1128.56,0.0322,Western,6,4,2,0.6667,Active,59,Medium
+POL0000443,CUST000372,PRD004,Personal Accident,Accident,Monthly,358.94,0.0239,Central,6,4,2,0.6667,Watch,64,High
+POL0000444,CUST000373,PRD005,Savings Protection,Savings,Monthly,1324.0,0.0378,Western,6,6,0,1.0,Lapsed,16,Low
+POL0000445,CUST000374,PRD003,Medical Cover,Medical,Monthly,1785.24,0.119,Northern,6,3,3,0.5,Lapsed,100,Critical
+POL0000446,CUST000374,PRD004,Personal Accident,Accident,Monthly,469.1,0.0313,Northern,6,5,1,0.8333,Lapsed,48,Medium
+POL0000447,CUST000375,PRD003,Medical Cover,Medical,Monthly,1495.82,0.0997,Eastern,6,3,3,0.5,Lapsed,97,Critical
+POL0000448,CUST000376,PRD004,Personal Accident,Accident,Monthly,399.65,0.0114,Western,6,4,2,0.6667,Watch,42,Medium
+POL0000449,CUST000377,PRD002,Family Protection,Life,Monthly,906.97,0.0605,Northern,6,4,2,0.6667,Lapsed,56,Medium
+POL0000450,CUST000378,PRD004,Personal Accident,Accident,Quarterly,376.74,0.0108,Northern,2,1,1,0.5,Lapsed,25,Low
+POL0000451,CUST000379,PRD005,Savings Protection,Savings,Quarterly,1020.54,0.068,Northern,2,1,1,0.5,Lapsed,31,Medium
+POL0000452,CUST000380,PRD004,Personal Accident,Accident,Monthly,348.15,0.0232,Western,6,5,1,0.8333,Lapsed,40,Medium
+POL0000453,CUST000380,PRD004,Personal Accident,Accident,Quarterly,323.86,0.0216,Western,2,2,0,1.0,Active,11,Low
+POL0000454,CUST000381,PRD003,Medical Cover,Medical,Monthly,1600.67,0.0213,Eastern,6,6,0,1.0,Active,18,Low
+POL0000455,CUST000382,PRD002,Family Protection,Life,Monthly,1156.42,0.0771,Northern,6,4,2,0.6667,Lapsed,62,High
+POL0000456,CUST000382,PRD001,Life Protection,Life,Monthly,837.54,0.0558,Northern,6,4,2,0.6667,Lapsed,62,High
+POL0000457,CUST000382,PRD004,Personal Accident,Accident,Quarterly,421.03,0.0281,Northern,2,2,0,1.0,Active,17,Low
+POL0000458,CUST000383,PRD002,Family Protection,Life,Annually,1019.12,0.0291,Eastern,1,1,0,1.0,Active,0,Low
+POL0000459,CUST000384,PRD002,Family Protection,Life,Monthly,844.11,0.0113,Eastern,6,6,0,1.0,Active,30,Low
+POL0000460,CUST000385,PRD002,Family Protection,Life,Monthly,1121.5,0.0748,Western,6,3,3,0.5,Lapsed,56,Medium
+POL0000461,CUST000385,PRD002,Family Protection,Life,Quarterly,1068.17,0.0712,Western,2,2,0,1.0,Lapsed,0,Low
+POL0000462,CUST000385,PRD004,Personal Accident,Accident,Quarterly,431.28,0.0288,Western,2,1,1,0.5,Active,13,Low
+POL0000463,CUST000386,PRD002,Family Protection,Life,Monthly,1138.13,0.0152,Northern,6,5,1,0.8333,Watch,48,Medium
+POL0000464,CUST000387,PRD005,Savings Protection,Savings,Annually,1148.46,0.0153,Northern,1,1,0,1.0,Active,28,Low
+POL0000465,CUST000388,PRD003,Medical Cover,Medical,Monthly,1471.11,0.0981,Western,6,2,4,0.3333,Lapsed,100,Critical
+POL0000466,CUST000389,PRD003,Medical Cover,Medical,Monthly,1209.29,0.0806,Northern,6,5,1,0.8333,Lapsed,82,Critical
+POL0000467,CUST000390,PRD004,Personal Accident,Accident,Monthly,384.07,0.0256,Northern,6,4,2,0.6667,Lapsed,62,High
+POL0000468,CUST000391,PRD005,Savings Protection,Savings,Monthly,1431.37,0.0409,Northern,6,6,0,1.0,Watch,34,Medium
+POL0000469,CUST000392,PRD003,Medical Cover,Medical,Monthly,1240.98,0.0355,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000470,CUST000393,PRD002,Family Protection,Life,Annually,939.89,0.0269,Northern,1,1,0,1.0,Active,0,Low
+POL0000471,CUST000394,PRD005,Savings Protection,Savings,Monthly,1091.13,0.0727,Central,6,1,5,0.1667,Lapsed,85,Critical
+POL0000472,CUST000394,PRD002,Family Protection,Life,Monthly,823.38,0.0549,Central,6,2,4,0.3333,Lapsed,73,High
+POL0000473,CUST000394,PRD003,Medical Cover,Medical,Monthly,1152.11,0.0768,Central,6,6,0,1.0,Lapsed,25,Low
+POL0000474,CUST000395,PRD004,Personal Accident,Accident,Quarterly,374.43,0.025,Eastern,2,2,0,1.0,Active,0,Low
+POL0000475,CUST000396,PRD004,Personal Accident,Accident,Monthly,386.86,0.0258,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000476,CUST000397,PRD003,Medical Cover,Medical,Monthly,1767.88,0.0505,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000477,CUST000398,PRD001,Life Protection,Life,Monthly,1007.95,0.0672,Northern,6,5,1,0.8333,Watch,31,Medium
+POL0000478,CUST000399,PRD002,Family Protection,Life,Monthly,1171.93,0.0781,Central,6,4,2,0.6667,Lapsed,54,Medium
+POL0000479,CUST000400,PRD002,Family Protection,Life,Quarterly,1452.95,0.0415,Eastern,2,2,0,1.0,Active,0,Low
+POL0000480,CUST000401,PRD005,Savings Protection,Savings,Monthly,1001.89,0.0286,Central,6,6,0,1.0,Active,25,Low
+POL0000481,CUST000402,PRD001,Life Protection,Life,Annually,716.34,0.0205,Western,1,1,0,1.0,Active,27,Low
+POL0000482,CUST000403,PRD001,Life Protection,Life,Monthly,703.38,0.0469,Western,6,6,0,1.0,Active,16,Low
+POL0000483,CUST000404,PRD001,Life Protection,Life,Quarterly,608.59,0.0406,Eastern,2,2,0,1.0,Active,0,Low
+POL0000484,CUST000405,PRD005,Savings Protection,Savings,Annually,1277.01,0.0851,Central,1,1,0,1.0,Active,45,Medium
+POL0000485,CUST000406,PRD004,Personal Accident,Accident,Monthly,381.66,0.0254,Eastern,6,5,1,0.8333,Lapsed,32,Medium
+POL0000486,CUST000407,PRD002,Family Protection,Life,Monthly,926.13,0.0265,Eastern,6,6,0,1.0,Lapsed,18,Low
+POL0000487,CUST000408,PRD005,Savings Protection,Savings,Monthly,1457.77,0.0972,Eastern,6,4,2,0.6667,Lapsed,82,Critical
+POL0000488,CUST000409,PRD001,Life Protection,Life,Monthly,871.55,0.0581,Western,6,0,6,0.0,Lapsed,95,Critical
+POL0000489,CUST000410,PRD002,Family Protection,Life,Monthly,1098.53,0.0732,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000490,CUST000411,PRD003,Medical Cover,Medical,Quarterly,1304.6,0.0373,Northern,2,2,0,1.0,Active,0,Low
+POL0000491,CUST000412,PRD003,Medical Cover,Medical,Monthly,1864.1,0.0533,Eastern,6,5,1,0.8333,Watch,32,Medium
+POL0000492,CUST000413,PRD003,Medical Cover,Medical,Quarterly,1165.59,0.0097,Northern,2,2,0,1.0,Lapsed,0,Low
+POL0000493,CUST000413,PRD002,Family Protection,Life,Monthly,899.96,0.0075,Northern,6,5,1,0.8333,Active,31,Medium
+POL0000494,CUST000414,PRD003,Medical Cover,Medical,Monthly,1689.99,0.1127,Northern,6,1,5,0.1667,Lapsed,100,Critical
+POL0000495,CUST000414,PRD002,Family Protection,Life,Monthly,1196.08,0.0797,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000496,CUST000415,PRD004,Personal Accident,Accident,Monthly,441.68,0.0126,Western,6,6,0,1.0,Active,33,Medium
+POL0000497,CUST000416,PRD002,Family Protection,Life,Annually,1173.79,0.0335,Western,1,1,0,1.0,Active,0,Low
+POL0000498,CUST000416,PRD002,Family Protection,Life,Monthly,1165.02,0.0333,Western,6,6,0,1.0,At Risk,16,Low
+POL0000499,CUST000417,PRD002,Family Protection,Life,Monthly,1141.23,0.0152,Western,6,6,0,1.0,Active,16,Low
+POL0000500,CUST000418,PRD002,Family Protection,Life,Monthly,851.86,0.0568,Western,6,4,2,0.6667,Lapsed,53,Medium
+POL0000501,CUST000419,PRD005,Savings Protection,Savings,Quarterly,1117.44,0.0093,Central,2,2,0,1.0,Active,10,Low
+POL0000502,CUST000420,PRD002,Family Protection,Life,Monthly,1161.68,0.0155,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0000503,CUST000421,PRD001,Life Protection,Life,Monthly,743.37,0.0212,Eastern,6,6,0,1.0,Active,18,Low
+POL0000504,CUST000421,PRD001,Life Protection,Life,Monthly,679.12,0.0194,Eastern,6,6,0,1.0,Active,18,Low
+POL0000505,CUST000422,PRD003,Medical Cover,Medical,Monthly,1630.11,0.1087,Northern,6,6,0,1.0,At Risk,51,Medium
+POL0000506,CUST000423,PRD004,Personal Accident,Accident,Quarterly,556.55,0.0074,Western,2,1,1,0.5,Active,29,Low
+POL0000507,CUST000424,PRD005,Savings Protection,Savings,Monthly,1361.46,0.0908,Western,6,4,2,0.6667,Lapsed,75,High
+POL0000508,CUST000425,PRD004,Personal Accident,Accident,Monthly,442.92,0.0295,Western,6,5,1,0.8333,At Risk,29,Low
+POL0000509,CUST000426,PRD002,Family Protection,Life,Annually,936.56,0.0268,Central,1,1,0,1.0,Active,0,Low
+POL0000510,CUST000427,PRD004,Personal Accident,Accident,Monthly,385.63,0.0257,Western,6,6,0,1.0,Watch,16,Low
+POL0000511,CUST000428,PRD002,Family Protection,Life,Monthly,1195.24,0.0341,Northern,6,4,2,0.6667,Lapsed,62,High
+POL0000512,CUST000429,PRD002,Family Protection,Life,Quarterly,1310.18,0.0873,Western,2,2,0,1.0,Lapsed,49,Medium
+POL0000513,CUST000430,PRD004,Personal Accident,Accident,Monthly,433.19,0.0058,Western,6,3,3,0.5,At Risk,72,High
+POL0000514,CUST000431,PRD002,Family Protection,Life,Monthly,891.45,0.0594,Eastern,6,5,1,0.8333,At Risk,32,Medium
+POL0000515,CUST000432,PRD001,Life Protection,Life,Quarterly,834.16,0.0556,Western,2,2,0,1.0,Active,0,Low
+POL0000516,CUST000433,PRD001,Life Protection,Life,Monthly,639.1,0.0426,Central,6,6,0,1.0,At Risk,15,Low
+POL0000517,CUST000433,PRD001,Life Protection,Life,Quarterly,781.76,0.0521,Central,2,2,0,1.0,Active,0,Low
+POL0000518,CUST000433,PRD002,Family Protection,Life,Monthly,1103.03,0.0735,Central,6,6,0,1.0,Lapsed,15,Low
+POL0000519,CUST000434,PRD002,Family Protection,Life,Annually,1065.2,0.0304,Northern,1,1,0,1.0,Active,0,Low
+POL0000520,CUST000434,PRD002,Family Protection,Life,Monthly,1163.08,0.0332,Northern,6,6,0,1.0,Active,17,Low
+POL0000521,CUST000435,PRD002,Family Protection,Life,Monthly,869.23,0.0248,Northern,6,5,1,0.8333,At Risk,31,Medium
+POL0000522,CUST000436,PRD004,Personal Accident,Accident,Monthly,381.96,0.0255,Central,6,3,3,0.5,Lapsed,51,Medium
+POL0000523,CUST000437,PRD001,Life Protection,Life,Monthly,694.65,0.0198,Central,6,3,3,0.5,Watch,51,Medium
+POL0000524,CUST000438,PRD002,Family Protection,Life,Monthly,961.73,0.0275,Western,6,5,1,0.8333,At Risk,40,Medium
+POL0000525,CUST000439,PRD001,Life Protection,Life,Monthly,816.69,0.0109,Eastern,6,6,0,1.0,Active,18,Low
+POL0000526,CUST000439,PRD001,Life Protection,Life,Monthly,790.5,0.0105,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000527,CUST000439,PRD003,Medical Cover,Medical,Monthly,1336.74,0.0178,Eastern,6,4,2,0.6667,At Risk,46,Medium
+POL0000528,CUST000440,PRD002,Family Protection,Life,Annually,1176.56,0.0784,Western,1,1,0,1.0,Active,0,Low
+POL0000529,CUST000441,PRD001,Life Protection,Life,Monthly,708.06,0.0094,Central,6,6,0,1.0,Lapsed,25,Low
+POL0000530,CUST000441,PRD005,Savings Protection,Savings,Quarterly,1014.56,0.0135,Central,2,2,0,1.0,Active,10,Low
+POL0000531,CUST000442,PRD003,Medical Cover,Medical,Quarterly,1298.75,0.0173,Western,2,1,1,0.5,Active,13,Low
+POL0000532,CUST000442,PRD003,Medical Cover,Medical,Monthly,1308.42,0.0174,Western,6,6,0,1.0,Active,16,Low
+POL0000533,CUST000443,PRD001,Life Protection,Life,Monthly,837.97,0.0239,Central,6,5,1,0.8333,Active,27,Low
+POL0000534,CUST000444,PRD004,Personal Accident,Accident,Monthly,381.11,0.0254,Eastern,6,6,0,1.0,Lapsed,18,Low
+POL0000535,CUST000445,PRD002,Family Protection,Life,Monthly,918.35,0.0262,Eastern,6,4,2,0.6667,Lapsed,58,Medium
+POL0000536,CUST000445,PRD003,Medical Cover,Medical,Monthly,1097.31,0.0314,Eastern,6,4,2,0.6667,Lapsed,58,Medium
+POL0000537,CUST000446,PRD003,Medical Cover,Medical,Monthly,1195.9,0.0159,Central,6,6,0,1.0,Active,15,Low
+POL0000538,CUST000447,PRD003,Medical Cover,Medical,Annually,1477.53,0.0985,Central,1,1,0,1.0,Active,30,Low
+POL0000539,CUST000448,PRD002,Family Protection,Life,Annually,1223.27,0.035,Central,1,1,0,1.0,Active,0,Low
+POL0000540,CUST000449,PRD003,Medical Cover,Medical,Monthly,1655.92,0.1104,Eastern,6,5,1,0.8333,Lapsed,68,High
+POL0000541,CUST000450,PRD005,Savings Protection,Savings,Monthly,1077.39,0.0144,Northern,6,6,0,1.0,Watch,17,Low
+POL0000542,CUST000451,PRD005,Savings Protection,Savings,Quarterly,1374.38,0.0115,Eastern,2,2,0,1.0,Active,0,Low
+POL0000543,CUST000451,PRD001,Life Protection,Life,Monthly,778.96,0.0065,Eastern,6,6,0,1.0,Active,18,Low
+POL0000544,CUST000452,PRD005,Savings Protection,Savings,Annually,917.25,0.0076,Northern,1,1,0,1.0,Active,11,Low
+POL0000545,CUST000453,PRD001,Life Protection,Life,Quarterly,806.13,0.0537,Western,2,2,0,1.0,Lapsed,0,Low
+POL0000546,CUST000454,PRD001,Life Protection,Life,Monthly,916.44,0.0262,Northern,6,5,1,0.8333,At Risk,31,Medium
+POL0000547,CUST000455,PRD004,Personal Accident,Accident,Monthly,362.84,0.0104,Eastern,6,6,0,1.0,Active,36,Medium
+POL0000548,CUST000456,PRD003,Medical Cover,Medical,Monthly,1841.65,0.0246,Northern,6,5,1,0.8333,Lapsed,48,Medium
+POL0000549,CUST000457,PRD004,Personal Accident,Accident,Quarterly,384.46,0.011,Central,2,2,0,1.0,Active,0,Low
+POL0000550,CUST000458,PRD002,Family Protection,Life,Monthly,1000.9,0.0667,Western,6,6,0,1.0,Lapsed,44,Medium
+POL0000551,CUST000458,PRD003,Medical Cover,Medical,Quarterly,1293.79,0.0863,Western,2,2,0,1.0,Lapsed,60,Medium
+POL0000552,CUST000459,PRD001,Life Protection,Life,Quarterly,938.75,0.0268,Eastern,2,1,1,0.5,Lapsed,14,Low
+POL0000553,CUST000460,PRD003,Medical Cover,Medical,Monthly,1191.82,0.0795,Western,6,6,0,1.0,At Risk,16,Low
+POL0000554,CUST000461,PRD001,Life Protection,Life,Annually,781.84,0.0065,Central,1,0,1,0.0,Lapsed,27,Low
+POL0000555,CUST000462,PRD002,Family Protection,Life,Monthly,1015.48,0.029,Northern,6,6,0,1.0,Watch,17,Low
+POL0000556,CUST000463,PRD002,Family Protection,Life,Monthly,1266.27,0.0844,Western,6,5,1,0.8333,Watch,62,High
+POL0000557,CUST000464,PRD004,Personal Accident,Accident,Quarterly,375.78,0.0251,Eastern,2,2,0,1.0,Lapsed,0,Low
+POL0000558,CUST000465,PRD004,Personal Accident,Accident,Monthly,378.58,0.0252,Eastern,6,6,0,1.0,Active,18,Low
+POL0000559,CUST000465,PRD002,Family Protection,Life,Quarterly,953.89,0.0636,Eastern,2,2,0,1.0,Lapsed,0,Low
+POL0000560,CUST000466,PRD002,Family Protection,Life,Monthly,922.48,0.0264,Eastern,6,6,0,1.0,Watch,18,Low
+POL0000561,CUST000467,PRD005,Savings Protection,Savings,Monthly,1172.23,0.0781,Western,6,3,3,0.5,Lapsed,56,Medium
+POL0000562,CUST000468,PRD003,Medical Cover,Medical,Monthly,1131.44,0.0151,Western,6,2,4,0.3333,Lapsed,69,High
+POL0000563,CUST000469,PRD003,Medical Cover,Medical,Monthly,1292.69,0.0862,Eastern,6,1,5,0.1667,Lapsed,100,Critical
+POL0000564,CUST000470,PRD003,Medical Cover,Medical,Monthly,1365.74,0.091,Western,6,3,3,0.5,Lapsed,89,Critical
+POL0000565,CUST000471,PRD005,Savings Protection,Savings,Monthly,1447.07,0.0965,Central,6,5,1,0.8333,At Risk,57,Medium
+POL0000566,CUST000471,PRD005,Savings Protection,Savings,Monthly,1318.79,0.0879,Central,6,6,0,1.0,At Risk,45,Medium
+POL0000567,CUST000472,PRD001,Life Protection,Life,Monthly,743.15,0.0212,Central,6,6,0,1.0,Active,15,Low
+POL0000568,CUST000473,PRD002,Family Protection,Life,Annually,1209.51,0.0346,Central,1,1,0,1.0,Active,15,Low
+POL0000569,CUST000474,PRD003,Medical Cover,Medical,Monthly,1592.71,0.0212,Eastern,6,6,0,1.0,Active,18,Low
+POL0000570,CUST000475,PRD004,Personal Accident,Accident,Monthly,456.26,0.0304,Central,6,6,0,1.0,Active,15,Low
+POL0000571,CUST000476,PRD003,Medical Cover,Medical,Monthly,1612.5,0.0461,Eastern,6,6,0,1.0,Active,18,Low
+POL0000572,CUST000477,PRD003,Medical Cover,Medical,Monthly,1372.22,0.0915,Eastern,6,2,4,0.3333,Lapsed,100,Critical
+POL0000573,CUST000478,PRD003,Medical Cover,Medical,Annually,1326.56,0.0379,Eastern,1,1,0,1.0,Active,0,Low
+POL0000574,CUST000478,PRD003,Medical Cover,Medical,Quarterly,1522.6,0.0435,Eastern,2,1,1,0.5,Active,14,Low
+POL0000575,CUST000478,PRD002,Family Protection,Life,Monthly,1052.37,0.0301,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000576,CUST000479,PRD005,Savings Protection,Savings,Quarterly,1193.01,0.0159,Northern,2,2,0,1.0,Lapsed,0,Low
+POL0000577,CUST000480,PRD004,Personal Accident,Accident,Monthly,420.48,0.0056,Central,6,6,0,1.0,Active,15,Low
+POL0000578,CUST000481,PRD002,Family Protection,Life,Monthly,1018.62,0.0679,Northern,6,6,0,1.0,Lapsed,17,Low
+POL0000579,CUST000482,PRD004,Personal Accident,Accident,Monthly,373.8,0.0107,Western,6,6,0,1.0,Lapsed,16,Low
+POL0000580,CUST000483,PRD005,Savings Protection,Savings,Monthly,943.52,0.0629,Northern,6,6,0,1.0,Active,17,Low
+POL0000581,CUST000484,PRD001,Life Protection,Life,Monthly,870.36,0.0249,Western,6,2,4,0.3333,Lapsed,69,High
+POL0000582,CUST000485,PRD003,Medical Cover,Medical,Monthly,1577.01,0.0451,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000583,CUST000486,PRD002,Family Protection,Life,Quarterly,1108.9,0.0317,Eastern,2,2,0,1.0,Active,0,Low
+POL0000584,CUST000487,PRD003,Medical Cover,Medical,Monthly,1210.07,0.0161,Western,6,6,0,1.0,Active,44,Medium
+POL0000585,CUST000488,PRD002,Family Protection,Life,Monthly,1421.25,0.019,Central,6,6,0,1.0,Active,15,Low
+POL0000586,CUST000489,PRD002,Family Protection,Life,Monthly,953.48,0.0127,Central,6,6,0,1.0,At Risk,25,Low
+POL0000587,CUST000490,PRD002,Family Protection,Life,Monthly,976.21,0.0651,Central,6,6,0,1.0,Lapsed,25,Low
+POL0000588,CUST000491,PRD004,Personal Accident,Accident,Monthly,410.73,0.0117,Northern,6,5,1,0.8333,At Risk,48,Medium
+POL0000589,CUST000492,PRD005,Savings Protection,Savings,Monthly,1068.22,0.0305,Eastern,6,6,0,1.0,Watch,30,Low
+POL0000590,CUST000493,PRD003,Medical Cover,Medical,Annually,1539.2,0.044,Central,1,1,0,1.0,Active,0,Low
+POL0000591,CUST000493,PRD003,Medical Cover,Medical,Quarterly,1467.44,0.0419,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000592,CUST000494,PRD005,Savings Protection,Savings,Monthly,1514.46,0.0202,Central,6,4,2,0.6667,Watch,39,Medium
+POL0000593,CUST000495,PRD003,Medical Cover,Medical,Monthly,1552.02,0.1035,Central,6,4,2,0.6667,Lapsed,84,Critical
+POL0000594,CUST000496,PRD003,Medical Cover,Medical,Quarterly,1271.39,0.0363,Northern,2,2,0,1.0,Active,17,Low
+POL0000595,CUST000497,PRD005,Savings Protection,Savings,Monthly,1227.52,0.0351,Northern,6,2,4,0.3333,Lapsed,89,Critical
+POL0000596,CUST000498,PRD004,Personal Accident,Accident,Monthly,460.81,0.0061,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0000597,CUST000499,PRD002,Family Protection,Life,Monthly,1050.74,0.07,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000598,CUST000500,PRD003,Medical Cover,Medical,Monthly,1432.74,0.0955,Central,6,5,1,0.8333,Watch,57,Medium
+POL0000599,CUST000501,PRD004,Personal Accident,Accident,Quarterly,513.69,0.0342,Eastern,2,2,0,1.0,Lapsed,0,Low
+POL0000600,CUST000502,PRD004,Personal Accident,Accident,Monthly,363.42,0.0048,Central,6,4,2,0.6667,Active,39,Medium
+POL0000601,CUST000503,PRD005,Savings Protection,Savings,Annually,1387.27,0.0925,Northern,1,0,1,0.0,Lapsed,48,Medium
+POL0000602,CUST000504,PRD003,Medical Cover,Medical,Annually,1749.0,0.0233,Central,1,1,0,1.0,Active,0,Low
+POL0000603,CUST000504,PRD002,Family Protection,Life,Monthly,1275.68,0.017,Central,6,6,0,1.0,Active,15,Low
+POL0000604,CUST000505,PRD003,Medical Cover,Medical,Monthly,1762.36,0.0235,Western,6,3,3,0.5,Lapsed,56,Medium
+POL0000605,CUST000506,PRD004,Personal Accident,Accident,Quarterly,329.03,0.0094,Central,2,1,1,0.5,Active,22,Low
+POL0000606,CUST000507,PRD002,Family Protection,Life,Monthly,1109.82,0.0317,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000607,CUST000508,PRD001,Life Protection,Life,Monthly,672.97,0.0449,Northern,6,6,0,1.0,Active,28,Low
+POL0000608,CUST000509,PRD001,Life Protection,Life,Monthly,848.19,0.0242,Northern,6,6,0,1.0,At Risk,34,Medium
+POL0000609,CUST000510,PRD005,Savings Protection,Savings,Monthly,1158.33,0.0772,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0000610,CUST000511,PRD002,Family Protection,Life,Quarterly,948.48,0.0271,Eastern,2,2,0,1.0,Active,0,Low
+POL0000611,CUST000512,PRD001,Life Protection,Life,Monthly,772.25,0.0221,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000612,CUST000512,PRD005,Savings Protection,Savings,Monthly,1332.9,0.0381,Eastern,6,6,0,1.0,Active,18,Low
+POL0000613,CUST000513,PRD002,Family Protection,Life,Annually,1217.79,0.0812,Central,1,1,0,1.0,Active,30,Low
+POL0000614,CUST000514,PRD003,Medical Cover,Medical,Quarterly,1283.67,0.0856,Central,2,2,0,1.0,Active,40,Medium
+POL0000615,CUST000515,PRD003,Medical Cover,Medical,Quarterly,1417.42,0.0945,Eastern,2,2,0,1.0,Active,54,Medium
+POL0000616,CUST000515,PRD002,Family Protection,Life,Quarterly,911.52,0.0608,Eastern,2,1,1,0.5,Lapsed,32,Medium
+POL0000617,CUST000516,PRD002,Family Protection,Life,Quarterly,1054.5,0.0301,Northern,2,2,0,1.0,Active,0,Low
+POL0000618,CUST000516,PRD001,Life Protection,Life,Monthly,756.45,0.0216,Northern,6,4,2,0.6667,Active,44,Medium
+POL0000619,CUST000517,PRD005,Savings Protection,Savings,Monthly,1016.58,0.0678,Western,6,4,2,0.6667,Watch,53,Medium
+POL0000620,CUST000518,PRD001,Life Protection,Life,Monthly,591.82,0.0395,Central,6,5,1,0.8333,Watch,37,Medium
+POL0000621,CUST000519,PRD002,Family Protection,Life,Monthly,826.67,0.0551,Northern,6,3,3,0.5,Lapsed,70,High
+POL0000622,CUST000520,PRD002,Family Protection,Life,Monthly,975.37,0.0279,Central,6,6,0,1.0,Active,15,Low
+POL0000623,CUST000520,PRD001,Life Protection,Life,Quarterly,813.8,0.0233,Central,2,2,0,1.0,Active,0,Low
+POL0000624,CUST000521,PRD001,Life Protection,Life,Annually,641.87,0.0428,Western,1,1,0,1.0,Active,0,Low
+POL0000625,CUST000522,PRD004,Personal Accident,Accident,Quarterly,315.46,0.021,Western,2,0,2,0.0,Lapsed,37,Medium
+POL0000626,CUST000523,PRD003,Medical Cover,Medical,Monthly,1655.06,0.1103,Northern,6,3,3,0.5,Lapsed,93,Critical
+POL0000627,CUST000524,PRD005,Savings Protection,Savings,Monthly,1292.03,0.0369,Western,6,6,0,1.0,Active,16,Low
+POL0000628,CUST000525,PRD005,Savings Protection,Savings,Monthly,1017.64,0.0678,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000629,CUST000526,PRD004,Personal Accident,Accident,Monthly,416.87,0.0056,Northern,6,4,2,0.6667,At Risk,44,Medium
+POL0000630,CUST000527,PRD005,Savings Protection,Savings,Monthly,1186.01,0.0158,Eastern,6,6,0,1.0,Active,18,Low
+POL0000631,CUST000528,PRD002,Family Protection,Life,Annually,1214.65,0.0162,Northern,1,1,0,1.0,Active,0,Low
+POL0000632,CUST000529,PRD004,Personal Accident,Accident,Monthly,375.91,0.0031,Eastern,6,6,0,1.0,Active,30,Low
+POL0000633,CUST000530,PRD003,Medical Cover,Medical,Monthly,1580.9,0.0452,Northern,6,5,1,0.8333,Lapsed,48,Medium
+POL0000634,CUST000530,PRD001,Life Protection,Life,Monthly,789.39,0.0226,Northern,6,3,3,0.5,Lapsed,75,High
+POL0000635,CUST000531,PRD003,Medical Cover,Medical,Quarterly,1276.41,0.017,Northern,2,2,0,1.0,Active,0,Low
+POL0000636,CUST000531,PRD005,Savings Protection,Savings,Monthly,1105.41,0.0147,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000637,CUST000532,PRD003,Medical Cover,Medical,Monthly,1690.52,0.0483,Northern,6,5,1,0.8333,Lapsed,31,Medium
+POL0000638,CUST000532,PRD004,Personal Accident,Accident,Annually,451.48,0.0129,Northern,1,1,0,1.0,Active,0,Low
+POL0000639,CUST000532,PRD004,Personal Accident,Accident,Quarterly,452.14,0.0129,Northern,2,2,0,1.0,Active,0,Low
+POL0000640,CUST000533,PRD002,Family Protection,Life,Quarterly,1298.72,0.0371,Central,2,1,1,0.5,Active,27,Low
+POL0000641,CUST000534,PRD005,Savings Protection,Savings,Monthly,916.81,0.0122,Northern,6,3,3,0.5,At Risk,70,High
+POL0000642,CUST000535,PRD002,Family Protection,Life,Annually,1219.54,0.0813,Eastern,1,1,0,1.0,Active,36,Medium
+POL0000643,CUST000535,PRD002,Family Protection,Life,Monthly,1007.47,0.0672,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000644,CUST000535,PRD002,Family Protection,Life,Monthly,1231.31,0.0821,Eastern,6,6,0,1.0,Lapsed,54,Medium
+POL0000645,CUST000536,PRD002,Family Protection,Life,Monthly,1082.01,0.0721,Western,6,4,2,0.6667,Watch,59,Medium
+POL0000646,CUST000537,PRD002,Family Protection,Life,Monthly,999.13,0.0285,Eastern,6,5,1,0.8333,Watch,32,Medium
+POL0000647,CUST000537,PRD002,Family Protection,Life,Monthly,972.57,0.0278,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000648,CUST000538,PRD002,Family Protection,Life,Monthly,1221.9,0.0163,Central,6,6,0,1.0,At Risk,15,Low
+POL0000649,CUST000539,PRD001,Life Protection,Life,Monthly,806.71,0.023,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000650,CUST000540,PRD004,Personal Accident,Accident,Annually,515.86,0.0147,Central,1,1,0,1.0,Active,15,Low
+POL0000651,CUST000541,PRD005,Savings Protection,Savings,Quarterly,1013.69,0.0676,Central,2,2,0,1.0,Active,10,Low
+POL0000652,CUST000542,PRD005,Savings Protection,Savings,Monthly,1017.19,0.0291,Eastern,6,4,2,0.6667,Watch,46,Medium
+POL0000653,CUST000543,PRD004,Personal Accident,Accident,Quarterly,410.79,0.0274,Northern,2,2,0,1.0,Active,0,Low
+POL0000654,CUST000544,PRD005,Savings Protection,Savings,Monthly,1421.11,0.0189,Central,6,6,0,1.0,Active,15,Low
+POL0000655,CUST000544,PRD001,Life Protection,Life,Monthly,801.12,0.0107,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000656,CUST000545,PRD003,Medical Cover,Medical,Annually,1322.58,0.0378,Northern,1,1,0,1.0,Active,17,Low
+POL0000657,CUST000546,PRD003,Medical Cover,Medical,Monthly,1438.23,0.0959,Eastern,6,2,4,0.3333,Lapsed,100,Critical
+POL0000658,CUST000546,PRD001,Life Protection,Life,Monthly,790.07,0.0527,Eastern,6,3,3,0.5,Lapsed,79,High
+POL0000659,CUST000547,PRD005,Savings Protection,Savings,Monthly,1094.12,0.0729,Northern,6,5,1,0.8333,At Risk,31,Medium
+POL0000660,CUST000548,PRD002,Family Protection,Life,Annually,1227.62,0.0818,Central,1,1,0,1.0,Active,45,Medium
+POL0000661,CUST000549,PRD005,Savings Protection,Savings,Monthly,1265.91,0.0844,Western,6,4,2,0.6667,Lapsed,92,Critical
+POL0000662,CUST000550,PRD001,Life Protection,Life,Monthly,859.57,0.0573,Eastern,6,6,0,1.0,Active,18,Low
+POL0000663,CUST000551,PRD005,Savings Protection,Savings,Monthly,1054.63,0.0703,Western,6,6,0,1.0,Active,16,Low
+POL0000664,CUST000552,PRD003,Medical Cover,Medical,Monthly,1342.81,0.0895,Eastern,6,1,5,0.1667,Lapsed,100,Critical
+POL0000665,CUST000553,PRD005,Savings Protection,Savings,Quarterly,1497.68,0.0428,Western,2,2,0,1.0,Active,0,Low
+POL0000666,CUST000554,PRD001,Life Protection,Life,Monthly,655.8,0.0437,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000667,CUST000554,PRD003,Medical Cover,Medical,Monthly,1261.06,0.0841,Central,6,2,4,0.3333,Lapsed,93,Critical
+POL0000668,CUST000555,PRD005,Savings Protection,Savings,Quarterly,1405.7,0.0187,Central,2,2,0,1.0,Active,0,Low
+POL0000669,CUST000556,PRD005,Savings Protection,Savings,Quarterly,1124.12,0.0321,Eastern,2,1,1,0.5,Lapsed,14,Low
+POL0000670,CUST000557,PRD001,Life Protection,Life,Monthly,837.41,0.0558,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0000671,CUST000558,PRD002,Family Protection,Life,Quarterly,905.32,0.0604,Central,2,2,0,1.0,Active,15,Low
+POL0000672,CUST000559,PRD003,Medical Cover,Medical,Monthly,1255.17,0.0359,Central,6,4,2,0.6667,At Risk,54,Medium
+POL0000673,CUST000560,PRD004,Personal Accident,Accident,Monthly,318.93,0.0091,Eastern,6,5,1,0.8333,Lapsed,62,High
+POL0000674,CUST000560,PRD003,Medical Cover,Medical,Monthly,1191.44,0.034,Eastern,6,5,1,0.8333,Lapsed,62,High
+POL0000675,CUST000560,PRD005,Savings Protection,Savings,Quarterly,1039.89,0.0297,Eastern,2,2,0,1.0,Active,30,Low
+POL0000676,CUST000561,PRD005,Savings Protection,Savings,Monthly,1207.93,0.0345,Western,6,6,0,1.0,Active,16,Low
+POL0000677,CUST000562,PRD002,Family Protection,Life,Monthly,857.98,0.0572,Western,6,5,1,0.8333,At Risk,29,Low
+POL0000678,CUST000563,PRD001,Life Protection,Life,Monthly,622.35,0.0083,Eastern,6,5,1,0.8333,Lapsed,62,High
+POL0000679,CUST000564,PRD001,Life Protection,Life,Monthly,723.89,0.0097,Eastern,6,6,0,1.0,At Risk,36,Medium
+POL0000680,CUST000565,PRD004,Personal Accident,Accident,Monthly,449.19,0.0299,Eastern,6,5,1,0.8333,Active,50,Medium
+POL0000681,CUST000565,PRD005,Savings Protection,Savings,Monthly,1253.35,0.0836,Eastern,6,6,0,1.0,Watch,72,High
+POL0000682,CUST000566,PRD002,Family Protection,Life,Monthly,989.08,0.0283,Eastern,6,5,1,0.8333,Watch,44,Medium
+POL0000683,CUST000567,PRD004,Personal Accident,Accident,Monthly,391.48,0.0261,Northern,6,5,1,0.8333,Active,31,Medium
+POL0000684,CUST000568,PRD004,Personal Accident,Accident,Monthly,457.38,0.0131,Western,6,6,0,1.0,At Risk,16,Low
+POL0000685,CUST000569,PRD002,Family Protection,Life,Monthly,854.89,0.0244,Central,6,5,1,0.8333,Active,27,Low
+POL0000686,CUST000570,PRD004,Personal Accident,Accident,Annually,430.99,0.0287,Central,1,1,0,1.0,Active,0,Low
+POL0000687,CUST000571,PRD002,Family Protection,Life,Quarterly,1003.49,0.0134,Central,2,2,0,1.0,Active,0,Low
+POL0000688,CUST000572,PRD004,Personal Accident,Accident,Quarterly,422.58,0.0056,Eastern,2,2,0,1.0,Active,0,Low
+POL0000689,CUST000573,PRD005,Savings Protection,Savings,Monthly,1439.75,0.0192,Eastern,6,6,0,1.0,Active,18,Low
+POL0000690,CUST000574,PRD002,Family Protection,Life,Quarterly,1116.76,0.0319,Northern,2,2,0,1.0,Active,0,Low
+POL0000691,CUST000575,PRD005,Savings Protection,Savings,Quarterly,1362.89,0.0909,Western,2,1,1,0.5,Active,46,Medium
+POL0000692,CUST000576,PRD001,Life Protection,Life,Monthly,623.59,0.0178,Northern,6,6,0,1.0,Active,17,Low
+POL0000693,CUST000577,PRD004,Personal Accident,Accident,Monthly,379.63,0.0253,Northern,6,5,1,0.8333,Watch,31,Medium
+POL0000694,CUST000578,PRD002,Family Protection,Life,Monthly,1377.49,0.0394,Central,6,1,5,0.1667,Lapsed,90,Critical
+POL0000695,CUST000579,PRD004,Personal Accident,Accident,Monthly,481.47,0.0138,Central,6,5,1,0.8333,Active,42,Medium
+POL0000696,CUST000580,PRD004,Personal Accident,Accident,Monthly,429.46,0.0286,Western,6,5,1,0.8333,Lapsed,46,Medium
+POL0000697,CUST000581,PRD001,Life Protection,Life,Monthly,736.65,0.021,Eastern,6,6,0,1.0,Active,48,Medium
+POL0000698,CUST000582,PRD001,Life Protection,Life,Annually,802.33,0.0535,Eastern,1,0,1,0.0,Lapsed,32,Medium
+POL0000699,CUST000583,PRD003,Medical Cover,Medical,Annually,1513.83,0.1009,Eastern,1,0,1,0.0,Lapsed,50,Medium
+POL0000700,CUST000583,PRD005,Savings Protection,Savings,Monthly,1282.74,0.0855,Eastern,6,2,4,0.3333,Lapsed,100,Critical
+POL0000701,CUST000584,PRD001,Life Protection,Life,Quarterly,654.97,0.0187,Eastern,2,2,0,1.0,Active,0,Low
+POL0000702,CUST000585,PRD005,Savings Protection,Savings,Monthly,1187.03,0.0339,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000703,CUST000586,PRD001,Life Protection,Life,Annually,947.41,0.0632,Eastern,1,1,0,1.0,Active,0,Low
+POL0000704,CUST000587,PRD004,Personal Accident,Accident,Monthly,392.39,0.0052,Eastern,6,6,0,1.0,Active,18,Low
+POL0000705,CUST000588,PRD004,Personal Accident,Accident,Monthly,425.42,0.0284,Western,6,3,3,0.5,Watch,72,High
+POL0000706,CUST000588,PRD003,Medical Cover,Medical,Monthly,1600.47,0.1067,Western,6,1,5,0.1667,Lapsed,100,Critical
+POL0000707,CUST000589,PRD001,Life Protection,Life,Quarterly,782.29,0.0224,Central,2,2,0,1.0,Active,0,Low
+POL0000708,CUST000589,PRD003,Medical Cover,Medical,Monthly,1396.53,0.0399,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000709,CUST000590,PRD003,Medical Cover,Medical,Monthly,1846.68,0.0246,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000710,CUST000591,PRD001,Life Protection,Life,Monthly,1014.13,0.0676,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0000711,CUST000592,PRD003,Medical Cover,Medical,Monthly,1509.13,0.0201,Northern,6,6,0,1.0,Lapsed,34,Medium
+POL0000712,CUST000593,PRD005,Savings Protection,Savings,Monthly,1118.25,0.0746,Central,6,4,2,0.6667,At Risk,39,Medium
+POL0000713,CUST000594,PRD003,Medical Cover,Medical,Quarterly,1332.39,0.0888,Central,2,2,0,1.0,Active,45,Medium
+POL0000714,CUST000595,PRD004,Personal Accident,Accident,Monthly,355.6,0.0102,Eastern,6,6,0,1.0,Active,48,Medium
+POL0000715,CUST000595,PRD004,Personal Accident,Accident,Monthly,320.88,0.0092,Eastern,6,6,0,1.0,Lapsed,48,Medium
+POL0000716,CUST000596,PRD005,Savings Protection,Savings,Monthly,1033.07,0.0689,Western,6,5,1,0.8333,Watch,40,Medium
+POL0000717,CUST000597,PRD001,Life Protection,Life,Quarterly,737.48,0.0211,Eastern,2,2,0,1.0,Active,12,Low
+POL0000718,CUST000598,PRD005,Savings Protection,Savings,Monthly,1007.81,0.0288,Eastern,6,6,0,1.0,At Risk,48,Medium
+POL0000719,CUST000598,PRD002,Family Protection,Life,Annually,859.11,0.0245,Eastern,1,0,1,0.0,Lapsed,44,Medium
+POL0000720,CUST000598,PRD002,Family Protection,Life,Annually,964.97,0.0276,Eastern,1,1,0,1.0,Active,30,Low
+POL0000721,CUST000599,PRD005,Savings Protection,Savings,Monthly,1177.7,0.0157,Eastern,6,6,0,1.0,Active,18,Low
+POL0000722,CUST000600,PRD003,Medical Cover,Medical,Monthly,1851.86,0.1235,Northern,6,4,2,0.6667,Lapsed,79,High
+POL0000723,CUST000601,PRD004,Personal Accident,Accident,Monthly,348.65,0.01,Western,6,6,0,1.0,At Risk,44,Medium
+POL0000724,CUST000602,PRD005,Savings Protection,Savings,Quarterly,1190.11,0.034,Western,2,2,0,1.0,Active,0,Low
+POL0000725,CUST000603,PRD004,Personal Accident,Accident,Monthly,441.85,0.0295,Eastern,6,5,1,0.8333,At Risk,50,Medium
+POL0000726,CUST000604,PRD005,Savings Protection,Savings,Monthly,1078.69,0.0308,Central,6,5,1,0.8333,At Risk,52,Medium
+POL0000727,CUST000605,PRD002,Family Protection,Life,Monthly,987.67,0.0282,Northern,6,6,0,1.0,Lapsed,17,Low
+POL0000728,CUST000606,PRD001,Life Protection,Life,Monthly,592.6,0.0395,Northern,6,5,1,0.8333,At Risk,42,Medium
+POL0000729,CUST000607,PRD004,Personal Accident,Accident,Monthly,346.05,0.0099,Central,6,6,0,1.0,Active,15,Low
+POL0000730,CUST000608,PRD002,Family Protection,Life,Monthly,1084.75,0.0723,Eastern,6,6,0,1.0,Active,18,Low
+POL0000731,CUST000609,PRD005,Savings Protection,Savings,Quarterly,1029.57,0.0686,Eastern,2,1,1,0.5,Lapsed,44,Medium
+POL0000732,CUST000610,PRD002,Family Protection,Life,Annually,1220.63,0.0814,Central,1,1,0,1.0,Active,30,Low
+POL0000733,CUST000611,PRD004,Personal Accident,Accident,Monthly,433.03,0.0124,Eastern,6,5,1,0.8333,At Risk,50,Medium
+POL0000734,CUST000611,PRD001,Life Protection,Life,Monthly,813.25,0.0232,Eastern,6,5,1,0.8333,Lapsed,50,Medium
+POL0000735,CUST000612,PRD004,Personal Accident,Accident,Monthly,465.46,0.031,Central,6,4,2,0.6667,Lapsed,54,Medium
+POL0000736,CUST000613,PRD002,Family Protection,Life,Monthly,1310.1,0.0873,Western,6,5,1,0.8333,Lapsed,62,High
+POL0000737,CUST000613,PRD005,Savings Protection,Savings,Monthly,1598.06,0.1065,Western,6,3,3,0.5,Lapsed,89,Critical
+POL0000738,CUST000614,PRD004,Personal Accident,Accident,Annually,512.78,0.0147,Northern,1,1,0,1.0,Active,0,Low
+POL0000739,CUST000614,PRD002,Family Protection,Life,Quarterly,1136.39,0.0325,Northern,2,2,0,1.0,Active,0,Low
+POL0000740,CUST000615,PRD005,Savings Protection,Savings,Monthly,1139.22,0.0759,Eastern,6,5,1,0.8333,Watch,32,Medium
+POL0000741,CUST000615,PRD004,Personal Accident,Accident,Monthly,358.26,0.0239,Eastern,6,6,0,1.0,Watch,18,Low
+POL0000742,CUST000616,PRD002,Family Protection,Life,Annually,841.28,0.0561,Northern,1,1,0,1.0,Active,0,Low
+POL0000743,CUST000617,PRD001,Life Protection,Life,Monthly,768.04,0.0219,Western,6,6,0,1.0,Active,16,Low
+POL0000744,CUST000618,PRD005,Savings Protection,Savings,Monthly,1013.14,0.0289,Northern,6,6,0,1.0,Active,34,Medium
+POL0000745,CUST000619,PRD003,Medical Cover,Medical,Monthly,1260.73,0.0168,Central,6,6,0,1.0,Active,25,Low
+POL0000746,CUST000620,PRD005,Savings Protection,Savings,Monthly,1383.84,0.0923,Eastern,6,3,3,0.5,Lapsed,100,Critical
+POL0000747,CUST000621,PRD003,Medical Cover,Medical,Monthly,1738.34,0.1159,Central,6,4,2,0.6667,Lapsed,69,High
+POL0000748,CUST000622,PRD004,Personal Accident,Accident,Annually,541.94,0.0361,Western,1,1,0,1.0,Active,0,Low
+POL0000749,CUST000623,PRD001,Life Protection,Life,Monthly,698.38,0.02,Western,6,6,0,1.0,Active,27,Low
+POL0000750,CUST000624,PRD004,Personal Accident,Accident,Monthly,392.16,0.0052,Central,6,5,1,0.8333,Active,27,Low
+POL0000751,CUST000625,PRD003,Medical Cover,Medical,Monthly,1445.12,0.012,Central,6,3,3,0.5,Lapsed,66,High
+POL0000752,CUST000625,PRD003,Medical Cover,Medical,Monthly,1739.67,0.0145,Central,6,6,0,1.0,Active,30,Low
+POL0000753,CUST000626,PRD004,Personal Accident,Accident,Monthly,390.4,0.026,Eastern,6,5,1,0.8333,At Risk,32,Medium
+POL0000754,CUST000627,PRD002,Family Protection,Life,Monthly,973.69,0.0649,Western,6,5,1,0.8333,Watch,57,Medium
+POL0000755,CUST000628,PRD005,Savings Protection,Savings,Monthly,1237.79,0.0354,Central,6,3,3,0.5,Lapsed,66,High
+POL0000756,CUST000629,PRD003,Medical Cover,Medical,Monthly,1183.97,0.0338,Central,6,5,1,0.8333,Active,37,Medium
+POL0000757,CUST000629,PRD004,Personal Accident,Accident,Monthly,366.17,0.0105,Central,6,6,0,1.0,At Risk,25,Low
+POL0000758,CUST000630,PRD005,Savings Protection,Savings,Monthly,1400.41,0.0117,Western,6,6,0,1.0,Active,16,Low
+POL0000759,CUST000630,PRD002,Family Protection,Life,Monthly,1281.61,0.0107,Western,6,6,0,1.0,Active,16,Low
+POL0000760,CUST000631,PRD003,Medical Cover,Medical,Monthly,1367.12,0.0911,Eastern,6,3,3,0.5,Lapsed,100,Critical
+POL0000761,CUST000632,PRD004,Personal Accident,Accident,Annually,378.49,0.0252,Northern,1,1,0,1.0,Active,17,Low
+POL0000762,CUST000633,PRD004,Personal Accident,Accident,Monthly,435.85,0.0125,Western,6,6,0,1.0,Active,16,Low
+POL0000763,CUST000634,PRD002,Family Protection,Life,Annually,1325.4,0.0379,Eastern,1,1,0,1.0,Active,0,Low
+POL0000764,CUST000635,PRD001,Life Protection,Life,Quarterly,685.55,0.0196,Northern,2,2,0,1.0,Lapsed,11,Low
+POL0000765,CUST000636,PRD001,Life Protection,Life,Monthly,725.97,0.0207,Northern,6,6,0,1.0,Active,17,Low
+POL0000766,CUST000637,PRD001,Life Protection,Life,Annually,627.01,0.0179,Western,1,1,0,1.0,Active,0,Low
+POL0000767,CUST000638,PRD004,Personal Accident,Accident,Monthly,384.25,0.0256,Western,6,1,5,0.1667,Lapsed,93,Critical
+POL0000768,CUST000638,PRD001,Life Protection,Life,Monthly,631.77,0.0421,Western,6,6,0,1.0,Active,27,Low
+POL0000769,CUST000638,PRD004,Personal Accident,Accident,Annually,328.28,0.0219,Western,1,1,0,1.0,Active,11,Low
+POL0000770,CUST000639,PRD005,Savings Protection,Savings,Monthly,1053.39,0.0702,Central,6,5,1,0.8333,Active,42,Medium
+POL0000771,CUST000639,PRD003,Medical Cover,Medical,Monthly,1506.62,0.1004,Central,6,3,3,0.5,Lapsed,96,Critical
+POL0000772,CUST000640,PRD003,Medical Cover,Medical,Monthly,1438.36,0.0411,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000773,CUST000641,PRD005,Savings Protection,Savings,Monthly,1256.9,0.0105,Central,6,6,0,1.0,Active,30,Low
+POL0000774,CUST000642,PRD003,Medical Cover,Medical,Monthly,1578.11,0.0132,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0000775,CUST000643,PRD005,Savings Protection,Savings,Quarterly,1506.18,0.1004,Central,2,1,1,0.5,Active,42,Medium
+POL0000776,CUST000643,PRD004,Personal Accident,Accident,Monthly,563.24,0.0375,Central,6,6,0,1.0,Lapsed,15,Low
+POL0000777,CUST000644,PRD002,Family Protection,Life,Monthly,1337.72,0.0382,Northern,6,6,0,1.0,Watch,17,Low
+POL0000778,CUST000644,PRD001,Life Protection,Life,Monthly,1064.38,0.0304,Northern,6,6,0,1.0,Active,17,Low
+POL0000779,CUST000645,PRD005,Savings Protection,Savings,Annually,1096.19,0.0313,Western,1,1,0,1.0,Active,11,Low
+POL0000780,CUST000646,PRD004,Personal Accident,Accident,Monthly,490.87,0.0327,Eastern,6,5,1,0.8333,Active,50,Medium
+POL0000781,CUST000647,PRD005,Savings Protection,Savings,Monthly,1323.36,0.0176,Northern,6,6,0,1.0,Active,17,Low
+POL0000782,CUST000648,PRD002,Family Protection,Life,Monthly,998.38,0.0666,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000783,CUST000649,PRD003,Medical Cover,Medical,Monthly,1355.52,0.0904,Western,6,4,2,0.6667,Lapsed,86,Critical
+POL0000784,CUST000650,PRD001,Life Protection,Life,Monthly,658.59,0.0439,Eastern,6,6,0,1.0,Active,18,Low
+POL0000785,CUST000651,PRD005,Savings Protection,Savings,Monthly,921.29,0.0263,Western,6,5,1,0.8333,Watch,29,Low
+POL0000786,CUST000652,PRD002,Family Protection,Life,Monthly,1240.51,0.0354,Central,6,5,1,0.8333,Lapsed,42,Medium
+POL0000787,CUST000652,PRD005,Savings Protection,Savings,Monthly,1409.39,0.0403,Central,6,5,1,0.8333,At Risk,42,Medium
+POL0000788,CUST000653,PRD005,Savings Protection,Savings,Annually,944.22,0.0629,Western,1,1,0,1.0,Active,11,Low
+POL0000789,CUST000654,PRD001,Life Protection,Life,Monthly,858.8,0.0573,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000790,CUST000655,PRD005,Savings Protection,Savings,Quarterly,1000.68,0.0083,Northern,2,2,0,1.0,Lapsed,11,Low
+POL0000791,CUST000655,PRD002,Family Protection,Life,Monthly,952.29,0.0079,Northern,6,6,0,1.0,At Risk,28,Low
+POL0000792,CUST000656,PRD003,Medical Cover,Medical,Annually,1462.77,0.0975,Western,1,1,0,1.0,Active,33,Medium
+POL0000793,CUST000657,PRD002,Family Protection,Life,Quarterly,961.58,0.0128,Central,2,2,0,1.0,Active,10,Low
+POL0000794,CUST000658,PRD003,Medical Cover,Medical,Monthly,1537.48,0.1025,Western,6,2,4,0.3333,Watch,100,Critical
+POL0000795,CUST000659,PRD004,Personal Accident,Accident,Quarterly,339.31,0.0028,Northern,2,1,1,0.5,Lapsed,42,Medium
+POL0000796,CUST000659,PRD002,Family Protection,Life,Monthly,941.76,0.0078,Northern,6,6,0,1.0,At Risk,46,Medium
+POL0000797,CUST000660,PRD004,Personal Accident,Accident,Monthly,318.64,0.0042,Eastern,6,5,1,0.8333,Lapsed,44,Medium
+POL0000798,CUST000661,PRD003,Medical Cover,Medical,Annually,1610.43,0.046,Central,1,1,0,1.0,Active,0,Low
+POL0000799,CUST000662,PRD001,Life Protection,Life,Annually,644.9,0.0184,Eastern,1,1,0,1.0,Active,0,Low
+POL0000800,CUST000663,PRD001,Life Protection,Life,Annually,671.8,0.0448,Eastern,1,0,1,0.0,Lapsed,14,Low
+POL0000801,CUST000663,PRD003,Medical Cover,Medical,Annually,1425.09,0.095,Eastern,1,0,1,0.0,Lapsed,50,Medium
+POL0000802,CUST000663,PRD003,Medical Cover,Medical,Monthly,1438.46,0.0959,Eastern,6,5,1,0.8333,Lapsed,68,High
+POL0000803,CUST000664,PRD004,Personal Accident,Accident,Monthly,374.02,0.005,Northern,6,6,0,1.0,Active,17,Low
+POL0000804,CUST000664,PRD002,Family Protection,Life,Monthly,993.47,0.0132,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000805,CUST000665,PRD003,Medical Cover,Medical,Annually,1456.27,0.0971,Western,1,0,1,0.0,Lapsed,46,Medium
+POL0000806,CUST000666,PRD002,Family Protection,Life,Annually,911.72,0.0608,Central,1,0,1,0.0,Lapsed,12,Low
+POL0000807,CUST000667,PRD004,Personal Accident,Accident,Monthly,436.68,0.0036,Western,6,4,2,0.6667,Watch,59,Medium
+POL0000808,CUST000668,PRD005,Savings Protection,Savings,Monthly,980.53,0.028,Eastern,6,6,0,1.0,Active,18,Low
+POL0000809,CUST000669,PRD004,Personal Accident,Accident,Monthly,402.65,0.0268,Northern,6,4,2,0.6667,Watch,44,Medium
+POL0000810,CUST000670,PRD001,Life Protection,Life,Monthly,725.46,0.0207,Western,6,5,1,0.8333,At Risk,29,Low
+POL0000811,CUST000671,PRD005,Savings Protection,Savings,Monthly,1498.09,0.0125,Northern,6,6,0,1.0,Active,17,Low
+POL0000812,CUST000672,PRD001,Life Protection,Life,Monthly,597.88,0.0399,Western,6,6,0,1.0,Watch,27,Low
+POL0000813,CUST000673,PRD003,Medical Cover,Medical,Annually,1684.13,0.0481,Northern,1,1,0,1.0,Active,17,Low
+POL0000814,CUST000673,PRD002,Family Protection,Life,Quarterly,1378.89,0.0394,Northern,2,1,1,0.5,Active,31,Medium
+POL0000815,CUST000674,PRD001,Life Protection,Life,Monthly,695.61,0.0093,Western,6,6,0,1.0,Active,16,Low
+POL0000816,CUST000675,PRD004,Personal Accident,Accident,Monthly,476.79,0.0318,Western,6,5,1,0.8333,Active,29,Low
+POL0000817,CUST000675,PRD001,Life Protection,Life,Quarterly,736.54,0.0491,Western,2,2,0,1.0,Active,0,Low
+POL0000818,CUST000676,PRD005,Savings Protection,Savings,Monthly,1642.94,0.0469,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000819,CUST000677,PRD004,Personal Accident,Accident,Annually,370.81,0.0247,Western,1,1,0,1.0,Active,0,Low
+POL0000820,CUST000677,PRD002,Family Protection,Life,Monthly,1021.5,0.0681,Western,6,6,0,1.0,Lapsed,16,Low
+POL0000821,CUST000678,PRD005,Savings Protection,Savings,Monthly,913.64,0.0609,Central,6,5,1,0.8333,Lapsed,37,Medium
+POL0000822,CUST000679,PRD003,Medical Cover,Medical,Monthly,1212.77,0.0809,Central,6,0,6,0.0,Lapsed,100,Critical
+POL0000823,CUST000679,PRD001,Life Protection,Life,Monthly,627.98,0.0419,Central,6,5,1,0.8333,Lapsed,52,Medium
+POL0000824,CUST000680,PRD001,Life Protection,Life,Monthly,845.75,0.0564,Western,6,5,1,0.8333,Watch,29,Low
+POL0000825,CUST000681,PRD001,Life Protection,Life,Monthly,611.75,0.0175,Central,6,6,0,1.0,Active,40,Medium
+POL0000826,CUST000682,PRD003,Medical Cover,Medical,Quarterly,1909.27,0.1273,Central,2,2,0,1.0,Active,30,Low
+POL0000827,CUST000683,PRD001,Life Protection,Life,Monthly,686.7,0.0458,Central,6,4,2,0.6667,Watch,39,Medium
+POL0000828,CUST000684,PRD002,Family Protection,Life,Monthly,1406.9,0.0402,Eastern,6,4,2,0.6667,Lapsed,64,High
+POL0000829,CUST000685,PRD005,Savings Protection,Savings,Annually,1138.1,0.0325,Western,1,1,0,1.0,Active,0,Low
+POL0000830,CUST000686,PRD001,Life Protection,Life,Monthly,756.19,0.0216,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000831,CUST000687,PRD004,Personal Accident,Accident,Monthly,482.75,0.0138,Western,6,5,1,0.8333,Watch,29,Low
+POL0000832,CUST000688,PRD004,Personal Accident,Accident,Monthly,436.72,0.0291,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000833,CUST000688,PRD001,Life Protection,Life,Monthly,766.17,0.0511,Central,6,6,0,1.0,Active,15,Low
+POL0000834,CUST000689,PRD005,Savings Protection,Savings,Monthly,1029.64,0.0686,Central,6,5,1,0.8333,Lapsed,37,Medium
+POL0000835,CUST000690,PRD004,Personal Accident,Accident,Monthly,577.15,0.0385,Western,6,6,0,1.0,At Risk,16,Low
+POL0000836,CUST000691,PRD001,Life Protection,Life,Monthly,612.6,0.0408,Northern,6,3,3,0.5,Watch,70,High
+POL0000837,CUST000692,PRD003,Medical Cover,Medical,Monthly,1133.12,0.0324,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000838,CUST000693,PRD002,Family Protection,Life,Monthly,911.83,0.0261,Central,6,4,2,0.6667,Watch,39,Medium
+POL0000839,CUST000693,PRD003,Medical Cover,Medical,Monthly,1236.22,0.0353,Central,6,6,0,1.0,Lapsed,15,Low
+POL0000840,CUST000694,PRD004,Personal Accident,Accident,Quarterly,516.6,0.0344,Eastern,2,2,0,1.0,Active,0,Low
+POL0000841,CUST000695,PRD001,Life Protection,Life,Monthly,935.87,0.0125,Central,6,6,0,1.0,At Risk,30,Low
+POL0000842,CUST000696,PRD004,Personal Accident,Accident,Monthly,316.46,0.009,Western,6,3,3,0.5,Lapsed,67,High
+POL0000843,CUST000697,PRD002,Family Protection,Life,Quarterly,1027.26,0.0685,Northern,2,2,0,1.0,Active,0,Low
+POL0000844,CUST000697,PRD004,Personal Accident,Accident,Monthly,386.82,0.0258,Northern,6,5,1,0.8333,Active,31,Medium
+POL0000845,CUST000698,PRD001,Life Protection,Life,Monthly,746.94,0.01,Central,6,3,3,0.5,At Risk,76,High
+POL0000846,CUST000699,PRD005,Savings Protection,Savings,Annually,977.27,0.0279,Central,1,1,0,1.0,Active,0,Low
+POL0000847,CUST000700,PRD002,Family Protection,Life,Monthly,1272.32,0.0364,Central,6,0,6,0.0,Lapsed,87,Critical
+POL0000848,CUST000700,PRD001,Life Protection,Life,Monthly,919.7,0.0263,Central,6,4,2,0.6667,At Risk,39,Medium
+POL0000849,CUST000701,PRD002,Family Protection,Life,Monthly,934.53,0.0623,Western,6,5,1,0.8333,At Risk,40,Medium
+POL0000850,CUST000702,PRD001,Life Protection,Life,Monthly,781.0,0.0223,Eastern,6,5,1,0.8333,Lapsed,32,Medium
+POL0000851,CUST000703,PRD002,Family Protection,Life,Monthly,902.79,0.0602,Northern,6,5,1,0.8333,Watch,31,Medium
+POL0000852,CUST000704,PRD002,Family Protection,Life,Annually,881.39,0.0588,Eastern,1,1,0,1.0,Active,12,Low
+POL0000853,CUST000705,PRD003,Medical Cover,Medical,Monthly,1587.21,0.0453,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000854,CUST000706,PRD003,Medical Cover,Medical,Monthly,1175.61,0.0784,Western,6,4,2,0.6667,Watch,53,Medium
+POL0000855,CUST000706,PRD002,Family Protection,Life,Monthly,823.7,0.0549,Western,6,6,0,1.0,Watch,27,Low
+POL0000856,CUST000707,PRD002,Family Protection,Life,Monthly,1386.07,0.0924,Central,6,1,5,0.1667,Lapsed,100,Critical
+POL0000857,CUST000708,PRD001,Life Protection,Life,Monthly,1021.62,0.0292,Eastern,6,6,0,1.0,Lapsed,18,Low
+POL0000858,CUST000709,PRD005,Savings Protection,Savings,Monthly,1021.77,0.0136,Eastern,6,6,0,1.0,Active,18,Low
+POL0000859,CUST000709,PRD005,Savings Protection,Savings,Monthly,1035.2,0.0138,Eastern,6,6,0,1.0,Active,18,Low
+POL0000860,CUST000710,PRD003,Medical Cover,Medical,Quarterly,1133.2,0.0755,Western,2,1,1,0.5,Lapsed,40,Medium
+POL0000861,CUST000711,PRD005,Savings Protection,Savings,Monthly,1228.97,0.0819,Northern,6,5,1,0.8333,Lapsed,82,Critical
+POL0000862,CUST000712,PRD002,Family Protection,Life,Annually,989.7,0.0283,Western,1,1,0,1.0,Active,11,Low
+POL0000863,CUST000713,PRD002,Family Protection,Life,Quarterly,1304.35,0.087,Western,2,1,1,0.5,Lapsed,46,Medium
+POL0000864,CUST000714,PRD003,Medical Cover,Medical,Monthly,1801.51,0.1201,Eastern,6,6,0,1.0,Watch,72,High
+POL0000865,CUST000714,PRD001,Life Protection,Life,Monthly,826.05,0.0551,Eastern,6,4,2,0.6667,Lapsed,64,High
+POL0000866,CUST000715,PRD003,Medical Cover,Medical,Monthly,1599.97,0.0213,Central,6,6,0,1.0,Watch,15,Low
+POL0000867,CUST000716,PRD003,Medical Cover,Medical,Quarterly,1764.14,0.0504,Western,2,2,0,1.0,Lapsed,0,Low
+POL0000868,CUST000717,PRD004,Personal Accident,Accident,Annually,465.95,0.0311,Western,1,1,0,1.0,Active,16,Low
+POL0000869,CUST000717,PRD005,Savings Protection,Savings,Monthly,1337.84,0.0892,Western,6,2,4,0.3333,Lapsed,100,Critical
+POL0000870,CUST000718,PRD001,Life Protection,Life,Monthly,779.45,0.052,Eastern,6,4,2,0.6667,Watch,46,Medium
+POL0000871,CUST000719,PRD001,Life Protection,Life,Monthly,995.6,0.0284,Northern,6,6,0,1.0,Active,17,Low
+POL0000872,CUST000720,PRD001,Life Protection,Life,Annually,840.51,0.056,Central,1,1,0,1.0,Active,0,Low
+POL0000873,CUST000721,PRD002,Family Protection,Life,Monthly,1120.42,0.0149,Northern,6,6,0,1.0,Active,17,Low
+POL0000874,CUST000722,PRD005,Savings Protection,Savings,Monthly,1113.48,0.0742,Eastern,6,6,0,1.0,Active,18,Low
+POL0000875,CUST000722,PRD001,Life Protection,Life,Annually,734.35,0.049,Eastern,1,1,0,1.0,Active,0,Low
+POL0000876,CUST000723,PRD003,Medical Cover,Medical,Annually,1711.84,0.1141,Central,1,0,1,0.0,Lapsed,57,Medium
+POL0000877,CUST000723,PRD004,Personal Accident,Accident,Monthly,477.2,0.0318,Central,6,3,3,0.5,Lapsed,66,High
+POL0000878,CUST000724,PRD001,Life Protection,Life,Annually,765.47,0.0219,Eastern,1,1,0,1.0,Active,0,Low
+POL0000879,CUST000725,PRD003,Medical Cover,Medical,Quarterly,1278.69,0.0852,Central,2,2,0,1.0,Active,45,Medium
+POL0000880,CUST000726,PRD003,Medical Cover,Medical,Annually,1836.15,0.0245,Central,1,1,0,1.0,Active,0,Low
+POL0000881,CUST000726,PRD001,Life Protection,Life,Monthly,954.32,0.0127,Central,6,4,2,0.6667,Active,39,Medium
+POL0000882,CUST000727,PRD004,Personal Accident,Accident,Monthly,548.91,0.0366,Central,6,0,6,0.0,Lapsed,100,Critical
+POL0000883,CUST000728,PRD004,Personal Accident,Accident,Quarterly,447.6,0.0128,Central,2,2,0,1.0,Active,0,Low
+POL0000884,CUST000729,PRD004,Personal Accident,Accident,Quarterly,530.99,0.0152,Northern,2,2,0,1.0,Active,17,Low
+POL0000885,CUST000730,PRD001,Life Protection,Life,Monthly,712.23,0.0059,Western,6,5,1,0.8333,At Risk,29,Low
+POL0000886,CUST000731,PRD001,Life Protection,Life,Monthly,818.86,0.0546,Northern,6,5,1,0.8333,Active,31,Medium
+POL0000887,CUST000731,PRD001,Life Protection,Life,Quarterly,803.51,0.0536,Northern,2,2,0,1.0,Lapsed,0,Low
+POL0000888,CUST000732,PRD004,Personal Accident,Accident,Monthly,400.54,0.0053,Western,6,6,0,1.0,Active,16,Low
+POL0000889,CUST000733,PRD002,Family Protection,Life,Monthly,1135.24,0.0757,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000890,CUST000733,PRD004,Personal Accident,Accident,Annually,487.91,0.0325,Eastern,1,1,0,1.0,Active,0,Low
+POL0000891,CUST000733,PRD004,Personal Accident,Accident,Monthly,553.37,0.0369,Eastern,6,6,0,1.0,Lapsed,18,Low
+POL0000892,CUST000734,PRD003,Medical Cover,Medical,Monthly,1244.8,0.0356,Western,6,4,2,0.6667,Lapsed,42,Medium
+POL0000893,CUST000735,PRD001,Life Protection,Life,Monthly,694.45,0.0463,Western,6,5,1,0.8333,Lapsed,57,Medium
+POL0000894,CUST000735,PRD001,Life Protection,Life,Monthly,668.34,0.0446,Western,6,6,0,1.0,Watch,44,Medium
+POL0000895,CUST000736,PRD003,Medical Cover,Medical,Monthly,1080.49,0.0309,Central,6,3,3,0.5,Lapsed,76,High
+POL0000896,CUST000737,PRD003,Medical Cover,Medical,Monthly,1178.32,0.0157,Western,6,4,2,0.6667,At Risk,59,Medium
+POL0000897,CUST000738,PRD004,Personal Accident,Accident,Annually,379.13,0.0253,Central,1,1,0,1.0,Active,0,Low
+POL0000898,CUST000739,PRD003,Medical Cover,Medical,Quarterly,1322.28,0.0378,Western,2,2,0,1.0,Active,0,Low
+POL0000899,CUST000740,PRD004,Personal Accident,Accident,Monthly,513.9,0.0069,Western,6,6,0,1.0,Active,16,Low
+POL0000900,CUST000741,PRD004,Personal Accident,Accident,Monthly,344.65,0.023,Northern,6,6,0,1.0,Watch,17,Low
+POL0000901,CUST000742,PRD004,Personal Accident,Accident,Quarterly,493.64,0.0329,Western,2,2,0,1.0,Active,0,Low
+POL0000902,CUST000743,PRD001,Life Protection,Life,Monthly,842.63,0.0112,Central,6,4,2,0.6667,Lapsed,39,Medium
+POL0000903,CUST000744,PRD003,Medical Cover,Medical,Monthly,1337.26,0.0382,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000904,CUST000744,PRD003,Medical Cover,Medical,Monthly,1082.09,0.0309,Central,6,6,0,1.0,Lapsed,15,Low
+POL0000905,CUST000744,PRD001,Life Protection,Life,Quarterly,639.82,0.0183,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000906,CUST000745,PRD004,Personal Accident,Accident,Monthly,469.61,0.0313,Northern,6,5,1,0.8333,Lapsed,31,Medium
+POL0000907,CUST000746,PRD005,Savings Protection,Savings,Annually,994.22,0.0284,Eastern,1,1,0,1.0,Active,0,Low
+POL0000908,CUST000747,PRD004,Personal Accident,Accident,Annually,373.0,0.0031,Central,1,1,0,1.0,Active,15,Low
+POL0000909,CUST000747,PRD004,Personal Accident,Accident,Quarterly,393.91,0.0033,Central,2,2,0,1.0,Active,15,Low
+POL0000910,CUST000748,PRD002,Family Protection,Life,Monthly,1113.1,0.0742,Northern,6,5,1,0.8333,At Risk,31,Medium
+POL0000911,CUST000748,PRD003,Medical Cover,Medical,Monthly,1687.64,0.1125,Northern,6,6,0,1.0,At Risk,51,Medium
+POL0000912,CUST000749,PRD002,Family Protection,Life,Monthly,1034.77,0.069,Northern,6,6,0,1.0,At Risk,17,Low
+POL0000913,CUST000750,PRD003,Medical Cover,Medical,Annually,1741.36,0.0145,Northern,1,1,0,1.0,Active,0,Low
+POL0000914,CUST000751,PRD005,Savings Protection,Savings,Monthly,1127.8,0.0322,Western,6,6,0,1.0,Active,16,Low
+POL0000915,CUST000751,PRD001,Life Protection,Life,Quarterly,708.74,0.0202,Western,2,2,0,1.0,Active,0,Low
+POL0000916,CUST000752,PRD003,Medical Cover,Medical,Quarterly,1358.5,0.0388,Eastern,2,2,0,1.0,Lapsed,18,Low
+POL0000917,CUST000753,PRD003,Medical Cover,Medical,Monthly,1193.21,0.0159,Eastern,6,4,2,0.6667,Active,46,Medium
+POL0000918,CUST000754,PRD005,Savings Protection,Savings,Monthly,1138.41,0.0325,Eastern,6,2,4,0.3333,Lapsed,100,Critical
+POL0000919,CUST000755,PRD002,Family Protection,Life,Monthly,1240.12,0.0827,Northern,6,5,1,0.8333,Lapsed,65,High
+POL0000920,CUST000756,PRD004,Personal Accident,Accident,Monthly,377.4,0.005,Northern,6,6,0,1.0,Lapsed,17,Low
+POL0000921,CUST000756,PRD002,Family Protection,Life,Quarterly,997.34,0.0133,Northern,2,2,0,1.0,Active,0,Low
+POL0000922,CUST000757,PRD002,Family Protection,Life,Quarterly,1058.15,0.0705,Northern,2,2,0,1.0,Active,0,Low
+POL0000923,CUST000758,PRD001,Life Protection,Life,Monthly,864.2,0.0576,Western,6,3,3,0.5,Lapsed,72,High
+POL0000924,CUST000758,PRD003,Medical Cover,Medical,Quarterly,1699.2,0.1133,Western,2,0,2,0.0,Active,75,High
+POL0000925,CUST000759,PRD003,Medical Cover,Medical,Quarterly,1295.74,0.037,Western,2,0,2,0.0,Active,26,Low
+POL0000926,CUST000760,PRD001,Life Protection,Life,Monthly,775.75,0.0517,Northern,6,6,0,1.0,Active,17,Low
+POL0000927,CUST000761,PRD005,Savings Protection,Savings,Monthly,1480.07,0.0423,Eastern,6,5,1,0.8333,Lapsed,32,Medium
+POL0000928,CUST000762,PRD002,Family Protection,Life,Monthly,1031.59,0.0688,Eastern,6,5,1,0.8333,Watch,32,Medium
+POL0000929,CUST000763,PRD002,Family Protection,Life,Monthly,811.36,0.0108,Northern,6,6,0,1.0,Active,28,Low
+POL0000930,CUST000764,PRD002,Family Protection,Life,Annually,880.24,0.0587,Western,1,1,0,1.0,Active,0,Low
+POL0000931,CUST000765,PRD005,Savings Protection,Savings,Monthly,1547.15,0.0442,Western,6,6,0,1.0,At Risk,16,Low
+POL0000932,CUST000766,PRD004,Personal Accident,Accident,Monthly,422.73,0.0035,Eastern,6,6,0,1.0,Active,18,Low
+POL0000933,CUST000767,PRD001,Life Protection,Life,Monthly,754.53,0.0503,Central,6,4,2,0.6667,Lapsed,39,Medium
+POL0000934,CUST000768,PRD002,Family Protection,Life,Annually,1142.11,0.0326,Western,1,1,0,1.0,Active,0,Low
+POL0000935,CUST000769,PRD004,Personal Accident,Accident,Monthly,415.62,0.0277,Western,6,6,0,1.0,Active,16,Low
+POL0000936,CUST000770,PRD005,Savings Protection,Savings,Monthly,1038.39,0.0692,Eastern,6,5,1,0.8333,Active,44,Medium
+POL0000937,CUST000770,PRD002,Family Protection,Life,Quarterly,907.58,0.0605,Eastern,2,2,0,1.0,Active,12,Low
+POL0000938,CUST000771,PRD003,Medical Cover,Medical,Quarterly,1773.75,0.1182,Northern,2,2,0,1.0,Active,34,Medium
+POL0000939,CUST000772,PRD003,Medical Cover,Medical,Monthly,1347.32,0.0385,Central,6,6,0,1.0,Active,15,Low
+POL0000940,CUST000772,PRD005,Savings Protection,Savings,Monthly,1216.77,0.0348,Central,6,6,0,1.0,Active,15,Low
+POL0000941,CUST000773,PRD005,Savings Protection,Savings,Monthly,951.02,0.0634,Northern,6,5,1,0.8333,Lapsed,42,Medium
+POL0000942,CUST000774,PRD002,Family Protection,Life,Quarterly,1387.31,0.0925,Western,2,2,0,1.0,Active,33,Medium
+POL0000943,CUST000775,PRD003,Medical Cover,Medical,Monthly,1587.61,0.0454,Eastern,6,6,0,1.0,Active,36,Medium
+POL0000944,CUST000775,PRD003,Medical Cover,Medical,Monthly,1324.48,0.0378,Eastern,6,6,0,1.0,Active,36,Medium
+POL0000945,CUST000776,PRD002,Family Protection,Life,Quarterly,959.24,0.0639,Eastern,2,2,0,1.0,Active,12,Low
+POL0000946,CUST000777,PRD001,Life Protection,Life,Quarterly,682.54,0.0091,Northern,2,2,0,1.0,Active,11,Low
+POL0000947,CUST000778,PRD001,Life Protection,Life,Monthly,737.22,0.0211,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0000948,CUST000779,PRD001,Life Protection,Life,Monthly,866.21,0.0247,Western,6,6,0,1.0,Lapsed,33,Medium
+POL0000949,CUST000780,PRD004,Personal Accident,Accident,Quarterly,400.16,0.0114,Northern,2,2,0,1.0,Active,17,Low
+POL0000950,CUST000781,PRD001,Life Protection,Life,Quarterly,860.38,0.0574,Northern,2,1,1,0.5,Active,13,Low
+POL0000951,CUST000781,PRD002,Family Protection,Life,Monthly,1066.84,0.0711,Northern,6,4,2,0.6667,Lapsed,44,Medium
+POL0000952,CUST000782,PRD005,Savings Protection,Savings,Quarterly,1132.15,0.0323,Central,2,2,0,1.0,Active,25,Low
+POL0000953,CUST000783,PRD001,Life Protection,Life,Monthly,600.07,0.0171,Eastern,6,4,2,0.6667,Lapsed,58,Medium
+POL0000954,CUST000784,PRD004,Personal Accident,Accident,Monthly,490.24,0.014,Western,6,6,0,1.0,Active,16,Low
+POL0000955,CUST000784,PRD003,Medical Cover,Medical,Monthly,1516.28,0.0433,Western,6,3,3,0.5,Lapsed,56,Medium
+POL0000956,CUST000785,PRD001,Life Protection,Life,Monthly,886.07,0.0591,Northern,6,6,0,1.0,Active,34,Medium
+POL0000957,CUST000785,PRD002,Family Protection,Life,Monthly,1019.47,0.068,Northern,6,5,1,0.8333,At Risk,48,Medium
+POL0000958,CUST000786,PRD004,Personal Accident,Accident,Quarterly,451.91,0.006,Western,2,2,0,1.0,Active,0,Low
+POL0000959,CUST000787,PRD003,Medical Cover,Medical,Quarterly,1777.94,0.1185,Northern,2,2,0,1.0,Lapsed,34,Medium
+POL0000960,CUST000788,PRD003,Medical Cover,Medical,Monthly,1833.31,0.0524,Western,6,6,0,1.0,Active,16,Low
+POL0000961,CUST000788,PRD004,Personal Accident,Accident,Annually,527.93,0.0151,Western,1,1,0,1.0,Active,0,Low
+POL0000962,CUST000789,PRD001,Life Protection,Life,Monthly,646.45,0.0431,Northern,6,6,0,1.0,Active,17,Low
+POL0000963,CUST000790,PRD005,Savings Protection,Savings,Monthly,1200.02,0.016,Eastern,6,6,0,1.0,Active,18,Low
+POL0000964,CUST000791,PRD005,Savings Protection,Savings,Monthly,1087.54,0.0311,Western,6,6,0,1.0,At Risk,27,Low
+POL0000965,CUST000792,PRD001,Life Protection,Life,Monthly,1028.95,0.0686,Eastern,6,5,1,0.8333,Lapsed,50,Medium
+POL0000966,CUST000792,PRD004,Personal Accident,Accident,Monthly,549.54,0.0366,Eastern,6,6,0,1.0,Watch,36,Medium
+POL0000967,CUST000793,PRD001,Life Protection,Life,Monthly,915.57,0.061,Central,6,4,2,0.6667,Lapsed,39,Medium
+POL0000968,CUST000794,PRD004,Personal Accident,Accident,Monthly,365.54,0.0244,Northern,6,3,3,0.5,Lapsed,70,High
+POL0000969,CUST000795,PRD003,Medical Cover,Medical,Annually,1273.35,0.017,Central,1,1,0,1.0,Active,0,Low
+POL0000970,CUST000796,PRD005,Savings Protection,Savings,Monthly,971.15,0.0647,Eastern,6,5,1,0.8333,Lapsed,62,High
+POL0000971,CUST000796,PRD004,Personal Accident,Accident,Monthly,340.38,0.0227,Eastern,6,4,2,0.6667,Lapsed,76,High
+POL0000972,CUST000797,PRD003,Medical Cover,Medical,Monthly,1392.49,0.0398,Central,6,5,1,0.8333,At Risk,27,Low
+POL0000973,CUST000798,PRD003,Medical Cover,Medical,Monthly,1692.31,0.0484,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0000974,CUST000799,PRD001,Life Protection,Life,Quarterly,732.26,0.0488,Northern,2,2,0,1.0,Active,11,Low
+POL0000975,CUST000800,PRD003,Medical Cover,Medical,Annually,1747.51,0.1165,Eastern,1,1,0,1.0,Active,36,Medium
+POL0000976,CUST000801,PRD002,Family Protection,Life,Monthly,1293.95,0.037,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0000977,CUST000802,PRD004,Personal Accident,Accident,Monthly,563.96,0.0075,Western,6,6,0,1.0,Active,33,Medium
+POL0000978,CUST000803,PRD002,Family Protection,Life,Monthly,1340.53,0.0383,Central,6,4,2,0.6667,Lapsed,39,Medium
+POL0000979,CUST000804,PRD005,Savings Protection,Savings,Monthly,1201.31,0.0801,Western,6,6,0,1.0,At Risk,49,Medium
+POL0000980,CUST000805,PRD002,Family Protection,Life,Monthly,1208.44,0.0345,Western,6,6,0,1.0,At Risk,16,Low
+POL0000981,CUST000806,PRD002,Family Protection,Life,Monthly,881.53,0.0588,Eastern,6,4,2,0.6667,Lapsed,58,Medium
+POL0000982,CUST000807,PRD003,Medical Cover,Medical,Monthly,1741.32,0.0145,Central,6,3,3,0.5,Watch,66,High
+POL0000983,CUST000808,PRD004,Personal Accident,Accident,Monthly,414.2,0.0118,Central,6,2,4,0.3333,Lapsed,63,High
+POL0000984,CUST000809,PRD001,Life Protection,Life,Monthly,824.86,0.0236,Northern,6,6,0,1.0,Active,17,Low
+POL0000985,CUST000810,PRD003,Medical Cover,Medical,Monthly,1710.28,0.0228,Central,6,5,1,0.8333,Active,27,Low
+POL0000986,CUST000811,PRD004,Personal Accident,Accident,Monthly,339.74,0.0097,Eastern,6,6,0,1.0,At Risk,48,Medium
+POL0000987,CUST000812,PRD005,Savings Protection,Savings,Quarterly,1441.74,0.0961,Western,2,1,1,0.5,Lapsed,46,Medium
+POL0000988,CUST000812,PRD002,Family Protection,Life,Annually,1233.44,0.0822,Western,1,1,0,1.0,Active,33,Medium
+POL0000989,CUST000812,PRD004,Personal Accident,Accident,Monthly,531.99,0.0355,Western,6,6,0,1.0,At Risk,16,Low
+POL0000990,CUST000813,PRD001,Life Protection,Life,Monthly,802.57,0.0535,Eastern,6,2,4,0.3333,Lapsed,93,Critical
+POL0000991,CUST000814,PRD005,Savings Protection,Savings,Monthly,1239.2,0.0826,Eastern,6,2,4,0.3333,Lapsed,100,Critical
+POL0000992,CUST000815,PRD004,Personal Accident,Accident,Monthly,384.62,0.0032,Eastern,6,6,0,1.0,At Risk,30,Low
+POL0000993,CUST000816,PRD001,Life Protection,Life,Monthly,803.08,0.0535,Central,6,6,0,1.0,Active,15,Low
+POL0000994,CUST000817,PRD004,Personal Accident,Accident,Quarterly,548.52,0.0157,Central,2,2,0,1.0,Lapsed,0,Low
+POL0000995,CUST000818,PRD001,Life Protection,Life,Monthly,781.82,0.0104,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0000996,CUST000819,PRD005,Savings Protection,Savings,Annually,1316.77,0.0376,Eastern,1,1,0,1.0,Active,0,Low
+POL0000997,CUST000820,PRD005,Savings Protection,Savings,Annually,1200.71,0.08,Northern,1,1,0,1.0,Active,0,Low
+POL0000998,CUST000821,PRD002,Family Protection,Life,Monthly,1080.1,0.0144,Central,6,5,1,0.8333,Watch,27,Low
+POL0000999,CUST000822,PRD005,Savings Protection,Savings,Monthly,976.23,0.0651,Northern,6,3,3,0.5,Lapsed,70,High
+POL0001000,CUST000823,PRD002,Family Protection,Life,Monthly,1154.68,0.033,Eastern,6,6,0,1.0,Active,18,Low
+POL0001001,CUST000824,PRD005,Savings Protection,Savings,Monthly,1100.18,0.0733,Central,6,6,0,1.0,Active,15,Low
+POL0001002,CUST000825,PRD001,Life Protection,Life,Annually,784.36,0.0105,Eastern,1,1,0,1.0,Active,0,Low
+POL0001003,CUST000826,PRD002,Family Protection,Life,Quarterly,1248.53,0.0832,Northern,2,2,0,1.0,Active,34,Medium
+POL0001004,CUST000827,PRD003,Medical Cover,Medical,Monthly,1420.8,0.0406,Eastern,6,5,1,0.8333,Lapsed,32,Medium
+POL0001005,CUST000828,PRD001,Life Protection,Life,Monthly,784.52,0.0224,Eastern,6,6,0,1.0,Active,18,Low
+POL0001006,CUST000828,PRD004,Personal Accident,Accident,Monthly,419.76,0.012,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0001007,CUST000829,PRD004,Personal Accident,Accident,Annually,472.1,0.0063,Eastern,1,1,0,1.0,Active,0,Low
+POL0001008,CUST000830,PRD001,Life Protection,Life,Monthly,729.7,0.0486,Western,6,3,3,0.5,Lapsed,83,Critical
+POL0001009,CUST000831,PRD004,Personal Accident,Accident,Monthly,546.7,0.0156,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0001010,CUST000832,PRD002,Family Protection,Life,Monthly,1308.82,0.0873,Northern,6,4,2,0.6667,Lapsed,96,Critical
+POL0001011,CUST000832,PRD003,Medical Cover,Medical,Annually,1686.19,0.1124,Northern,1,0,1,0.0,Lapsed,65,High
+POL0001012,CUST000833,PRD002,Family Protection,Life,Monthly,1014.66,0.0676,Eastern,6,6,0,1.0,Active,30,Low
+POL0001013,CUST000833,PRD001,Life Protection,Life,Monthly,599.84,0.04,Eastern,6,4,2,0.6667,Lapsed,58,Medium
+POL0001014,CUST000834,PRD002,Family Protection,Life,Monthly,1128.36,0.015,Northern,6,5,1,0.8333,Active,31,Medium
+POL0001015,CUST000834,PRD002,Family Protection,Life,Monthly,1344.16,0.0179,Northern,6,6,0,1.0,Active,17,Low
+POL0001016,CUST000835,PRD004,Personal Accident,Accident,Annually,488.64,0.014,Western,1,1,0,1.0,Active,0,Low
+POL0001017,CUST000836,PRD004,Personal Accident,Accident,Monthly,432.18,0.0123,Western,6,6,0,1.0,At Risk,16,Low
+POL0001018,CUST000837,PRD003,Medical Cover,Medical,Monthly,1547.74,0.0442,Central,6,5,1,0.8333,Watch,27,Low
+POL0001019,CUST000837,PRD004,Personal Accident,Accident,Quarterly,416.28,0.0119,Central,2,2,0,1.0,Active,0,Low
+POL0001020,CUST000837,PRD005,Savings Protection,Savings,Monthly,1297.01,0.0371,Central,6,6,0,1.0,Active,15,Low
+POL0001021,CUST000838,PRD002,Family Protection,Life,Monthly,1156.55,0.0771,Northern,6,6,0,1.0,Active,17,Low
+POL0001022,CUST000839,PRD001,Life Protection,Life,Monthly,742.13,0.0495,Central,6,6,0,1.0,Lapsed,40,Medium
+POL0001023,CUST000840,PRD004,Personal Accident,Accident,Annually,464.24,0.0133,Western,1,1,0,1.0,Active,16,Low
+POL0001024,CUST000840,PRD001,Life Protection,Life,Monthly,863.83,0.0247,Western,6,4,2,0.6667,Watch,59,Medium
+POL0001025,CUST000841,PRD004,Personal Accident,Accident,Quarterly,489.56,0.0326,Northern,2,2,0,1.0,Lapsed,17,Low
+POL0001026,CUST000841,PRD003,Medical Cover,Medical,Monthly,1599.77,0.1067,Northern,6,1,5,0.1667,Lapsed,100,Critical
+POL0001027,CUST000842,PRD003,Medical Cover,Medical,Monthly,1149.53,0.0153,Western,6,5,1,0.8333,At Risk,29,Low
+POL0001028,CUST000843,PRD004,Personal Accident,Accident,Monthly,377.23,0.0108,Western,6,6,0,1.0,Active,16,Low
+POL0001029,CUST000844,PRD003,Medical Cover,Medical,Annually,1340.67,0.0894,Central,1,1,0,1.0,Active,30,Low
+POL0001030,CUST000845,PRD005,Savings Protection,Savings,Monthly,1293.79,0.0863,Central,6,6,0,1.0,Lapsed,60,Medium
+POL0001031,CUST000846,PRD003,Medical Cover,Medical,Monthly,1524.16,0.0435,Western,6,3,3,0.5,Lapsed,72,High
+POL0001032,CUST000847,PRD004,Personal Accident,Accident,Monthly,370.78,0.0247,Western,6,3,3,0.5,Lapsed,72,High
+POL0001033,CUST000848,PRD005,Savings Protection,Savings,Monthly,1241.53,0.0355,Western,6,6,0,1.0,Active,33,Medium
+POL0001034,CUST000848,PRD003,Medical Cover,Medical,Monthly,1682.99,0.0481,Western,6,6,0,1.0,Lapsed,33,Medium
+POL0001035,CUST000849,PRD005,Savings Protection,Savings,Monthly,991.67,0.0283,Central,6,6,0,1.0,Active,15,Low
+POL0001036,CUST000850,PRD001,Life Protection,Life,Monthly,624.27,0.0416,Western,6,4,2,0.6667,Lapsed,70,High
+POL0001037,CUST000850,PRD004,Personal Accident,Accident,Quarterly,323.01,0.0215,Western,2,2,0,1.0,Lapsed,27,Low
+POL0001038,CUST000850,PRD004,Personal Accident,Accident,Monthly,331.0,0.0221,Western,6,4,2,0.6667,Watch,70,High
+POL0001039,CUST000851,PRD003,Medical Cover,Medical,Monthly,1629.81,0.1087,Central,6,2,4,0.3333,Lapsed,100,Critical
+POL0001040,CUST000852,PRD002,Family Protection,Life,Annually,1321.52,0.0378,Northern,1,1,0,1.0,Active,17,Low
+POL0001041,CUST000852,PRD002,Family Protection,Life,Monthly,1093.03,0.0312,Northern,6,6,0,1.0,At Risk,34,Medium
+POL0001042,CUST000853,PRD003,Medical Cover,Medical,Monthly,1390.88,0.0927,Central,6,5,1,0.8333,At Risk,57,Medium
+POL0001043,CUST000854,PRD004,Personal Accident,Accident,Annually,398.6,0.0114,Central,1,1,0,1.0,Active,0,Low
+POL0001044,CUST000855,PRD003,Medical Cover,Medical,Monthly,1095.35,0.0146,Central,6,6,0,1.0,Watch,15,Low
+POL0001045,CUST000856,PRD004,Personal Accident,Accident,Monthly,362.7,0.0242,Northern,6,3,3,0.5,Watch,58,Medium
+POL0001046,CUST000857,PRD002,Family Protection,Life,Annually,1273.43,0.0849,Central,1,1,0,1.0,Active,30,Low
+POL0001047,CUST000858,PRD001,Life Protection,Life,Quarterly,902.53,0.012,Western,2,2,0,1.0,Active,0,Low
+POL0001048,CUST000859,PRD003,Medical Cover,Medical,Monthly,1253.21,0.0358,Central,6,6,0,1.0,Active,15,Low
+POL0001049,CUST000860,PRD001,Life Protection,Life,Annually,688.68,0.0092,Central,1,0,1,0.0,Lapsed,12,Low
+POL0001050,CUST000861,PRD004,Personal Accident,Accident,Quarterly,379.27,0.0051,Eastern,2,2,0,1.0,Active,0,Low
+POL0001051,CUST000862,PRD001,Life Protection,Life,Monthly,693.38,0.0092,Northern,6,6,0,1.0,Active,28,Low
+POL0001052,CUST000863,PRD002,Family Protection,Life,Monthly,977.02,0.0279,Central,6,6,0,1.0,Active,15,Low
+POL0001053,CUST000863,PRD004,Personal Accident,Accident,Monthly,337.53,0.0096,Central,6,6,0,1.0,At Risk,15,Low
+POL0001054,CUST000864,PRD004,Personal Accident,Accident,Quarterly,388.06,0.0111,Eastern,2,0,2,0.0,Lapsed,46,Medium
+POL0001055,CUST000865,PRD003,Medical Cover,Medical,Monthly,1271.73,0.0363,Central,6,5,1,0.8333,Lapsed,52,Medium
+POL0001056,CUST000866,PRD005,Savings Protection,Savings,Annually,1063.56,0.0709,Central,1,1,0,1.0,Active,10,Low
+POL0001057,CUST000866,PRD002,Family Protection,Life,Monthly,901.78,0.0601,Central,6,3,3,0.5,Lapsed,61,High
+POL0001058,CUST000866,PRD005,Savings Protection,Savings,Monthly,1061.58,0.0708,Central,6,6,0,1.0,Active,25,Low
+POL0001059,CUST000867,PRD002,Family Protection,Life,Monthly,1380.61,0.092,Central,6,1,5,0.1667,Lapsed,100,Critical
+POL0001060,CUST000868,PRD001,Life Protection,Life,Quarterly,735.82,0.0491,Eastern,2,2,0,1.0,Active,0,Low
+POL0001061,CUST000869,PRD003,Medical Cover,Medical,Monthly,1364.06,0.039,Eastern,6,3,3,0.5,Lapsed,73,High
+POL0001062,CUST000869,PRD005,Savings Protection,Savings,Annually,984.56,0.0281,Eastern,1,1,0,1.0,Active,12,Low
+POL0001063,CUST000870,PRD003,Medical Cover,Medical,Quarterly,1370.11,0.0183,Central,2,1,1,0.5,Lapsed,12,Low
+POL0001064,CUST000870,PRD003,Medical Cover,Medical,Monthly,1344.08,0.0179,Central,6,5,1,0.8333,Lapsed,27,Low
+POL0001065,CUST000870,PRD002,Family Protection,Life,Annually,1080.32,0.0144,Central,1,1,0,1.0,Active,0,Low
+POL0001066,CUST000871,PRD001,Life Protection,Life,Monthly,679.75,0.0194,Northern,6,6,0,1.0,Active,17,Low
+POL0001067,CUST000872,PRD002,Family Protection,Life,Monthly,1038.01,0.0138,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0001068,CUST000873,PRD001,Life Protection,Life,Monthly,767.73,0.0512,Eastern,6,5,1,0.8333,Lapsed,32,Medium
+POL0001069,CUST000874,PRD003,Medical Cover,Medical,Monthly,1135.98,0.0757,Northern,6,5,1,0.8333,Lapsed,42,Medium
+POL0001070,CUST000875,PRD003,Medical Cover,Medical,Monthly,1237.63,0.0825,Central,6,4,2,0.6667,Lapsed,79,High
+POL0001071,CUST000876,PRD002,Family Protection,Life,Annually,873.91,0.025,Central,1,1,0,1.0,Active,0,Low
+POL0001072,CUST000877,PRD002,Family Protection,Life,Quarterly,1398.1,0.0399,Western,2,1,1,0.5,Active,29,Low
+POL0001073,CUST000877,PRD003,Medical Cover,Medical,Monthly,1801.56,0.0515,Western,6,5,1,0.8333,Lapsed,46,Medium
+POL0001074,CUST000878,PRD005,Savings Protection,Savings,Monthly,1054.94,0.0301,Western,6,6,0,1.0,Watch,16,Low
+POL0001075,CUST000879,PRD004,Personal Accident,Accident,Monthly,367.7,0.0105,Western,6,5,1,0.8333,Lapsed,40,Medium
+POL0001076,CUST000880,PRD003,Medical Cover,Medical,Quarterly,1560.85,0.1041,Eastern,2,2,0,1.0,Active,36,Medium
+POL0001077,CUST000881,PRD002,Family Protection,Life,Monthly,907.2,0.0259,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0001078,CUST000882,PRD005,Savings Protection,Savings,Monthly,1093.64,0.0312,Northern,6,5,1,0.8333,Lapsed,42,Medium
+POL0001079,CUST000882,PRD003,Medical Cover,Medical,Monthly,1143.51,0.0327,Northern,6,6,0,1.0,At Risk,28,Low
+POL0001080,CUST000883,PRD002,Family Protection,Life,Annually,1057.75,0.0705,Central,1,1,0,1.0,Active,15,Low
+POL0001081,CUST000884,PRD005,Savings Protection,Savings,Annually,1135.92,0.0757,Northern,1,1,0,1.0,Active,0,Low
+POL0001082,CUST000885,PRD001,Life Protection,Life,Annually,998.15,0.0665,Western,1,1,0,1.0,Active,0,Low
+POL0001083,CUST000885,PRD005,Savings Protection,Savings,Monthly,1359.36,0.0906,Western,6,4,2,0.6667,Lapsed,75,High
+POL0001084,CUST000886,PRD004,Personal Accident,Accident,Monthly,406.19,0.0271,Western,6,6,0,1.0,Active,16,Low
+POL0001085,CUST000886,PRD003,Medical Cover,Medical,Quarterly,1404.63,0.0936,Western,2,1,1,0.5,Lapsed,46,Medium
+POL0001086,CUST000887,PRD001,Life Protection,Life,Monthly,869.79,0.058,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0001087,CUST000888,PRD005,Savings Protection,Savings,Monthly,1116.52,0.0744,Eastern,6,5,1,0.8333,At Risk,32,Medium
+POL0001088,CUST000889,PRD003,Medical Cover,Medical,Quarterly,1186.22,0.0791,Eastern,2,0,2,0.0,Lapsed,40,Medium
+POL0001089,CUST000890,PRD002,Family Protection,Life,Monthly,1217.82,0.0348,Northern,6,6,0,1.0,At Risk,17,Low
+POL0001090,CUST000891,PRD002,Family Protection,Life,Monthly,1267.81,0.0845,Central,6,4,2,0.6667,Lapsed,69,High
+POL0001091,CUST000892,PRD004,Personal Accident,Accident,Monthly,375.08,0.005,Eastern,6,5,1,0.8333,Lapsed,32,Medium
+POL0001092,CUST000893,PRD002,Family Protection,Life,Monthly,1339.53,0.0893,Eastern,6,5,1,0.8333,Watch,68,High
+POL0001093,CUST000894,PRD002,Family Protection,Life,Monthly,832.13,0.0238,Western,6,5,1,0.8333,Lapsed,40,Medium
+POL0001094,CUST000895,PRD003,Medical Cover,Medical,Monthly,1457.32,0.0972,Eastern,6,5,1,0.8333,Lapsed,68,High
+POL0001095,CUST000895,PRD003,Medical Cover,Medical,Monthly,1243.28,0.0829,Eastern,6,1,5,0.1667,Lapsed,100,Critical
+POL0001096,CUST000896,PRD005,Savings Protection,Savings,Monthly,1082.13,0.0721,Western,6,5,1,0.8333,Lapsed,29,Low
+POL0001097,CUST000897,PRD004,Personal Accident,Accident,Monthly,391.0,0.0261,Eastern,6,6,0,1.0,At Risk,30,Low
+POL0001098,CUST000898,PRD003,Medical Cover,Medical,Monthly,1133.21,0.0755,Western,6,5,1,0.8333,Lapsed,29,Low
+POL0001099,CUST000899,PRD001,Life Protection,Life,Monthly,743.99,0.0213,Western,6,5,1,0.8333,Active,29,Low
+POL0001100,CUST000899,PRD003,Medical Cover,Medical,Monthly,1472.91,0.0421,Western,6,5,1,0.8333,At Risk,29,Low
+POL0001101,CUST000900,PRD005,Savings Protection,Savings,Quarterly,1382.29,0.0395,Central,2,2,0,1.0,Active,0,Low
+POL0001102,CUST000901,PRD003,Medical Cover,Medical,Monthly,1199.83,0.0343,Northern,6,6,0,1.0,Active,17,Low
+POL0001103,CUST000902,PRD004,Personal Accident,Accident,Monthly,349.95,0.0233,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0001104,CUST000903,PRD005,Savings Protection,Savings,Monthly,1590.11,0.0212,Northern,6,6,0,1.0,Active,17,Low
+POL0001105,CUST000904,PRD001,Life Protection,Life,Annually,780.11,0.0223,Northern,1,0,1,0.0,Lapsed,13,Low
+POL0001106,CUST000905,PRD003,Medical Cover,Medical,Monthly,1118.34,0.0746,Western,6,3,3,0.5,Lapsed,67,High
+POL0001107,CUST000906,PRD005,Savings Protection,Savings,Monthly,1114.73,0.0743,Western,6,3,3,0.5,Lapsed,67,High
+POL0001108,CUST000907,PRD003,Medical Cover,Medical,Monthly,1690.13,0.1127,Western,6,6,0,1.0,Lapsed,49,Medium
+POL0001109,CUST000908,PRD001,Life Protection,Life,Monthly,821.45,0.0235,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0001110,CUST000909,PRD001,Life Protection,Life,Annually,728.32,0.0486,Eastern,1,1,0,1.0,Active,0,Low
+POL0001111,CUST000910,PRD002,Family Protection,Life,Monthly,1374.14,0.0393,Western,6,5,1,0.8333,Watch,29,Low
+POL0001112,CUST000911,PRD004,Personal Accident,Accident,Monthly,511.66,0.0341,Western,6,4,2,0.6667,Lapsed,42,Medium
+POL0001113,CUST000912,PRD002,Family Protection,Life,Monthly,1393.89,0.0929,Central,6,3,3,0.5,Lapsed,81,Critical
+POL0001114,CUST000913,PRD003,Medical Cover,Medical,Quarterly,1268.41,0.0846,Eastern,2,1,1,0.5,Active,62,High
+POL0001115,CUST000913,PRD003,Medical Cover,Medical,Quarterly,1340.1,0.0893,Eastern,2,1,1,0.5,Lapsed,62,High
+POL0001116,CUST000914,PRD005,Savings Protection,Savings,Monthly,1289.17,0.0368,Western,6,6,0,1.0,Active,16,Low
+POL0001117,CUST000915,PRD005,Savings Protection,Savings,Annually,1478.88,0.0423,Western,1,1,0,1.0,Active,16,Low
+POL0001118,CUST000915,PRD001,Life Protection,Life,Quarterly,967.8,0.0277,Western,2,1,1,0.5,Lapsed,29,Low
+POL0001119,CUST000915,PRD005,Savings Protection,Savings,Monthly,1355.29,0.0387,Western,6,6,0,1.0,Active,33,Medium
+POL0001120,CUST000916,PRD001,Life Protection,Life,Monthly,720.35,0.048,Western,6,4,2,0.6667,Lapsed,42,Medium
+POL0001121,CUST000916,PRD005,Savings Protection,Savings,Quarterly,1082.54,0.0722,Western,2,2,0,1.0,Active,0,Low
+POL0001122,CUST000917,PRD005,Savings Protection,Savings,Annually,1530.08,0.102,Western,1,1,0,1.0,Active,33,Medium
+POL0001123,CUST000918,PRD001,Life Protection,Life,Monthly,1013.55,0.029,Western,6,6,0,1.0,Active,16,Low
+POL0001124,CUST000919,PRD004,Personal Accident,Accident,Annually,386.25,0.011,Central,1,1,0,1.0,Active,15,Low
+POL0001125,CUST000920,PRD004,Personal Accident,Accident,Monthly,407.58,0.0272,Eastern,6,3,3,0.5,Watch,61,High
+POL0001126,CUST000920,PRD005,Savings Protection,Savings,Monthly,1071.17,0.0714,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0001127,CUST000921,PRD004,Personal Accident,Accident,Quarterly,550.62,0.0073,Eastern,2,2,0,1.0,Active,0,Low
+POL0001128,CUST000921,PRD005,Savings Protection,Savings,Annually,1294.03,0.0173,Eastern,1,1,0,1.0,Active,0,Low
+POL0001129,CUST000921,PRD001,Life Protection,Life,Quarterly,994.62,0.0133,Eastern,2,2,0,1.0,Active,0,Low
+POL0001130,CUST000922,PRD001,Life Protection,Life,Monthly,918.1,0.0262,Northern,6,5,1,0.8333,Watch,31,Medium
+POL0001131,CUST000923,PRD003,Medical Cover,Medical,Quarterly,1310.92,0.0375,Eastern,2,2,0,1.0,Active,18,Low
+POL0001132,CUST000924,PRD004,Personal Accident,Accident,Monthly,462.87,0.0062,Central,6,5,1,0.8333,Active,27,Low
+POL0001133,CUST000925,PRD001,Life Protection,Life,Quarterly,620.04,0.0177,Northern,2,2,0,1.0,Active,11,Low
+POL0001134,CUST000925,PRD001,Life Protection,Life,Monthly,742.33,0.0212,Northern,6,5,1,0.8333,Lapsed,42,Medium
+POL0001135,CUST000926,PRD002,Family Protection,Life,Annually,957.46,0.0274,Central,1,1,0,1.0,Active,15,Low
+POL0001136,CUST000926,PRD002,Family Protection,Life,Monthly,901.14,0.0257,Central,6,6,0,1.0,Watch,30,Low
+POL0001137,CUST000927,PRD004,Personal Accident,Accident,Monthly,386.98,0.0258,Eastern,6,3,3,0.5,Lapsed,73,High
+POL0001138,CUST000928,PRD002,Family Protection,Life,Quarterly,908.87,0.026,Northern,2,2,0,1.0,Active,0,Low
+POL0001139,CUST000929,PRD004,Personal Accident,Accident,Monthly,421.48,0.012,Eastern,6,6,0,1.0,Watch,18,Low
+POL0001140,CUST000930,PRD002,Family Protection,Life,Monthly,1211.3,0.0346,Western,6,6,0,1.0,Active,16,Low
+POL0001141,CUST000930,PRD003,Medical Cover,Medical,Quarterly,1364.03,0.039,Western,2,0,2,0.0,Lapsed,26,Low
+POL0001142,CUST000931,PRD002,Family Protection,Life,Quarterly,957.98,0.0274,Northern,2,2,0,1.0,Active,0,Low
+POL0001143,CUST000931,PRD001,Life Protection,Life,Annually,685.57,0.0196,Northern,1,1,0,1.0,Active,0,Low
+POL0001144,CUST000932,PRD003,Medical Cover,Medical,Monthly,1443.45,0.0962,Western,6,5,1,0.8333,Lapsed,62,High
+POL0001145,CUST000932,PRD005,Savings Protection,Savings,Monthly,1245.95,0.0831,Western,6,4,2,0.6667,Lapsed,75,High
+POL0001146,CUST000933,PRD003,Medical Cover,Medical,Monthly,1374.86,0.0917,Central,6,4,2,0.6667,Lapsed,69,High
+POL0001147,CUST000934,PRD001,Life Protection,Life,Annually,704.76,0.0059,Central,1,1,0,1.0,Active,15,Low
+POL0001148,CUST000935,PRD002,Family Protection,Life,Monthly,1035.95,0.0138,Central,6,6,0,1.0,Active,15,Low
+POL0001149,CUST000936,PRD003,Medical Cover,Medical,Monthly,1319.06,0.0879,Central,6,5,1,0.8333,Active,57,Medium
+POL0001150,CUST000937,PRD004,Personal Accident,Accident,Monthly,488.71,0.0041,Central,6,6,0,1.0,Active,15,Low
+POL0001151,CUST000937,PRD005,Savings Protection,Savings,Monthly,1559.85,0.013,Central,6,6,0,1.0,Active,15,Low
+POL0001152,CUST000938,PRD001,Life Protection,Life,Monthly,909.29,0.026,Central,6,5,1,0.8333,Watch,42,Medium
+POL0001153,CUST000939,PRD004,Personal Accident,Accident,Monthly,318.08,0.0212,Western,6,6,0,1.0,Active,33,Medium
+POL0001154,CUST000940,PRD002,Family Protection,Life,Monthly,1088.88,0.0726,Western,6,6,0,1.0,Active,33,Medium
+POL0001155,CUST000941,PRD005,Savings Protection,Savings,Monthly,1082.75,0.0309,Western,6,6,0,1.0,Active,33,Medium
+POL0001156,CUST000942,PRD005,Savings Protection,Savings,Monthly,1181.62,0.0788,Eastern,6,3,3,0.5,Watch,61,High
+POL0001157,CUST000943,PRD005,Savings Protection,Savings,Monthly,1313.5,0.0876,Central,6,3,3,0.5,Lapsed,81,Critical
+POL0001158,CUST000944,PRD005,Savings Protection,Savings,Monthly,970.45,0.0277,Northern,6,6,0,1.0,Active,17,Low
+POL0001159,CUST000944,PRD001,Life Protection,Life,Monthly,605.1,0.0173,Northern,6,6,0,1.0,Active,17,Low
+POL0001160,CUST000945,PRD001,Life Protection,Life,Quarterly,748.31,0.0499,Eastern,2,2,0,1.0,Lapsed,0,Low
+POL0001161,CUST000946,PRD001,Life Protection,Life,Monthly,593.45,0.017,Eastern,6,5,1,0.8333,At Risk,44,Medium
+POL0001162,CUST000947,PRD004,Personal Accident,Accident,Quarterly,492.78,0.0141,Northern,2,2,0,1.0,Active,0,Low
+POL0001163,CUST000948,PRD002,Family Protection,Life,Monthly,1118.92,0.0093,Northern,6,6,0,1.0,Active,17,Low
+POL0001164,CUST000949,PRD001,Life Protection,Life,Quarterly,868.61,0.0248,Western,2,2,0,1.0,Active,0,Low
+POL0001165,CUST000950,PRD003,Medical Cover,Medical,Monthly,1302.11,0.0868,Central,6,2,4,0.3333,Lapsed,100,Critical
+POL0001166,CUST000951,PRD001,Life Protection,Life,Annually,920.01,0.0613,Western,1,1,0,1.0,Active,0,Low
+POL0001167,CUST000952,PRD002,Family Protection,Life,Monthly,824.15,0.0549,Central,6,3,3,0.5,Lapsed,51,Medium
+POL0001168,CUST000953,PRD004,Personal Accident,Accident,Quarterly,385.75,0.0051,Northern,2,2,0,1.0,Active,0,Low
+POL0001169,CUST000954,PRD003,Medical Cover,Medical,Monthly,1191.69,0.0159,Northern,6,6,0,1.0,Active,17,Low
+POL0001170,CUST000955,PRD002,Family Protection,Life,Monthly,937.75,0.0268,Western,6,3,3,0.5,Watch,56,Medium
+POL0001171,CUST000956,PRD002,Family Protection,Life,Annually,845.9,0.0564,Western,1,1,0,1.0,Active,0,Low
+POL0001172,CUST000957,PRD003,Medical Cover,Medical,Monthly,1551.85,0.1035,Northern,6,6,0,1.0,Active,51,Medium
+POL0001173,CUST000958,PRD003,Medical Cover,Medical,Monthly,1084.71,0.031,Eastern,6,6,0,1.0,Active,30,Low
+POL0001174,CUST000959,PRD005,Savings Protection,Savings,Quarterly,1294.06,0.0863,Eastern,2,2,0,1.0,Active,36,Medium
+POL0001175,CUST000960,PRD001,Life Protection,Life,Quarterly,818.17,0.0109,Eastern,2,2,0,1.0,Lapsed,0,Low
+POL0001176,CUST000960,PRD002,Family Protection,Life,Monthly,1324.61,0.0177,Eastern,6,3,3,0.5,Watch,61,High
+POL0001177,CUST000961,PRD005,Savings Protection,Savings,Monthly,1337.41,0.0382,Eastern,6,6,0,1.0,Active,18,Low
+POL0001178,CUST000962,PRD004,Personal Accident,Accident,Monthly,500.62,0.0143,Eastern,6,6,0,1.0,Active,18,Low
+POL0001179,CUST000963,PRD005,Savings Protection,Savings,Monthly,1308.96,0.0873,Eastern,6,6,0,1.0,At Risk,54,Medium
+POL0001180,CUST000964,PRD001,Life Protection,Life,Monthly,782.24,0.0521,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0001181,CUST000965,PRD001,Life Protection,Life,Monthly,596.44,0.0398,Eastern,6,4,2,0.6667,Lapsed,58,Medium
+POL0001182,CUST000966,PRD005,Savings Protection,Savings,Monthly,943.62,0.0629,Western,6,6,0,1.0,Lapsed,16,Low
+POL0001183,CUST000967,PRD002,Family Protection,Life,Annually,1152.7,0.0768,Northern,1,1,0,1.0,Active,0,Low
+POL0001184,CUST000967,PRD001,Life Protection,Life,Monthly,759.58,0.0506,Northern,6,6,0,1.0,Watch,17,Low
+POL0001185,CUST000968,PRD003,Medical Cover,Medical,Monthly,1517.18,0.1011,Northern,6,2,4,0.3333,Lapsed,100,Critical
+POL0001186,CUST000969,PRD005,Savings Protection,Savings,Monthly,1445.88,0.0413,Western,6,6,0,1.0,Active,16,Low
+POL0001187,CUST000969,PRD002,Family Protection,Life,Annually,1497.73,0.0428,Western,1,1,0,1.0,Active,0,Low
+POL0001188,CUST000970,PRD005,Savings Protection,Savings,Monthly,1488.25,0.0992,Central,6,4,2,0.6667,Lapsed,69,High
+POL0001189,CUST000971,PRD002,Family Protection,Life,Annually,888.75,0.0119,Eastern,1,1,0,1.0,Active,12,Low
+POL0001190,CUST000971,PRD003,Medical Cover,Medical,Quarterly,1257.26,0.0168,Eastern,2,1,1,0.5,Active,26,Low
+POL0001191,CUST000971,PRD004,Personal Accident,Accident,Monthly,389.33,0.0052,Eastern,6,6,0,1.0,Watch,30,Low
+POL0001192,CUST000972,PRD004,Personal Accident,Accident,Monthly,333.16,0.0222,Eastern,6,3,3,0.5,Lapsed,73,High
+POL0001193,CUST000972,PRD004,Personal Accident,Accident,Monthly,399.58,0.0266,Eastern,6,6,0,1.0,At Risk,30,Low
+POL0001194,CUST000973,PRD004,Personal Accident,Accident,Annually,349.84,0.0233,Northern,1,0,1,0.0,Lapsed,13,Low
+POL0001195,CUST000974,PRD001,Life Protection,Life,Monthly,892.48,0.0595,Eastern,6,5,1,0.8333,Active,32,Medium
+POL0001196,CUST000974,PRD002,Family Protection,Life,Monthly,1209.06,0.0806,Eastern,6,0,6,0.0,Lapsed,100,Critical
+POL0001197,CUST000975,PRD001,Life Protection,Life,Quarterly,928.44,0.0265,Northern,2,2,0,1.0,Active,0,Low
+POL0001198,CUST000976,PRD005,Savings Protection,Savings,Monthly,1044.68,0.0696,Northern,6,2,4,0.3333,Lapsed,72,High
+POL0001199,CUST000976,PRD003,Medical Cover,Medical,Quarterly,1171.63,0.0781,Northern,2,2,0,1.0,Active,0,Low
+POL0001200,CUST000977,PRD002,Family Protection,Life,Monthly,902.88,0.0602,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0001201,CUST000978,PRD004,Personal Accident,Accident,Annually,352.57,0.0235,Western,1,1,0,1.0,Active,0,Low
+POL0001202,CUST000978,PRD005,Savings Protection,Savings,Monthly,969.78,0.0647,Western,6,4,2,0.6667,Lapsed,42,Medium
+POL0001203,CUST000979,PRD005,Savings Protection,Savings,Monthly,1029.2,0.0294,Eastern,6,4,2,0.6667,Lapsed,46,Medium
+POL0001204,CUST000980,PRD001,Life Protection,Life,Quarterly,802.32,0.0107,Western,2,2,0,1.0,Active,0,Low
+POL0001205,CUST000981,PRD001,Life Protection,Life,Quarterly,743.2,0.0212,Eastern,2,2,0,1.0,Active,0,Low
+POL0001206,CUST000982,PRD005,Savings Protection,Savings,Monthly,1175.11,0.0783,Central,6,6,0,1.0,Lapsed,15,Low
+POL0001207,CUST000983,PRD003,Medical Cover,Medical,Monthly,1220.94,0.0349,Northern,6,2,4,0.3333,Lapsed,72,High
+POL0001208,CUST000984,PRD001,Life Protection,Life,Quarterly,880.25,0.0117,Northern,2,2,0,1.0,Active,0,Low
+POL0001209,CUST000985,PRD004,Personal Accident,Accident,Quarterly,361.0,0.0241,Eastern,2,2,0,1.0,Active,30,Low
+POL0001210,CUST000986,PRD003,Medical Cover,Medical,Monthly,1389.84,0.0927,Western,6,1,5,0.1667,Lapsed,100,Critical
+POL0001211,CUST000987,PRD002,Family Protection,Life,Monthly,1052.89,0.0702,Western,6,5,1,0.8333,Active,29,Low
+POL0001212,CUST000988,PRD001,Life Protection,Life,Monthly,599.32,0.04,Eastern,6,2,4,0.3333,Lapsed,87,Critical
+POL0001213,CUST000988,PRD005,Savings Protection,Savings,Monthly,1147.66,0.0765,Eastern,6,6,0,1.0,Watch,30,Low
+POL0001214,CUST000988,PRD001,Life Protection,Life,Quarterly,724.25,0.0483,Eastern,2,2,0,1.0,Active,12,Low
+POL0001215,CUST000989,PRD003,Medical Cover,Medical,Monthly,1346.58,0.0385,Central,6,6,0,1.0,Watch,15,Low
+POL0001216,CUST000989,PRD003,Medical Cover,Medical,Monthly,1094.33,0.0313,Central,6,4,2,0.6667,Lapsed,39,Medium
+POL0001217,CUST000990,PRD002,Family Protection,Life,Monthly,905.58,0.0604,Eastern,6,6,0,1.0,Active,18,Low
+POL0001218,CUST000990,PRD004,Personal Accident,Accident,Annually,359.2,0.0239,Eastern,1,0,1,0.0,Lapsed,14,Low
+POL0001219,CUST000991,PRD001,Life Protection,Life,Monthly,655.86,0.0437,Eastern,6,5,1,0.8333,Watch,44,Medium
+POL0001220,CUST000992,PRD005,Savings Protection,Savings,Quarterly,1181.52,0.0788,Central,2,2,0,1.0,Active,0,Low
+POL0001221,CUST000992,PRD003,Medical Cover,Medical,Monthly,1378.32,0.0919,Central,6,5,1,0.8333,Lapsed,57,Medium
+POL0001222,CUST000993,PRD004,Personal Accident,Accident,Monthly,523.93,0.007,Eastern,6,6,0,1.0,Active,18,Low
+POL0001223,CUST000994,PRD001,Life Protection,Life,Monthly,988.51,0.0132,Eastern,6,5,1,0.8333,Active,32,Medium
+POL0001224,CUST000995,PRD005,Savings Protection,Savings,Monthly,1366.27,0.039,Eastern,6,6,0,1.0,At Risk,18,Low
+POL0001225,CUST000995,PRD004,Personal Accident,Accident,Monthly,466.28,0.0133,Eastern,6,3,3,0.5,Lapsed,61,High
+POL0001226,CUST000996,PRD001,Life Protection,Life,Annually,786.87,0.0225,Northern,1,1,0,1.0,Active,0,Low
+POL0001227,CUST000997,PRD004,Personal Accident,Accident,Monthly,409.16,0.0273,Eastern,6,2,4,0.3333,Lapsed,75,High
+POL0001228,CUST000998,PRD004,Personal Accident,Accident,Quarterly,382.06,0.0109,Northern,2,2,0,1.0,Active,11,Low
+POL0001229,CUST000999,PRD005,Savings Protection,Savings,Monthly,1278.22,0.0365,Northern,6,3,3,0.5,Lapsed,58,Medium
+POL0001230,CUST000999,PRD002,Family Protection,Life,Monthly,1037.97,0.0297,Northern,6,4,2,0.6667,Active,44,Medium
+POL0001231,CUST001000,PRD005,Savings Protection,Savings,Monthly,940.92,0.0269,Eastern,6,5,1,0.8333,Lapsed,62,High

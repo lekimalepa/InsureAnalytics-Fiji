@@ -1,0 +1,6 @@
+product_id,product_name,product_category,annual_base_premium
+PRD001,Life Protection,Life,650
+PRD002,Family Protection,Life,900
+PRD003,Medical Cover,Medical,1200
+PRD004,Personal Accident,Accident,350
+PRD005,Savings Protection,Savings,1000
