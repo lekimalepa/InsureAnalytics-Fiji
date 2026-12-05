@@ -16,6 +16,7 @@ Data quality monitoring
 KPI governance
 Executive dashboard reporting
 Predictive analytics foundations
+Risk segmentation and retention recommendations
 Technology Stack
 Data Engineering
 Python
@@ -85,7 +86,7 @@ Data Quality Centre
 Data-As-At Timestamp
 Dashboard Refresh Timestamp
 Current Project Status
-Version 1.0
+Version 1.2
 Completed:
 
 Synthetic data generation
@@ -96,11 +97,11 @@ KPI governance
 ETL audit logging
 Claims analytics
 Risk analytics
-Planned:
-
 Behaviour-driven lapse simulation
 Predictive lapse modelling
-Customer risk segmentation
+Customer risk segmentation centre
+Planned:
+
 Power BI executive dashboard
 Management Intelligence Centre
 Disclaimer

@@ -46,6 +46,11 @@ MODEL_PAYMENT_FREQUENCIES = ["Monthly", "Quarterly"]
 MODEL_POLICY_STATUSES = ["Active", "At Risk", "Watch", "Lapsed"]
 LAPSE_COMPLIANCE_THRESHOLD = 0.60
 HIGH_LAPSE_PROBABILITY_THRESHOLD = 0.80
+HIGH_PREMIUM_INCOME_RATIO = 0.08
+REPEATED_MISSED_PAYMENT_THRESHOLD = 2
+LOW_COMPLIANCE_THRESHOLD = 0.70
+HIGH_COMPLIANCE_THRESHOLD = 0.95
+RISK_SEGMENTS = ("Low Risk", "Medium Risk", "High Risk", "Critical Risk")
 
 
 def source_file_timestamps() -> dict[str, int]:
@@ -53,6 +58,42 @@ def source_file_timestamps() -> dict[str, int]:
         path.name: path.stat().st_mtime_ns
         for path in (POLICY_FILE, CUSTOMER_FILE, PAYMENT_FILE)
     }
+
+
+def assign_risk_segment(
+    probability: float,
+    payment_compliance_rate: float,
+    missed_payments: int,
+    premium_income_ratio: float,
+) -> str:
+    if probability < 0.30:
+        probability_segment = 0
+    elif probability < 0.60:
+        probability_segment = 1
+    elif probability < HIGH_LAPSE_PROBABILITY_THRESHOLD:
+        probability_segment = 2
+    else:
+        probability_segment = 3
+
+    if (
+        payment_compliance_rate < LOW_COMPLIANCE_THRESHOLD
+        and missed_payments >= REPEATED_MISSED_PAYMENT_THRESHOLD
+    ):
+        behavior_segment = 3
+    elif (
+        premium_income_ratio > HIGH_PREMIUM_INCOME_RATIO
+        and missed_payments >= REPEATED_MISSED_PAYMENT_THRESHOLD
+    ):
+        behavior_segment = 2
+    elif (
+        missed_payments > 0
+        or payment_compliance_rate <= HIGH_COMPLIANCE_THRESHOLD
+    ):
+        behavior_segment = 1
+    else:
+        behavior_segment = 0
+
+    return RISK_SEGMENTS[max(probability_segment, behavior_segment)]
 
 
 def save_model_outputs(
@@ -66,10 +107,21 @@ def save_model_outputs(
             "risk_band",
             "payment_frequency",
             "premium_income_ratio",
+            "payment_compliance_rate",
             "missed_payments",
         ]
     ].copy()
     predictions["lapse_probability"] = lapse_probabilities
+    predictions["risk_segment"] = [
+        assign_risk_segment(probability, compliance, missed, premium_ratio)
+        for probability, compliance, missed, premium_ratio in zip(
+            predictions["lapse_probability"],
+            predictions["payment_compliance_rate"],
+            predictions["missed_payments"],
+            predictions["premium_income_ratio"],
+            strict=True,
+        )
+    ]
     predictions.sort_values(
         "lapse_probability",
         ascending=False,

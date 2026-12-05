@@ -74,10 +74,22 @@ affordability, customer tenure, and product category. Each prior missed
 payment adds 12 percentage points to the next scheduled payment's miss
 probability, up to 85%. Regional factors are deliberately excluded.
 
-The lapse model exports cross-validated metrics and out-of-fold policy scores
-to `data\synthetic\lapse_model_metrics.json` and
-`data\synthetic\lapse_predictions.csv`. Dashboard lapse-probability counts use
-an 80% threshold; the separate Critical risk band remains rule-based.
+## Predictive outputs
+
+The lapse model exports cross-validated metrics to
+`data\synthetic\lapse_model_metrics.json` and out-of-fold policy scores to
+`data\synthetic\lapse_predictions.csv`. The prediction file includes:
+
+| Field | Definition | Domain / notes |
+|---|---|---|
+| `lapse_probability` | Out-of-fold probability of a lapse in the follow-up period. | Between 0 and 1; each policy is excluded from the model fold used to score it. |
+| `payment_compliance_rate` | Historical first-six-month payment compliance for the scored policy. | Between 0 and 1. |
+| `risk_segment` | Retention segment combining the probability band with behavioral escalators. | Probability bands set the baseline: below 30%, 30%-<60%, 60%-<80%, and 80% or above. Two or more missed payments with premium burden above 8% escalates to High Risk; compliance below 70% with two or more missed payments escalates to Critical Risk; any missed payment or compliance at or below 95% escalates to at least Medium Risk. |
+
+Dashboard segment counts are policy counts. The `risk_segment` retention
+framework is separate from the rule-based `risk_band` generated from
+`risk_score`. Outputs are synthetic and are not calibrated for real-customer
+decisions.
 
 ## Claims
 

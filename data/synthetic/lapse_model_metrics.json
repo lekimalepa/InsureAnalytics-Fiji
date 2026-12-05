@@ -10,7 +10,7 @@
   "holdout_test_policies": 316,
   "eligible_policies": 1051,
   "high_lapse_probability_threshold": 0.8,
-  "evaluated_at": "2026-12-05T19:34:29+12:00",
+  "evaluated_at": "2026-12-05T20:20:39+12:00",
   "source_file_timestamps_ns": {
     "policies.csv": 1796352083443698700,
     "customers.csv": 1796352083424748800,
