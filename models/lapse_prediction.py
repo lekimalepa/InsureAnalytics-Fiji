@@ -17,6 +17,11 @@ from sklearn.model_selection import StratifiedKFold, cross_val_predict, train_te
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
+if __package__:
+    from .customer_value import RISK_SEGMENTS, add_customer_value_fields
+else:
+    from customer_value import RISK_SEGMENTS, add_customer_value_fields
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data" / "synthetic"
 POLICY_FILE = DATA_DIR / "policies.csv"
@@ -50,7 +55,6 @@ HIGH_PREMIUM_INCOME_RATIO = 0.08
 REPEATED_MISSED_PAYMENT_THRESHOLD = 2
 LOW_COMPLIANCE_THRESHOLD = 0.70
 HIGH_COMPLIANCE_THRESHOLD = 0.95
-RISK_SEGMENTS = ("Low Risk", "Medium Risk", "High Risk", "Critical Risk")
 RETENTION_ACTIONS = {
     "Low Risk": "Standard Servicing",
     "Medium Risk": "Reminder Campaign",
@@ -114,9 +118,11 @@ def save_model_outputs(
     predictions = model_data[
         [
             "policy_id",
+            "customer_id",
             "risk_band",
             "payment_frequency",
             "annual_premium",
+            "customer_tenure_years",
             "premium_income_ratio",
             "payment_compliance_rate",
             "missed_payments",
@@ -136,6 +142,7 @@ def save_model_outputs(
     predictions["recommended_action"] = predictions["risk_segment"].map(
         retention_action
     )
+    predictions = add_customer_value_fields(predictions)
     predictions.sort_values(
         "lapse_probability",
         ascending=False,

@@ -86,7 +86,7 @@ Data Quality Centre
 Data-As-At Timestamp
 Dashboard Refresh Timestamp
 Current Project Status
-Version 1.3
+Version 1.4
 Completed:
 
 Synthetic data generation
@@ -101,6 +101,7 @@ Behaviour-driven lapse simulation
 Predictive lapse modelling
 Customer risk segmentation centre
 Retention intelligence centre
+Customer lifetime value and churn analytics
 Planned:
 
 Power BI executive dashboard

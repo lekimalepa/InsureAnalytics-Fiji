@@ -297,3 +297,15 @@ human review. Retention Intelligence reports the sum of annual premiums on
 High and Critical Risk policies as premium exposure in source units; this is
 not expected savings. All model and risk outputs are for portfolio-learning
 demonstrations only, not real customer decisions.
+
+## Customer value intelligence
+
+Customer CLV is the sum of annual premium multiplied by customer tenure across
+the customer's scored Monthly and Quarterly policies. Platinum, Gold, Silver,
+and Bronze bands use the 90th, 70th, and 40th percentile CLV cutoffs; equal
+values stay in the same band, so segment sizes can differ from their nominal
+10/20/30/40% shares. Future portfolio value applies illustrative multipliers
+of 1.0, 0.8, 0.5, and 0.25 to Low, Medium, High, and Critical policy risk.
+Risk-adjusted value at risk sums future portfolio value for customers whose
+highest scored-policy risk is High or Critical. These values are source-unit
+proxies, not discounted cash flow, expected savings, or calibrated forecasts.

@@ -83,16 +83,26 @@ The lapse model exports cross-validated metrics to
 | Field | Definition | Domain / notes |
 |---|---|---|
 | `lapse_probability` | Out-of-fold probability of a lapse in the follow-up period. | Between 0 and 1; each policy is excluded from the model fold used to score it. |
+| `customer_id` | Customer associated with the scored policy. | References `customers.customer_id`; a customer may have multiple scored policies. |
 | `annual_premium` | Annual premium amount for the scored policy. | Numeric source units; no currency code is provided. |
+| `customer_tenure_years` | Customer tenure used for the policy's value contribution. | Copied from the synthetic customer record. |
 | `payment_compliance_rate` | Historical first-six-month payment compliance for the scored policy. | Between 0 and 1. |
 | `risk_segment` | Retention segment combining the probability band with behavioral escalators. | Probability bands set the baseline: below 30%, 30%-<60%, 60%-<80%, and 80% or above. Two or more missed payments with premium burden above 8% escalates to High Risk; compliance below 70% with two or more missed payments escalates to Critical Risk; any missed payment or compliance at or below 95% escalates to at least Medium Risk. |
 | `recommended_action` | Suggested retention follow-up mapped from `risk_segment`. | Critical Risk: Immediate Contact; High Risk: Advisor Review; Medium Risk: Reminder Campaign; Low Risk or an unknown segment: Standard Servicing. |
+| `customer_lifetime_value` | Policy-level contribution to customer lifetime value. | `annual_premium × customer_tenure_years`; sum across a customer's scored policies for customer CLV. |
+| `future_portfolio_value` | Risk-adjusted policy-level value contribution. | `customer_lifetime_value` multiplied by 1.0 (Low), 0.8 (Medium), 0.5 (High), or 0.25 (Critical). Heuristic, not a calibrated forecast. |
+| `customer_value_segment` | Customer value band based on total CLV across scored policies. | Platinum: top 10% cutoff; Gold: next 20%; Silver: next 30%; Bronze: remaining. Equal CLVs stay together, so band sizes can vary. |
+| `customer_risk_segment` | Customer risk derived from the highest risk among the customer's scored policies. | Low Risk, Medium Risk, High Risk, or Critical Risk. |
+| `customer_recommended_action` | Suggested customer-level action from the value-risk matrix. | Platinum with High/Critical Risk: Immediate Intervention; Platinum with Medium Risk: Relationship Management; other customers with Critical Risk: Automated Retention; High Risk: Advisor Review; Medium Risk: Reminder Campaign; Low Risk: Standard Servicing. |
 
 Dashboard segment counts are policy counts. The `risk_segment` retention
 framework is separate from the rule-based `risk_band` generated from
 `risk_score`. Premium at risk is the sum of `annual_premium` for High and
 Critical Risk policies; it is gross premium exposure, not expected savings.
-Outputs are synthetic and are not calibrated for real-customer decisions.
+Customer value totals use only policies with scored lapse predictions
+(Monthly or Quarterly policies). CLV is a simple premium-times-tenure proxy,
+not discounted cash flow or a prediction of future profit. Risk multipliers
+are illustrative and are not calibrated for real-customer decisions.
 
 ## Claims
 

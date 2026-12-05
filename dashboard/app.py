@@ -29,6 +29,15 @@ page = st.navigation(
                 "exposure and transparent retention action."
             ),
         ),
+        st.Page(
+            "app_pages/customer_value_centre.py",
+            title="Customer value",
+            icon=":material/diamond:",
+            help=(
+                "Explore customer lifetime value, risk-adjusted future value, "
+                "and value-based retention priorities."
+            ),
+        ),
     ],
     position="sidebar",
 )
