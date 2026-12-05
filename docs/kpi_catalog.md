@@ -293,5 +293,7 @@ predictive model inputs. The dashboard's high-lapse-probability count uses an
 Risk Segmentation Centre uses probability bands as a baseline and can escalate
 policies using payment compliance, missed payments, and premium burden. Its
 counts are policy-level and its retention actions are recommendations for
-human review. All model and risk outputs are for portfolio-learning
+human review. Retention Intelligence reports the sum of annual premiums on
+High and Critical Risk policies as premium exposure in source units; this is
+not expected savings. All model and risk outputs are for portfolio-learning
 demonstrations only, not real customer decisions.

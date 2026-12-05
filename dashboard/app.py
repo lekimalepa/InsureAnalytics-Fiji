@@ -20,6 +20,15 @@ page = st.navigation(
                 "priority synthetic lapse risks."
             ),
         ),
+        st.Page(
+            "app_pages/retention_intelligence.py",
+            title="Retention intelligence",
+            icon=":material/support_agent:",
+            help=(
+                "Prioritize High and Critical Risk policies by annual premium "
+                "exposure and transparent retention action."
+            ),
+        ),
     ],
     position="sidebar",
 )

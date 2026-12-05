@@ -51,6 +51,12 @@ REPEATED_MISSED_PAYMENT_THRESHOLD = 2
 LOW_COMPLIANCE_THRESHOLD = 0.70
 HIGH_COMPLIANCE_THRESHOLD = 0.95
 RISK_SEGMENTS = ("Low Risk", "Medium Risk", "High Risk", "Critical Risk")
+RETENTION_ACTIONS = {
+    "Low Risk": "Standard Servicing",
+    "Medium Risk": "Reminder Campaign",
+    "High Risk": "Advisor Review",
+    "Critical Risk": "Immediate Contact",
+}
 
 
 def source_file_timestamps() -> dict[str, int]:
@@ -96,6 +102,10 @@ def assign_risk_segment(
     return RISK_SEGMENTS[max(probability_segment, behavior_segment)]
 
 
+def retention_action(segment: str) -> str:
+    return RETENTION_ACTIONS.get(segment, "Standard Servicing")
+
+
 def save_model_outputs(
     model_data: pd.DataFrame,
     lapse_probabilities: np.ndarray,
@@ -106,6 +116,7 @@ def save_model_outputs(
             "policy_id",
             "risk_band",
             "payment_frequency",
+            "annual_premium",
             "premium_income_ratio",
             "payment_compliance_rate",
             "missed_payments",
@@ -122,6 +133,9 @@ def save_model_outputs(
             strict=True,
         )
     ]
+    predictions["recommended_action"] = predictions["risk_segment"].map(
+        retention_action
+    )
     predictions.sort_values(
         "lapse_probability",
         ascending=False,

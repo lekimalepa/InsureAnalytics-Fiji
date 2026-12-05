@@ -83,13 +83,16 @@ The lapse model exports cross-validated metrics to
 | Field | Definition | Domain / notes |
 |---|---|---|
 | `lapse_probability` | Out-of-fold probability of a lapse in the follow-up period. | Between 0 and 1; each policy is excluded from the model fold used to score it. |
+| `annual_premium` | Annual premium amount for the scored policy. | Numeric source units; no currency code is provided. |
 | `payment_compliance_rate` | Historical first-six-month payment compliance for the scored policy. | Between 0 and 1. |
 | `risk_segment` | Retention segment combining the probability band with behavioral escalators. | Probability bands set the baseline: below 30%, 30%-<60%, 60%-<80%, and 80% or above. Two or more missed payments with premium burden above 8% escalates to High Risk; compliance below 70% with two or more missed payments escalates to Critical Risk; any missed payment or compliance at or below 95% escalates to at least Medium Risk. |
+| `recommended_action` | Suggested retention follow-up mapped from `risk_segment`. | Critical Risk: Immediate Contact; High Risk: Advisor Review; Medium Risk: Reminder Campaign; Low Risk or an unknown segment: Standard Servicing. |
 
 Dashboard segment counts are policy counts. The `risk_segment` retention
 framework is separate from the rule-based `risk_band` generated from
-`risk_score`. Outputs are synthetic and are not calibrated for real-customer
-decisions.
+`risk_score`. Premium at risk is the sum of `annual_premium` for High and
+Critical Risk policies; it is gross premium exposure, not expected savings.
+Outputs are synthetic and are not calibrated for real-customer decisions.
 
 ## Claims
 

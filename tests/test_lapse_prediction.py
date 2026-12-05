@@ -6,7 +6,11 @@ from unittest.mock import patch
 import numpy as np
 import pandas as pd
 
-from models.lapse_prediction import assign_risk_segment, save_model_outputs
+from models.lapse_prediction import (
+    assign_risk_segment,
+    retention_action,
+    save_model_outputs,
+)
 
 
 class RiskSegmentationTests(unittest.TestCase):
@@ -54,13 +58,14 @@ class RiskSegmentationTests(unittest.TestCase):
                     expected_segment,
                 )
 
-    def test_saved_predictions_include_compliance_and_segment(self):
+    def test_saved_predictions_include_segment_and_retention_fields(self):
         model_data = pd.DataFrame(
             [
                 {
                     "policy_id": "POL-LOW",
                     "risk_band": "Low",
                     "payment_frequency": "Monthly",
+                    "annual_premium": 1200.0,
                     "premium_income_ratio": 0.03,
                     "payment_compliance_rate": 1.0,
                     "missed_payments": 0,
@@ -69,6 +74,7 @@ class RiskSegmentationTests(unittest.TestCase):
                     "policy_id": "POL-CRITICAL",
                     "risk_band": "High",
                     "payment_frequency": "Monthly",
+                    "annual_premium": 2400.0,
                     "premium_income_ratio": 0.03,
                     "payment_compliance_rate": 0.5,
                     "missed_payments": 3,
@@ -100,6 +106,24 @@ class RiskSegmentationTests(unittest.TestCase):
             saved_predictions["risk_segment"].tolist(),
             ["Critical Risk", "Low Risk"],
         )
+        self.assertIn("annual_premium", saved_predictions.columns)
+        self.assertEqual(
+            saved_predictions["recommended_action"].tolist(),
+            ["Immediate Contact", "Standard Servicing"],
+        )
+
+    def test_retention_actions_cover_segments_and_unknown_values(self):
+        cases = [
+            ("Low Risk", "Standard Servicing"),
+            ("Medium Risk", "Reminder Campaign"),
+            ("High Risk", "Advisor Review"),
+            ("Critical Risk", "Immediate Contact"),
+            ("Unrecognized", "Standard Servicing"),
+        ]
+
+        for segment, expected_action in cases:
+            with self.subTest(segment=segment):
+                self.assertEqual(retention_action(segment), expected_action)
 
 
 if __name__ == "__main__":
