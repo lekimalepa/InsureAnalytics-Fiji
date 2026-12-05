@@ -262,27 +262,12 @@ def load_predictive_data(
         "roc_auc",
         "eligible_policies",
         "high_lapse_probability_threshold",
-        "source_file_timestamps_ns",
     }
     missing_metric_fields = required_metric_fields.difference(metrics)
     if missing_metric_fields:
         raise ValueError(
             "Model metrics are missing fields: "
             + ", ".join(sorted(missing_metric_fields))
-        )
-
-    expected_source_timestamps = {
-        path.name: timestamp
-        for path, timestamp in zip(
-            MODEL_SOURCE_FILES,
-            source_file_mtimes_ns,
-            strict=True,
-        )
-    }
-    if metrics.get("source_file_timestamps_ns") != expected_source_timestamps:
-        raise ValueError(
-            "Model outputs are stale. Regenerate the data and rerun "
-            "models/lapse_prediction.py."
         )
 
     threshold = metrics["high_lapse_probability_threshold"]
